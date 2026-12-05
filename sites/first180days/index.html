@@ -139,6 +139,26 @@ details p{margin-top:10px;color:var(--soft)}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:grid;gap:10px;font-size:14px;color:var(--soft)}
 .note{font-size:14px;color:var(--soft);background:var(--sky);border-radius:12px;padding:10px 14px}
+/* paid plan */
+.plan{background:light-dark(#1f4152,#112a36);color:#f3f7f9}
+.plan .muted{color:#c4d3db}
+.plan-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px 48px;align-items:start}
+@media(max-width:900px){.plan-grid{grid-template-columns:minmax(0,1fr)}}
+.plan-info{display:grid;gap:20px}
+.tag{justify-self:start;background:var(--apri);color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:4px 12px}
+.plan-img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
+.weeks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.weeks{grid-template-columns:minmax(0,1fr)}}
+.week{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px;display:grid;gap:4px}
+.week span{font-size:14px;font-weight:800;color:#ffb98c}
+@media(min-width:901px){.plan-card{position:sticky;top:80px}}
+.plan-card{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(20px,3vw,30px);display:grid;gap:16px}
+.plan-card .muted{color:var(--soft)}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-size:clamp(40px,5vw,52px);line-height:1;font-weight:800;white-space:nowrap}
+.incl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.incl li{display:flex;gap:10px;align-items:baseline;font-weight:600}
+.incl li::before{content:"✓";color:var(--apri-ink);font-weight:800;flex:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media print{.nav,.hero,.topics,.final,footer,.g-tools,#months,#doctor,#faq,.trustband{display:none}#guide{display:block!important}}
 </style>
@@ -156,6 +176,7 @@ footer .wrap{display:grid;gap:10px;font-size:14px;color:var(--soft)}
       <a href="#months">Month by month</a>
       <a href="#doctor">When to call</a>
       <a href="#free-guide">Free guide</a>
+      <a href="#plan">30-Day Plan</a>
     </nav>
   </div>
 </header>
@@ -170,6 +191,7 @@ footer .wrap{display:grid;gap:10px;font-size:14px;color:var(--soft)}
       <ul class="points">
         <li>Based on AAP, CDC, WHO and NHS guidance</li>
         <li>Plain words, no scare stories</li>
+        <li>Want a full routine? See the <a href="#plan">30-Day Calm Baby Plan</a></li>
         <li>Made for 3am, readable in one minute</li>
       </ul>
     </div>
@@ -280,6 +302,60 @@ footer .wrap{display:grid;gap:10px;font-size:14px;color:var(--soft)}
   </div>
 </section>
 
+<section class="band plan" id="plan">
+  <div class="wrap plan-grid">
+    <div class="plan-info">
+      <span class="tag">Step-by-step program</span>
+      <h2>The 30-Day Calm Baby Plan</h2>
+      <p class="muted" style="font-size:18px;max-width:36em">The free guide tells you what matters. The plan tells you what to do, day by day, for a whole month: a simple daily routine for sleep, feeding, soothing and play, matched to your baby's age.</p>
+      <img class="plan-img" src="img/plan.webp" width="1200" height="896" alt="The 30-Day Calm Baby Plan printed planner on a table with baby socks and a rattle">
+      <div class="weeks" id="weeks"></div>
+    </div>
+    <div class="plan-card" id="plan-buy">
+      <form class="form" id="planForm" name="program" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+        <input type="hidden" name="form-name" value="program">
+        <input type="hidden" name="product" value="30-day-plan-9.99">
+        <input type="hidden" name="source" class="src" value="direct">
+        <p hidden><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+        <div class="price"><b>$9.99</b><span class="muted">one-time, no subscription</span></div>
+        <ul class="incl">
+          <li>30 daily step cards (5 minutes to read)</li>
+          <li>Printable sleep, feeding and diaper trackers</li>
+          <li>Two versions: 0–3 months and 3–6 months</li>
+          <li>Short video lessons for each week</li>
+          <li>PDF to download, print or keep on your phone</li>
+        </ul>
+        <div>
+          <label for="pname">First name</label>
+          <input type="text" id="pname" name="name" autocomplete="given-name" placeholder="Emma">
+        </div>
+        <div>
+          <label for="pemail">Email</label>
+          <input type="email" id="pemail" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="page">Which version do you need?</label>
+          <select id="page" name="version">
+            <option value="0-3m">0–3 months</option>
+            <option value="3-6m">3–6 months</option>
+            <option value="expecting">I'm still expecting</option>
+          </select>
+        </div>
+        <label class="check" for="pconsent"><input type="checkbox" id="pconsent" name="consent" value="yes" required> <span>Email me my access link and occasional baby care tips. Unsubscribe anytime.</span></label>
+        <p class="err" id="perr" role="alert"></p>
+        <button class="btn" type="submit" id="psubmit">Get the 30-Day Plan</button>
+        <p class="small muted">Leave your email and we'll send your personal link to get the plan. One-time purchase, no subscription.</p>
+      </form>
+      <div class="thanks" id="pthanks" hidden>
+        <div class="tick"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 14l5 5L21 7" stroke="#2a6c83" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h2>Your spot is saved</h2>
+        <p class="muted">Check your inbox: we'll email you your personal link to get the 30-Day Calm Baby Plan. If you don't see it, look in Promotions or Spam.</p>
+        <p class="note" id="ppreviewNote" hidden>Preview mode: this copy of the page doesn't collect emails. Once the site is published (for example on Netlify), every request is saved.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band trustband" style="padding-top:0">
   <div class="wrap">
     <h2>Why parents can trust what they find here</h2>
@@ -298,6 +374,7 @@ footer .wrap{display:grid;gap:10px;font-size:14px;color:var(--soft)}
     <details><summary>Is the guide really free?</summary><p>Yes. Enter your email and the guide opens on this page right away.</p></details>
     <details><summary>Who is it for?</summary><p>Parents and carers of babies from birth to six months, and parents-to-be who want to feel ready.</p></details>
     <details><summary>Is this medical advice?</summary><p>No. It is educational content based on public health guidance. Always follow your pediatrician's advice for your own baby.</p></details>
+    <details><summary>What is the 30-Day Calm Baby Plan?</summary><p>A paid step-by-step program ($9.99, one-time): a daily routine for a whole month with trackers and short video lessons. The free guide is the basics; the plan walks you through each day.</p></details>
     <details><summary>Where can I watch the videos?</summary><p>On TikTok and Instagram: search for "The First 180 Days". New videos every day.</p></details>
   </div>
 </section>
@@ -309,7 +386,7 @@ footer .wrap{display:grid;gap:10px;font-size:14px;color:var(--soft)}
       <h2>Six months go fast. Feel ready for each one.</h2>
       <p class="muted">Join free and get the starter guide today.</p>
     </div>
-    <a class="btn" href="#signup">Get the free guide</a>
+    <div style="display:grid;gap:12px;justify-items:start"><a class="btn" href="#signup">Get the free guide</a><a class="btn ghost" href="#plan">See the 30-Day Plan</a></div>
   </div>
 </section>
 </main>
@@ -423,6 +500,35 @@ form.addEventListener("submit", async ev => {
   }
 });
 
+const weeks = [
+  ["Week 1", "A gentle rhythm", "Feed, wake, sleep: wake windows by age and a feeding and sleep log."],
+  ["Week 2", "Calmer evenings", "A soothing toolkit for fussy hours, gas relief and a bedtime routine."],
+  ["Week 3", "Play that builds skills", "10 minutes a day of tummy time, massage and play for your baby's age."],
+  ["Week 4", "Confident parents", "Milestone check, questions for your pediatrician, and a plan that lasts."]
+];
+$("#weeks").innerHTML = weeks.map(([w, t, d]) => `<div class="week"><span>${w}</span><h3>${t}</h3><p class="muted small">${d}</p></div>`).join("");
+document.querySelectorAll(".src").forEach(el => { el.value = $("#source").value; });
+
+const pform = $("#planForm"), pemail = $("#pemail"), perr = $("#perr"), pbtn = $("#psubmit");
+pform.addEventListener("submit", async ev => {
+  ev.preventDefault();
+  perr.textContent = "";
+  const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(pemail.value.trim());
+  pemail.setAttribute("aria-invalid", ok ? "false" : "true");
+  if (!ok) { perr.textContent = "Please enter a valid email address."; pemail.focus(); return; }
+  if (!$("#pconsent").checked) { perr.textContent = "Please tick the box so we can email you your link."; return; }
+  pbtn.disabled = true; pbtn.textContent = "Sending…";
+  try {
+    const res = await send(pform);
+    pform.hidden = true;
+    $("#pthanks").hidden = false;
+    $("#ppreviewNote").hidden = res !== "preview";
+  } catch (e) {
+    perr.textContent = "Something went wrong. Please check your connection and try again.";
+  } finally {
+    pbtn.disabled = false; pbtn.textContent = "Get the 30-Day Plan";
+  }
+});
 $("#copyGuide").addEventListener("click", async () => {
   const text = guide.map(([t, l]) => t + "\n" + l.map(x => "• " + x).join("\n")).join("\n\n");
   try { await navigator.clipboard.writeText("The First 180 Days: starter guide\n\n" + text); $("#copyGuide").textContent = "Copied"; }
