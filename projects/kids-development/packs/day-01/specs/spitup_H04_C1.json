@@ -1,0 +1,134 @@
+{
+ "out": "/home/user/-aivalit-workspace/projects/kids-development/packs/day-01/spitup_H04_C1.mp4",
+ "music": "/tmp/claude-0/s/625730526899/scratchpad/w2/m8.mp3",
+ "music_vol": 0.5,
+ "segments": [
+  {
+   "src": "i81.png",
+   "zoom": {
+    "to": 1.15,
+    "x": 0.5,
+    "y": 0.45
+   },
+   "dur": 3.0,
+   "audio": 0
+  },
+  {
+   "src": "c82.mp4",
+   "start": 0,
+   "dur": 5.1,
+   "layout": "box",
+   "y": 240,
+   "flash": true
+  },
+  {
+   "src": "c83.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c84.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c85.mp4",
+   "dur": 4.0,
+   "audio": 0.6
+  },
+  {
+   "src": "i85.png",
+   "dur": 3.0,
+   "zoom": {
+    "to": 1.1,
+    "x": 0.5,
+    "y": 0.45
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 2.95,
+   "style": "Big",
+   "text": "Stop changing outfits\n5x a day. *Try this*"
+  },
+  {
+   "t0": 3.1000000000000005,
+   "t1": 5.6000000000000005,
+   "style": "Bot",
+   "text": "Tiny tummy + a valve\nthat's still *loose*"
+  },
+  {
+   "t0": 5.7,
+   "t1": 8.0,
+   "style": "Bot",
+   "text": "So milk slips back up.\nPeaks ~*4 mo*, fades by ~1 yr"
+  },
+  {
+   "t0": 8.2,
+   "t1": 12.100000000000001,
+   "style": "Top",
+   "text": "Smaller feeds,\n*burp* halfway through"
+  },
+  {
+   "t0": 12.3,
+   "t1": 16.099999999999998,
+   "style": "Top",
+   "text": "Keep baby *upright*\n20–30 min after"
+  },
+  {
+   "t0": 16.3,
+   "t1": 20.099999999999998,
+   "style": "Top",
+   "text": "Happy & gaining weight?\nA *happy spitter*"
+  },
+  {
+   "t0": 20.3,
+   "t1": 23.099999999999998,
+   "style": "Top",
+   "text": "Usually just\n*laundry*, not a problem"
+  },
+  {
+   "t0": 20.3,
+   "t1": 23.099999999999998,
+   "style": "CTA",
+   "text": "The 0–6 month guide → link in bio"
+  },
+  {
+   "t0": 16.3,
+   "t1": 23.099999999999998,
+   "style": "Note",
+   "text": "Forceful vomiting, green or bloody spit-up,\nor poor weight gain? Call your pediatrician."
+  }
+ ],
+ "hud": [
+  {
+   "t0": 3.0,
+   "t1": 8.100000000000001,
+   "kicker": "01 · STOMACH VALVE",
+   "title": "The loose little door",
+   "x": 60,
+   "y": 70
+  }
+ ],
+ "callouts": [
+  {
+   "t0": 3.4000000000000004,
+   "t1": 8.100000000000001,
+   "x": 562,
+   "y": 847,
+   "lx": 820,
+   "ly": 560,
+   "label": "VALVE"
+  },
+  {
+   "t0": 4.2,
+   "t1": 8.100000000000001,
+   "x": 517,
+   "y": 1207,
+   "lx": 300,
+   "ly": 1560,
+   "label": "STOMACH"
+  }
+ ],
+ "src_dir": "/tmp/claude-0/s/625730526899/scratchpad/w2"
+}

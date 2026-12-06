@@ -1,0 +1,28 @@
+{"out":"head.mp4","music":"music.mp3","music_vol":0.5,
+ "segments":[
+  {"src":"v1.mp4","dur":4.6,"audio":0.7},
+  {"src":"h2.png","dur":1.6,"layout":"box","y":240,"zoom":{"to":1.25,"x":0.7,"y":0.7}},
+  {"src":"h3.png","dur":4.2,"layout":"box","y":240,"flash":true,"zoom":{"to":1.08,"x":0.6,"y":0.7}},
+  {"src":"h3.png","dur":4.0,"layout":"box","y":240,"zoom":{"to":1.35,"x":0.4,"y":0.72}},
+  {"src":"h5.png","dur":3.6,"zoom":{"to":1.15,"x":0.55,"y":0.5}},
+  {"src":"tummy.mp4","start":0.5,"dur":4.0},
+  {"src":"v6.mp4","dur":4.2,"audio":0.7}
+ ],
+ "captions":[
+  {"t0":0.15,"t1":4.5,"style":"Big","text":"Why is your baby's\nhead so *wobbly*?"},
+  {"t0":4.7,"t1":6.2,"style":"Top","text":"Let's look inside"},
+  {"t0":6.4,"t1":10.4,"style":"Bot","text":"A newborn's head is about\n*a quarter* of their length"},
+  {"t0":10.6,"t1":14.4,"style":"Bot","text":"…and the neck muscles\nare still *learning*"},
+  {"t0":14.6,"t1":18.1,"style":"Top","text":"Tummy time on your chest\n*counts too*"},
+  {"t0":18.3,"t1":22.3,"style":"Top","text":"Short sessions,\nseveral times a day"},
+  {"t0":22.5,"t1":26.6,"style":"Top","text":"Around 4 months:\n*head steady*"},
+  {"t0":23.8,"t1":26.6,"style":"CTA","text":"The 0–6 month guide → link in bio"},
+  {"t0":22.5,"t1":26.6,"style":"Note","text":"Always support the head and neck when you pick your baby up."}
+ ],
+ "hud":[{"t0":6.3,"t1":10.4,"kicker":"01 · THE HEAVY HEAD","title":"Big head, small body","x":60,"y":70},
+        {"t0":10.5,"t1":14.4,"kicker":"02 · NECK EXTENSORS","title":"The muscles that lift it","x":60,"y":70}],
+ "callouts":[{"t0":6.9,"t1":10.4,"x":760,"y":1150,"lx":760,"ly":820,"label":"SKULL"},
+             {"t0":10.9,"t1":14.4,"x":416,"y":1281,"lx":300,"ly":930,"label":"NECK MUSCLES"},
+             {"t0":11.4,"t1":14.4,"x":430,"y":1416,"lx":330,"ly":1600,"label":"CERVICAL SPINE"}],
+ "numbers":[{"t0":7.2,"t1":10.4,"x":200,"y":560,"text":"1/4"}]
+}
