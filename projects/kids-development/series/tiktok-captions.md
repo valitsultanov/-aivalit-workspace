@@ -44,3 +44,33 @@ Almost rolling… but stuck? 😅 Here's the muscle that makes it happen
 2 games that help your baby roll. Did yours roll front→back or back→front first? 👇
 Full 0–6 month guide → link in bio
 #babymilestones #rollingover #babydevelopment #tummytime #momtok #newmom #babytips #firsttimemom
+
+## 08 Spit-up
+Spit-up after EVERY feed? 😩 Here's why it happens (it's a tiny loose "door") 🍼
+2 easy fixes + the signs that mean call the doctor. Save it 🔖
+Full 0–6 month guide → link in bio
+#spitup #babyreflux #newmom #momtok #newborn #babytips #parentingtips #firsttimemom
+
+## 09 4-month sleep regression
+Slept great… then month 4 hit? 😵 Your baby's brain just got an upgrade 🧠
+What's really happening + 2 things that help. Tag a tired parent 👇
+Full 0–6 month guide → link in bio
+#sleepregression #4monthsleepregression #babysleep #momtok #newmom #sleeptips #parentingtips #momlife
+
+## 10 Hiccups
+Hiccups AGAIN?! 😂 Here's the tiny muscle behind every "hic"
+Bonus: babies hiccup in the womb too 🤯 Did yours? 👇
+Full 0–6 month guide → link in bio
+#babyhiccups #hiccups #newborn #newmom #momtok #babytips #parentingtips #firsttimemom
+
+## 11 Grunting
+Your newborn grunts like a little piglet? 🐷 It's (usually) totally normal
+Why it happens + the one thing to watch for. Share with a new parent 💛
+Full 0–6 month guide → link in bio
+#newborn #newbornbaby #newmom #momtok #babytips #firsttimemom #parentingtips #newbornlife
+
+## 12 What newborns see
+Your baby can't see you from across the room 👀 This is what they actually see
+Bold black & white, 8–12 inches, color by ~4–5 months. Did you know? 👇
+Full 0–6 month guide → link in bio
+#babyvision #newborn #babydevelopment #momtok #newmom #babyfacts #firsttimemom #babytips
