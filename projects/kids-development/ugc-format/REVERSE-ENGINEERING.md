@@ -81,3 +81,8 @@ Not tested: Marketing Studio UGC (it only runs through its own avatar/product wi
 - Start frames generated from a text prompt with `seedream_v5_pro` (35mm f/1.4, real skin, film grain): jobs `fc804f50…` (selfie, felt lungs, baby on back) and `c35742d4…` (baby held upright). Much less plastic than GPT/Soul frames. Keep both frames from the same model: 5.5 and Pro give different faces. Reject frames with a baby sleeping prone (safe-sleep).
 - Talking takes on MAGI-2 1080p, 28 s each (~140 cr total): A `28579c89-4e62-45f2-935d-fcadae25170d`, B `3e580f50-26af-46b0-80fa-fbdaf7722401`. Glance ratings 3/3–4/3/3. A was clean; B repeated "arching", removed by a 0.9 s jump cut.
 - Final: `ugc-hiccups.mp4` (55 s) from `spec-hiccups.json`, diaphragm hologram cut-in at A 11.4 s.
+
+## 8. Grunting video: one 42 s take on Happy Wan (2026-12-08)
+- Start frame: Seedream 5 Pro with the hiccups frames as identity references (`457a9626-99aa-4085-b03d-f09011aeef61`); the phone she held was cropped out (prompting "front-camera selfie" draws the phone into the shot, so ask for "POV from the phone" or crop).
+- Talking take: `happy_wan` 720p, 42 s, one take (`4b8b7e15-ca35-4c79-857b-8d8a0adf6e13`, ~115 cr). Glance: lips 4, voice 4, hands 3, baby 3, overall 3; no repeated or missing words. It sat in the queue ~50 min (MAGI-2 ~10 min).
+- Final `ugc-grunting.mp4` (42 s) from `spec-grunting.json`, nasal-passage hologram cut-in at 9.8 s. Total ≈ 120 cr, versus ≈ 145 for the two-take MAGI-2 build.
