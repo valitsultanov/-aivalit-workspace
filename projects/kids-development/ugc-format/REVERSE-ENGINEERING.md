@@ -48,3 +48,21 @@ Technique: presenter = a fixed character (one reference image), Seedance 2.5 wit
 - **Speech:** Seedance 2.5, omni_reference + start_image, 720p, 27 s + 29 s (jobs ecfd6e5a-d155-4f15-8622-4557762a8218 / 9f53411d-2e11-4c56-aa9c-f227a231e480), about 400 credits. She said the text almost word for word. Higgsfield rated the lip-sync 3.5/5 (take A) and 4/5 (take B).
 - **Edit:** `python3 tools/combo/ugc_build.py spec-gas-test.json`. 3.4 s hologram cut-in over the line "soft and slow" while her voice keeps running, word-by-word serif captions (timings from the transcript), CTA pill at the end, an "AI-generated" label.
 - **Known issues:** slight warping of the fingers against the prop (A 14–22 s, B 8–11 s). At the end of B there may be a stumble on "Comment G… GAS" (that's how the transcript reads it): check by ear.
+
+## 6. Cost A/B: talking presenter, same script as take A (2026-12-08)
+Same start image (p1, job 9f0cd25d…), same prompt and the same 9 lines. Ratings come from a Higgsfield glance analysis (lip-sync / voice / hands / overall UGC, out of 5).
+
+| Model | Settings | Credits / ~28 s | Lips | Voice | Hands | Overall | Notes | Job |
+|---|---|---|---|---|---|---|---|---|
+| Seedance 2.5 (test #1) | 720p, omni_reference | ~200 | 3.5–4 | 3.5–4 | ~3 | — | baseline | ecfd6e5a… |
+| **MAGI-2** | 1080p, native audio | **70** | 3.6 | 3.7 | 3.0 | 3.4 | follows the prop actions precisely; passed the listening check | e0239597-c9c8-4eb7-bc33-f6795c26f4e8 |
+| **Wan 3.0 Prime** | 720p, native audio | 77 | 3 | **4** | 3 | **4** | most natural voice and best overall rating | 856ce21b-0450-4fd3-8714-2d49243e37e3 |
+| Wan 2.7 + TTS | 720p, 2×12 s, audio_references (seed_audio "Chloe") | ~47 | 3.4 | 3.6 | 2.8 | 3.5 | we control the text and voice; visible jump at the join (cover it with a cut-in) | 8ab863bc… / f5f5eefe… |
+| Kling 4.0 | 720p, image-to-video | 70 | 3 | 3 | 3 | 3 | **repeated a line** ("It's not bad parenting" twice) | 299566b8-36d4-4901-8fc8-0428b58e2d2d |
+| Wan 3.0 | 720p, native audio | 42 | 3 | 3 | 3 | 3 | cheapest; sync drifts at the end | b3ccbc65-f5dc-4ef0-85ad-9a168bd28b05 |
+
+**Takeaways**
+- MAGI-2 and Wan 3.0 Prime match or beat Seedance at about a third of the cost. Use them as the default for talking takes.
+- When the script has to be word-perfect, use Wan 2.7 + TTS (the cheapest route with a controlled voice) and hide the join behind a hologram cut-in.
+- Every model still warps the hands while they touch the prop. Keep prop handling short and cover it with a cut-in.
+- Not tested yet: Cinema Studio 3.0 (75 cr/15 s at 720p), Marketing Studio UGC (75 cr/15 s), MiniMax H3 2K + audio reference (30 cr/15 s), and Sync Lipsync 3 on top of a silent take from the best-looking model.
