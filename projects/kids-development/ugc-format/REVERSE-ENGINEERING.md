@@ -65,4 +65,14 @@ Same start image (p1, job 9f0cd25d…), same prompt and the same 9 lines. Rating
 - MAGI-2 and Wan 3.0 Prime match or beat Seedance at about a third of the cost. Use them as the default for talking takes.
 - When the script has to be word-perfect, use Wan 2.7 + TTS (the cheapest route with a controlled voice) and hide the join behind a hologram cut-in.
 - Every model still warps the hands while they touch the prop. Keep prop handling short and cover it with a cut-in.
-- Not tested yet: Cinema Studio 3.0 (75 cr/15 s at 720p), Marketing Studio UGC (75 cr/15 s), MiniMax H3 2K + audio reference (30 cr/15 s), and Sync Lipsync 3 on top of a silent take from the best-looking model.
+
+**Realism round** (first 4 lines only, ~12 s):
+
+| Model | Settings | Credits | Lips | Voice | Hands | Overall | Notes | Job |
+|---|---|---|---|---|---|---|---|---|
+| Cinema Studio 3.0 | 720p, 15 s, native audio | 75 | 3 | **2** | 3 | 3 | **garbled speech** at 5–8 s; looks great, the audio fails | ab046f8a-ea9a-4e63-b17b-a01e0742a1e4 |
+| FLUX 3 Video | 720p, 15 s, native audio | 90 | 3.4 | 3.6 | 2.8 | 3.3 | voice goes hushed and synthetic mid-take | ffad655f-1f49-487d-8622-ebfc511d3334 |
+| MiniMax H3 + TTS | 2K, 12 s, image_references + audio_references | ~30 | 3.4 | 3.6 | 2.8 | 3.2 | sharpest picture (1440×2560); mouth keeps moving after the audio ends | 69750a43-807d-466b-8ed7-3edb0c9bab45 |
+
+None of the "premium" models beat Wan 3.0 Prime (overall 4/5) or MAGI-2. **Decision: use Wan 3.0 Prime / MAGI-2 for talking takes.** MiniMax H3 is worth keeping for short 2K close-ups with our own voice.
+Not tested: Marketing Studio UGC (it only runs through its own avatar/product widget) and Sync Lipsync 3 on a silent take.
