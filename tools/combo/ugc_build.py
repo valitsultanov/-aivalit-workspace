@@ -93,8 +93,17 @@ def main():
              "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-ar", "48000", "-ac", "2", base_mp4])
         parts.append(base_mp4)
         v, hop = voiced_frames(src, a, b)
-        words = tk["text"].split()
-        al = align(words, v, hop)
+        if tk.get("lines"):
+            # [{"t0","t1","text"}] in seconds of the source clip: align words inside each line only
+            al = []
+            for ln in tk["lines"]:
+                i0 = max(0, int((ln["t0"] - a) / hop)); i1 = min(len(v), int((ln["t1"] - a) / hop))
+                sub = v.copy(); sub[:i0] = False; sub[i1:] = False
+                if not sub.any():
+                    sub[i0:i1] = True
+                al += align(ln["text"].split(), sub, hop)
+        else:
+            al = align(tk["text"].split(), v, hop)
         # chunk into groups of up to 3 words, break at punctuation
         chunk = []
         def flush():
@@ -127,7 +136,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Word,Instrument Serif,104,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
+Style: Word,Instrument Serif,118,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
 Style: CTA,Inter,58,&H00FFFFFF,&H00FFFFFF,&H003C8CFF,&H003C8CFF,-1,0,0,0,100,100,0,0,3,18,0,2,60,60,230,1
 Style: Lbl,Inter,26,&H99FFFFFF,&H99FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,6,0,9,40,40,40,1
 

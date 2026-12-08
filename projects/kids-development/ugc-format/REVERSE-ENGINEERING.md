@@ -42,3 +42,9 @@ Sources: Higgsfield analysis (transcript, shots), plus my own measurements of th
 6. **CTA 44–52 s:** "Comment GAS and I'll send you our 0–6 month guide (follow so I can message you)."
 
 Technique: presenter = a fixed character (one reference image), Seedance 2.5 with native speech (omni_reference + start_image, a 25–30 s monologue in one clip), 2 takes per video (selfie + phone on a shelf), cut-ins of our holograms, word-by-word captions, no music.
+
+## 5. Test #1: gas/colic (`ugc-gas-test.mp4`, 55.7 s)
+- **Presenter:** `p1.png` (selfie with the plush gut model) and `p2.png` (phone on a shelf, demo on the doll). Higgsfield jobs 9f0cd25d-b0f2-4d5f-89eb-2bc2b34c1d05 / 99a17851-9059-449d-a16a-9690506af9f4.
+- **Speech:** Seedance 2.5, omni_reference + start_image, 720p, 27 s + 29 s (jobs ecfd6e5a-d155-4f15-8622-4557762a8218 / 9f53411d-2e11-4c56-aa9c-f227a231e480), about 400 credits. She said the text almost word for word. Higgsfield rated the lip-sync 3.5/5 (take A) and 4/5 (take B).
+- **Edit:** `python3 tools/combo/ugc_build.py spec-gas-test.json`. 3.4 s hologram cut-in over the line "soft and slow" while her voice keeps running, word-by-word serif captions (timings from the transcript), CTA pill at the end, an "AI-generated" label.
+- **Known issues:** slight warping of the fingers against the prop (A 14–22 s, B 8–11 s). At the end of B there may be a stumble on "Comment G… GAS" (that's how the transcript reads it): check by ear.
