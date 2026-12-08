@@ -76,3 +76,8 @@ Same start image (p1, job 9f0cd25d…), same prompt and the same 9 lines. Rating
 
 None of the "premium" models beat Wan 3.0 Prime (overall 4/5) or MAGI-2. **Decision: use Wan 3.0 Prime / MAGI-2 for talking takes.** MiniMax H3 is worth keeping for short 2K close-ups with our own voice.
 Not tested: Marketing Studio UGC (it only runs through its own avatar/product widget) and Sync Lipsync 3 on a silent take.
+
+## 7. Hiccups video: Seedream 5 Pro frames + MAGI-2 (2026-12-08)
+- Start frames generated from a text prompt with `seedream_v5_pro` (35mm f/1.4, real skin, film grain): jobs `fc804f50…` (selfie, felt lungs, baby on back) and `c35742d4…` (baby held upright). Much less plastic than GPT/Soul frames. Keep both frames from the same model: 5.5 and Pro give different faces. Reject frames with a baby sleeping prone (safe-sleep).
+- Talking takes on MAGI-2 1080p, 28 s each (~140 cr total): A `28579c89-4e62-45f2-935d-fcadae25170d`, B `3e580f50-26af-46b0-80fa-fbdaf7722401`. Glance ratings 3/3–4/3/3. A was clean; B repeated "arching", removed by a 0.9 s jump cut.
+- Final: `ugc-hiccups.mp4` (55 s) from `spec-hiccups.json`, diaphragm hologram cut-in at A 11.4 s.
