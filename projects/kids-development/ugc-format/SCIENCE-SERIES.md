@@ -39,3 +39,8 @@ Hologram: newborn brain cycling between deep-blue slow waves and orange active-s
 > brain. Cycles get longer around three to four months. Comment NAP, and I'll send you our free zero-to-six-month guide.
 
 Facts: infant sleep cycle ~50–60 min vs ~90 min in adults; ~50% active (REM-like) sleep in newborns; consolidation and longer cycles from ~3–4 months.
+
+## Build log (2026-12-09)
+- Takes: Happy Wan 720p 44 s, one take each, no repeats/stutters (glance transcript check). Science part ends at 15.1 s (HUNGRY), 17.1 s (SPIT), 18.7 s (NAP).
+- Holograms (12 s) with the burned "Why does…?" question (`tools/combo/hook_caption.py`), slowed with setpts ×1.27 / ×1.43 / ×1.56 to cover the science part, then cut-in at take 0, at=0 (presenter audio continues under it).
+- Output: `sci-hungry.mp4`, `sci-spit.mp4`, `sci-nap.mp4` (44 s, 1080×1920), specs `spec-sci-*.json`. CTA pill in the last ~5 s, AI label throughout.
