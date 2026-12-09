@@ -20,7 +20,9 @@
 | `R7_mono_almaty_zapekanka.mp4` | **Монолог** · Алматы | то же, обычная кухня → реальная пара (запеканка) | Happy Wan |
 | `R8_mono_tashkent_dastarkhan.mp4` | **Монолог** · Ташкент | то же, той → дастархан до/после | Happy Wan |
 
-Тексты монологов: [MONOLOGUES.md](MONOLOGUES.md).
+| `D1_mama_tort.mp4` | **Мини-драма** · «Торт как вчерашний» | мама и дочка на провинциальной кухне, ссора → объявление → «до/после», субтитры | Happy Wan |
+
+Тексты монологов: [MONOLOGUES.md](MONOLOGUES.md). Сценарий драмы: [DRAMA_mama_tort.md](DRAMA_mama_tort.md) (сборка: `python3 scripts/build_drama.py`).
 
 ## Исходники
 
