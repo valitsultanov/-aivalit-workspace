@@ -39,3 +39,9 @@ Hook caption: `Crying *after* every feed? Is it *enough*?`
 > zero-to-six-month guide.
 
 Facts: ≥6 wet diapers/day from day 5–6; regain birth weight by 10–14 days; relaxed hands = satiety cue; cluster feeding normal (AAP, NHS, La Leche League).
+
+## Build log (2026-12-09)
+- Frames (Seedream 5 Pro, identity refs = grunting/hiccups frames): CRY `dab3547e…` (evening lamp), SLEEP `ca2a5b26…` (night, crib), MILK `d6652388…` (day, sofa). Prompting "shot from the phone's point of view, no phone visible" kept the phone out.
+- Hook clips, Happy Wan 4 s 720p text-to-video with crying audio: `d6f172af…` (screaming in arms), `6995a7ac…` (put down → wakes), `439659a9…` (hungry rooting). Pain caption burned in with `tools/combo/hook_caption.py`, audio loudnormed.
+- Talking takes, Happy Wan 720p: CRY 40 s `67afb0f3-8c09-4d67-b9f1-b1a7e7172605`, SLEEP 38 s `749038ad-73b6-45fd-8335-8bd90ce658f1`, MILK 38 s `5075847c-ed68-481c-b932-f4b369d3b5b5`. All three verbatim, no repeats (glance: lips 3, voice 3–4). Render ~30–35 min each, in parallel.
+- Finals: `pain-cry.mp4` (44 s), `pain-sleep.mp4` (42 s), `pain-milk.mp4` (42 s); specs `spec-*.json`. Total spend ≈ 360 cr.
