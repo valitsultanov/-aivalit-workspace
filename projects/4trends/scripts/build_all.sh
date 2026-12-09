@@ -13,3 +13,8 @@ $S --before $P/05_sosiski_v_teste_before.jpg --after $P/05_sosiski_v_teste_after
 $S --intro media/v22_ugc_night_ru_happywan.mp4 --before media/gen_before_profiteroles.jpg --after media/gen_after_profiteroles.jpg --hook "Узнала себя?" --after-caption "Ты отвечаешь за вкус. За фото — мы" --out reels/R2_ugc_profiteroles.mp4
 # R3: кино-контраст (MAGI-2 макро) → жалкое фото «до» → «после»
 $S --intro media/v21_cinematic_profiteroles_magi2.mp4 --before media/gen_before_profiteroles.jpg --after media/gen_after_profiteroles.jpg --hook "5 часов работы. 5 секунд на фото" --after-caption "Твоя работа заслуживает этого кадра" --out reels/R3_cinematic_profiteroles.mp4
+# --- СНГ ---
+# R4: Ташкент — UGC «на той» → дастархан до/после с AI-переходом
+$S --intro media/v41_ugc_tashkent_happywan.mp4 --before media/gen_before_dastarkhan.jpg --after media/gen_after_dastarkhan.jpg --morph media/v52_dastarkhan_happywan.mp4 --hook "Всё утро готовила на той" --after-caption "Тот же телефон. Тот же дастархан" --out reels/R4_cis_tashkent_dastarkhan.mp4
+# R5: Алматы — UGC «торт на той» → реальная пара (сырный пирог)
+$S --intro media/v40_ugc_almaty_happywan.mp4 --before examples/pairs/08_syrny_pirog_before.jpg --after examples/pairs/08_syrny_pirog_after.jpg --morph media/v32_pirog_happywan.mp4 --hook "Узнала себя?" --after-caption "Ты отвечаешь за вкус. За фото — мы" --out reels/R5_cis_almaty_pirog.mp4

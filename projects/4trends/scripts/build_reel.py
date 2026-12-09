@@ -32,6 +32,14 @@ def esc(t):
     return t.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
 
 
+def balanced(text, width):
+    """Перенос на строки примерно равной длины, без одиноких слов в конце."""
+    if len(text) <= width:
+        return [text]
+    n = -(-len(text) // width)
+    return textwrap.wrap(text, -(-len(text) // n) + 3)
+
+
 def label(text, y, size, font, color="white", box=None):
     b = f":box=1:boxcolor={box}:boxborderw=28" if box else ""
     return (f"drawtext=fontfile={font}:text='{esc(text)}':fontsize={size}:fontcolor={color}"
@@ -84,7 +92,7 @@ def main():
     if a.intro:
         norm_video(a.intro, f"{tmp}/0.mp4"); parts.append(f"{tmp}/0.mp4")
     # ломаем по предложениям, потом по ширине — чтобы «— с противня» не отрывалось от «Фото»
-    hook = [l for s in a.hook.replace(". ", ".\n").split("\n") for l in textwrap.wrap(s, 22)]
+    hook = [l for s in a.hook.replace(". ", ".\n").split("\n") for l in balanced(s, 20)]
     ov = [label("ДО", 120, 64, F_HEAD, "white", box="0x00000099")]
     ov += [label(l, 1540 + i * 84, 60, F_HEAD, "white", box="0x000000AA") for i, l in enumerate(hook)]
     still(a.before, 1.8, f"{tmp}/1.mp4", ov); parts.append(f"{tmp}/1.mp4")
