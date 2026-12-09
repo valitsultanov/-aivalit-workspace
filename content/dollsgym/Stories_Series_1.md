@@ -1,4 +1,24 @@
-# Dolls Gym: серия сторис №1 (тест переходов по ссылке)
+# Dolls Gym: сторис (тест переходов по ссылке)
+
+## Серия «Узнай себя» (основная, 7 кадров) — публиковать её
+
+Картинки: https://dollsgym-home.higgsfield.app/stories/dollsgym-recognition-1.jpg … `-7.jpg`
+
+| # | Шаг формулы | Текст на кадре | Что добавить в Instagram |
+|---|---|---|---|
+| 1 | Дай угадаю | Let me guess… You’re exhausted by 9 pm | — |
+| 2 | Ты уже пробовала | the gym card, 400 saved reels, “from Monday” | Стикер-эмодзи-слайдер 😩 (можно без) |
+| 3 | Не получилось | And it didn’t stick. No, you’re not lazy. | Опрос **«That’s me 🙋‍♀️ / Not me»** по центру |
+| 4 | Вот почему | Here’s why: gym confusing / reels not a plan / 60 min | — |
+| 5 | Ты ищешь | So you’re looking for a plan that fits YOUR day | Опрос **«Yes, please / I’m good»** (по желанию) |
+| 6 | Ответ найден | Found it: 20 minutes. Your bedroom wall. No jumping. | Ссылка `https://dollsgym-home.higgsfield.app/?src=r6`, текст **SEE THE PLAN** |
+| 7 | Вот здесь | Your first 3 days are FREE · Tap the link | Ссылка `https://dollsgym-home.higgsfield.app/?src=r7` над стрелкой, текст **GET IT FREE** |
+
+Опрос на кадре 3 меряет **узнавание**: доля «That’s me» = насколько точно мы попали в боль.
+
+---
+
+## Серия №1 (запасная, 6 кадров)
 
 Цель: понять, сколько зрителей сторис реально переходят на сайт и оставляют заявку.
 Картинки 1080×1920 (скачать с телефона):
