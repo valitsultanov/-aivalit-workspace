@@ -189,3 +189,28 @@ Comment HOME and I'll DM you the first 3 days free 💗
 | Вс | 3 — «400 сохранённых» | Ссылка `?src=r3` + итоги недели |
 
 Метрика победителя: досмотры до 21-й секунды (где CTA) + число комментариев HOME. Лучший рилс → делаем 2 вариации хука на следующую неделю.
+
+## Базовое описание (одно на все рилсы, меняется только первая строка)
+
+```
+{ХУК}
+
+Not because you're lazy. The plan just wasn't built for your real life.
+
+✨ 20 minutes
+🧱 just your bedroom wall
+🤫 no jumping, knee-friendly
+📅 21 days, you always know what's next
+
+Comment HOME and I'll DM you the first 3 days free 💗
+Full plan in bio.
+
+#homeworkout #wallpilates #workoutforwomen #beginnerworkout #glutesworkout #athomeworkout #nojumpworkout #fitnessmotivation
+```
+
+Хуки:
+1. Let me guess: by 9 pm you're done 😮‍💨
+2. Let me guess: you paid for the gym and spent 20 min pretending to know the machines 🙃
+3. Let me guess: 400 saved workouts, zero done 📲
+4. Let me guess: you're starting again on Monday 📆
+5. Let me guess: your knees and your neighbors hate jumping workouts 🧹
