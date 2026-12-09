@@ -22,18 +22,23 @@ const ex = {
   dip: ['Chair dip', 'Hands on a sturdy chair edge, bend elbows to ~90°, press back up.', 'Feet close, knees bent', 'Legs straight'],
   jack: ['Jumping jack', 'Classic jacks at a steady pace. Breathe.', 'Step-out jacks (no jump)', 'Faster pace'],
   climb: ['Mountain climber', 'High plank, drive knees toward chest one at a time.', 'Slow step-in climbers', 'Faster pace'],
+  wbridge: ['Wall glute bridge', 'Lie on your back, feet flat on the wall, knees at 90°. Press feet into the wall and lift hips, squeeze 1 sec.', 'Feet lower on the wall', 'Single leg, other leg straight up'],
+  wpush: ['Wall push-up', 'Hands on the wall at chest height, body in one line, bend elbows and bring chest toward the wall.', 'Stand closer to the wall', 'Step feet further back'],
+  wside: ['Standing side leg lift', 'One hand on the wall, stand tall, lift the outer leg out to the side without leaning.', 'Smaller lift', '2-sec hold at the top'],
+  wroll: ['Wall roll-down', 'Back against the wall, feet a step forward. Roll the spine down one bone at a time, then roll back up.', 'Roll down halfway', 'Pause 3 breaths at the bottom'],
+  wangel: ['Wall angel', 'Back, head and arms against the wall, slide arms up and down like a snow angel. Great for posture.', 'Smaller range', 'Slow 4-sec lift'],
   superman: ['Superman hold', 'On your belly, lift arms, chest and legs a little off the floor, hold.', 'Arms only', 'Add small flutters'],
 };
 
 const workouts = {
   A: { name: 'Workout A · Glutes & Legs', time: '20 min', rounds: 3, list: [['squat', '15'], ['glute', '15'], ['lunge', '10 / leg'], ['kick', '12 / leg'], ['side', '12 / leg'], ['wall', '30 sec']] },
   B: { name: 'Workout B · Core & Posture', time: '18 min', rounds: 3, list: [['plank', '30 sec'], ['dead', '10 / side'], ['bird', '8 / side'], ['cross', '12 / side'], ['side_pl', '20 sec / side'], ['superman', '20 sec']] },
-  C: { name: 'Workout C · Full Body Burn', time: '20 min', rounds: 3, list: [['jack', '30 sec'], ['squat', '12'], ['push', '8–10'], ['climb', '30 sec'], ['dip', '10'], ['glute', '15']] },
+  C: { name: 'Workout C · Wall Pilates', time: '20 min', rounds: 3, list: [['wbridge', '15'], ['wpush', '10–12'], ['wall', '30 sec'], ['wside', '12 / leg'], ['wroll', '6 slow'], ['wangel', '10']] },
 };
 
 // 21-day calendar. W = 25-min walk, S = stretch / rest.
 const plan = ['A', 'B', 'W', 'C', 'A', 'S', 'W', 'B', 'A', 'W', 'C', 'B', 'S', 'W', 'A', 'C', 'W', 'B', 'A', 'S', 'C'];
-const label = { A: 'Glutes & Legs', B: 'Core', C: 'Full body', W: 'Walk 25 min', S: 'Stretch / rest' };
+const label = { A: 'Glutes & Legs', B: 'Core', C: 'Wall Pilates', W: 'Walk 25 min', S: 'Stretch / rest' };
 
 const weeks = [
   ['Week 1 · Learn it', '3 rounds. Rest 30 sec between exercises, 60 sec between rounds. Use the easier version if form breaks.'],
@@ -99,13 +104,13 @@ function build(full) {
     <div class="blob" style="width:60mm;height:60mm;right:40mm;top:110mm"></div>
     <div class="logo">Dolls Gym</div>
     <h1>${full ? 'The 21-Day<br>Home Plan' : 'The 3-Day<br>Home Starter'}</h1>
-    <p>${full ? '20 minutes a day. No equipment. No gym membership. Glutes, core and full-body workouts you can do in your bedroom.' : 'Three short workouts to try the Dolls Gym method at home. 20 minutes, no equipment.'}</p>
-    <p style="margin-top:4mm"><span class="pill">No equipment</span><span class="pill">20 min</span><span class="pill">Beginner friendly</span></p>
+    <p>${full ? '20 minutes a day. No equipment. No gym membership. Glutes, core and wall Pilates you can do in your bedroom. Low impact, no jumping.' : 'Three short workouts to try the Dolls Gym method at home: glutes, core and wall Pilates. 20 minutes, no equipment.'}</p>
+    <p style="margin-top:4mm"><span class="pill">No equipment</span><span class="pill">20 min</span><span class="pill">Low impact</span></p>
     <p class="small" style="color:#fff;margin-top:10mm">dollsgym.ai · for personal use only</p></section>`);
 
   n++;
   pages.push(`<section class="pg"><h2>Start here</h2>
-    <p>This plan is built for real life: a small room, no equipment and about 20 minutes. It trains glutes and legs, core and posture, and your whole body, with walks and stretch days in between so you recover.</p>
+    <p>This plan is built for real life: a small room, no equipment and about 20 minutes. It trains glutes and legs, core and posture, and your whole body with low-impact wall Pilates (no jumping), with walks and stretch days in between so you recover.</p>
     <h3>The rules</h3>
     <ul><li><b>Show up, don’t go hard.</b> Finishing every day beats one perfect workout.</li>
     <li><b>Form first.</b> If a move hurts (not burns, hurts), switch to the easier version or skip it.</li>
