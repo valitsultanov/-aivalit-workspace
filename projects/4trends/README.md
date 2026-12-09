@@ -1,0 +1,33 @@
+# 4trends: пилот контента
+
+Контент для 4trends.app: сервис превращает фото изделий домашних кулинаров с телефона в кадры «как у фудстилиста».
+Стратегия, исследование и сценарии: **[STRATEGY.md](STRATEGY.md)**.
+
+## Готовые рилсы (`reels/`, 1080×1920)
+
+| Файл | Рубрика | Стиль | Модель перехода |
+|---|---|---|---|
+| `R1_babka_magi2.mp4` | Было / Стало | реализм, реальная пара | MAGI-2 |
+| `R1_babka_happywan.mp4` | Было / Стало | реализм, реальная пара | Happy Wan |
+| `R1_pirog_happywan.mp4` | Было / Стало | реализм, реальная пара | Happy Wan |
+| `R1_rolly_happywan.mp4` | Было / Стало | реализм, реальная пара | Happy Wan |
+| `R1_sosiski_happywan.mp4` | Было / Стало | реализм, реальная пара | Happy Wan |
+| `R2_ugc_profiteroles.mp4` | Узнала себя? | UGC-скетч с русской речью + сгенерированные до/после | Happy Wan |
+| `R3_cinematic_profiteroles.mp4` | 5 часов против 5 секунд | кино-макро + сгенерированные до/после | MAGI-2 |
+
+## Исходники
+
+- `examples/do_posle_style3_v3.pdf` — 10 реальных пар «до/после» от команды; `examples/pairs/` — вырезанные из него фото.
+- `examples/media_ids.tsv` — ID этих фото в Higgsfield (для повторных генераций).
+- `media/` — AI-сырьё: переходы (`v3x_*`), UGC (`v20`, `v22`), кино (`v21`), сгенерированные «плохие» и «хорошие» фото (`gen_*`). `media/jobs.tsv` — ID задач Higgsfield.
+- `assets/fonts/` — шрифты сайта (Unbounded, Golos Text, OFL) с латиницей и кириллицей.
+
+## Как пересобрать
+
+```bash
+bash scripts/build_all.sh          # все рилсы
+python3 scripts/build_reel.py -h   # одна пара: --before --after [--morph] [--intro] --hook --out
+```
+
+Генерация идёт через Higgsfield (Happy Wan, MAGI-2, GPT Image 2.6): `start_image` = фото «до», `end_image` = фото «после».
+Затраты пилота: около 120 кредитов.
