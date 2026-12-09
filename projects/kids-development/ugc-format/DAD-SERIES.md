@@ -26,5 +26,7 @@ Notes: the shirtless/skin-to-skin frame for D2 was flagged NSFW twice, so the da
 
 **D3 (HOLD).** Why do newborns need you to hold their head? Here's the anatomy. A newborn's head is big and heavy for their body, and the neck muscles can't hold it up yet. That's why it flops. So always support the head and neck. Cradle hold: head in the crook of your elbow. Shoulder hold: one hand behind the head and neck. Football hold: baby along your forearm, head in your palm. So if he holds the baby like a glass vase and is scared to move, show him these three. Head control usually comes around three to four months. Comment HOLD for our free zero-to-six-month guide.
 
-## Build log
-_pending_
+## Build log (2026-12-09)
+- Takes: Happy Wan 720p 44 s, one take each; glance transcript check: no repeats or stutters; D2 is voiced by the man only (woman gives one soft "mhm").
+- Hologram with burned question as cut-in at take 0, at=0, slowed to cover the science part: D1 18.7 s (x1.56), D2 16.0 s (x1.34), D3 13.6 s (x1.14).
+- Output: `dad-scared.mp4` (D1), `dad-scream.mp4` (D2), `dad-hold.mp4` (D3), specs `spec-dad-*.json`. Captions suggest "send to your partner / tag your partner".
