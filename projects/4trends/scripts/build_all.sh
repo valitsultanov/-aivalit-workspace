@@ -18,3 +18,7 @@ $S --intro media/v21_cinematic_profiteroles_magi2.mp4 --before media/gen_before_
 $S --intro media/v41_ugc_tashkent_happywan.mp4 --before media/gen_before_dastarkhan.jpg --after media/gen_after_dastarkhan.jpg --morph media/v52_dastarkhan_happywan.mp4 --hook "Всё утро готовила на той" --after-caption "Тот же телефон. Тот же дастархан" --out reels/R4_cis_tashkent_dastarkhan.mp4
 # R5: Алматы — UGC «торт на той» → реальная пара (сырный пирог)
 $S --intro media/v40_ugc_almaty_happywan.mp4 --before examples/pairs/08_syrny_pirog_before.jpg --after examples/pairs/08_syrny_pirog_after.jpg --morph media/v32_pirog_happywan.mp4 --hook "Узнала себя?" --after-caption "Ты отвечаешь за вкус. За фото — мы" --out reels/R5_cis_almaty_pirog.mp4
+# --- Монологи: понятная боль + «этот сервис» без названия (см. MONOLOGUES.md) ---
+$S --intro media/v60_mono_ru.mp4 --before $P/02_babka_shokolad_before.jpg --after $P/02_babka_shokolad_after.jpg --morph media/v31_babka_magi2.mp4 --hook "Сфоткала как есть" --after-caption "Без фотографа и уборки" --out reels/R6_mono_ru_babka.mp4
+$S --intro media/v61_mono_almaty.mp4 --before $P/06_syrnaya_zapekanka_before.jpg --after $P/06_syrnaya_zapekanka_after.jpg --hook "Сфоткала как есть" --after-caption "Без фотографа и уборки" --out reels/R7_mono_almaty_zapekanka.mp4
+$S --intro media/v62_mono_tashkent.mp4 --before media/gen_before_dastarkhan.jpg --after media/gen_after_dastarkhan.jpg --morph media/v52_dastarkhan_happywan.mp4 --hook "Сфоткала как есть" --after-caption "Красиво, как у фотографа" --out reels/R8_mono_tashkent_dastarkhan.mp4
