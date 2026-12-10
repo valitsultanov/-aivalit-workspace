@@ -20,7 +20,7 @@ pillar: B | len: 35 | emotion: hope | trigger: want | cta: IXIA | accent: #C8FF2
 hook: THE GOAL YOU'RE EMBARRASSED TO SAY OUT LOUD
 - Everyone has a life goal they're embarrassed to say out loud. || Hero whispers into hands @stat:🤫
 - Why does nobody plan those? || Viewer voice: open "?" loop
-- Run a marathon. Learn to surf. Finally call your dad. || Icons: medal, wave, phone with heart
+- Run a marathon. Learn to surf. Finally call your dad. || Icons: medal, wave, phone with heart @list:Run a marathon/Learn to surf/Call your dad
 - It's not "business". So it never gets a plan. || Business chart pushes the icons off the table @versus:BUSINESS GOALS · PLAN/LIFE GOALS · NO PLAN
 - In LIFE X it does. || Green door opens, icons get mission cards
 - Ten missions. Thirty-three days. Proof every step. || Cards 1–10, "33" ring, ✓ stamps
@@ -81,7 +81,7 @@ hook: THERE'S A GAME WITH NO LEVELS
 - It's called HAPPINESS. || Warm glowing word HAPPINESS @stat:HAPPINESS
 - A game about a happy life. Not a bigger one. || Big house shrinks into a cozy home with people
 - Because sometimes the next level… is just feeling good where you are. || Hero sits with friends, sunset
-- Send this to someone who needs to hear it. || Phone sends to a friend
+- Send this to someone who needs to hear it. || Phone sends to a friend @button:SEND TO SOMEONE ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's one small thing that made you happy this week?
 caption: HAPPINESS — a game with no levels. #thegamex
@@ -91,7 +91,7 @@ pillar: B | len: 35 | emotion: tension | trigger: debate | cta: IXIA | accent: #
 hook: YOUR BUSINESS IS GROWING. YOUR HEALTH ISN'T.
 - Your business is growing. Your health isn't. || Two bars: gold goes up, green goes down
 - Sound familiar? || Open "?" loop
-- Most founders fix it "later". || Calendar "LATER" stamped repeatedly
+- Most founders fix it "later". || Calendar "LATER" stamped repeatedly @cross:LATER
 - In THE GAME X, LIFE is a line just like BUSINESS. || Both doors same size
 - Same missions. Same proof. Same deadlines. || Cards side by side
 - So "later" gets a date. || "LATER" turns into "DAY 12"
@@ -108,7 +108,7 @@ hook: MEDIA ≠ BLOGGER
 - You don't film yourself every day. || Selfie-stick crossed out
 - You don't chase trends. || Trend arrow crossed out
 - You do your thing. The team turns it into stories. || Hero works; producer with camera nearby
-- Reality series. Short videos. A hero film. || Three thumbnails
+- Reality series. Short videos. A hero film. || Three thumbnails @list:Reality series/Short videos/A hero film
 - Your work talks. You don't have to. || Speech bubble from the work, not the hero
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's your thing that deserves a story? Tell us in 5 words.
@@ -133,10 +133,10 @@ pillar: B | len: 30 | emotion: excitement | trigger: share | cta: IXIA | accent:
 hook: "SOMEDAY" IS NOT A DATE
 - "Someday I'll go to Iceland." || Hero daydreaming of mountains
 - So when is someday? || Viewer voice: open "?" loop
-- "Someday" is not a date. || Calendar with no day called SOMEDAY
+- "Someday" is not a date. || Calendar with no day called SOMEDAY @cross:SOMEDAY
 - In LIFE X, adventure is a mission. || Ticket becomes a MISSION card
 - With a deadline. With proof. With people cheering. || Timer, ✓ photo, crowd
-- And suddenly "someday"… is day 27. || Calendar flips to 27, plane takes off
+- And suddenly "someday"… is day 27. || Calendar flips to 27, plane takes off @stat:DAY 27/✈
 - Send this to your "someday" travel buddy. || Two figures with backpacks
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's your "someday" adventure? Tag the person you'd take.
@@ -159,12 +159,12 @@ caption: Fear doesn't disappear. It gets a plan. #thegamex
 ## TGX-027 | Family is a line
 pillar: B | len: 30 | emotion: tenderness | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: WHEN DID YOU LAST PLAN TIME WITH FAMILY?
-- You plan meetings. You plan launches. || Calendar full of work blocks
+- You plan meetings. You plan launches. || Calendar full of work blocks @list:Meetings ✓/Launches ✓/Family?
 - When did you last plan time with family? || One tiny empty slot, "?"
 - In LIFE X, family can be a mission. || Green MISSION card "Sunday with mom"
 - Sounds strange to "gamify" love? || Heart with a game controller, "?"
-- It's not. It's just finally putting it on the calendar. || Heart moves into the calendar, gets a big block
-- Send this to someone you miss. || Phone sends a heart
+- It's not. It's just finally putting it on the calendar. || Heart moves into the calendar, gets a big block @stat:❤ → 📅
+- Send this to someone you miss. || Phone sends a heart @button:SEND ❤ ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: Is it weird to make family time a "mission"? Weird / Genius
 caption: Love deserves a calendar slot. #thegamex

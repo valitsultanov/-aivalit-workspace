@@ -11,7 +11,7 @@ Controller dissolves; the mountain gets real texture, a road appears
 Hero drops a card ""MY GOAL"" into a glowing box with an X
 The box spits out cards: MISSION 01, 02, 03…
 Hero runs, a ✓ PROOF stamp hits, a ladder step lights
-Camera icons pop around hero; small crowd appears cheering
+Camera icons pop around hero; small crowd appears cheering @versus:YOUR ACTIONS/A SHOW
 Crowd hearts rise; word ""REAL"" stamped
 Ixia orb glows; logo THE GAME X",If your life was a game — what's the ONE goal you'd bring? Write it in 3 words.,Your real goal. Real missions. A real show. This is THE GAME X. #thegamex #goals #reallifegame
 TGX-002,A,The 5-second explanation,EXPLAIN IT IN 5 SECONDS,ORIGINAL,25,50,curiosity,share,IXIA,"Someone asked me to explain THE GAME X in five seconds.
@@ -23,10 +23,10 @@ That's it.
 Okay, one more second: you don't play alone.
 Meet Ixia — link in bio.","A stopwatch ""5"" appears above hero
 Viewer voice: open ""?"" loop
-Stopwatch starts ticking
+Stopwatch starts ticking @stat:5/SECONDS
 Flag → MISSION card (morph)
 Road from card to flag; cameras pop along the road
-Stopwatch stops at 4.8
+Stopwatch stops at 4.8 @stat:4.8/SECONDS
 Producer + Ixia + 3 figures join the hero
 Ixia orb, logo",Explain YOUR dream in 5 words. Go.,The shortest explanation of the biggest game. #thegamex
 TGX-003,A,"Be, not seem",MOST PEOPLE ONLINE ARE PRETENDING,ORIGINAL,35,64,provocation,debate,IXIA,"Most people online are pretending.
@@ -51,12 +51,12 @@ Games give you three things life doesn't: a clear mission, a timer, and a score.
 So what if your real goal had all three?
 That's THE GAME X. Your goal becomes missions, with a timer, with a live rating.
 Same brain. Different game.
-Meet Ixia — she'll turn your goal into missions. Link in bio.","Hero on sofa, game controller, clock spinning fast
-Same hero at a desk, falls asleep, clock ""20 min""
+Meet Ixia — she'll turn your goal into missions. Link in bio.","Hero on sofa, game controller, clock spinning fast @stat:6/HOURS OF GAMING
+Same hero at a desk, falls asleep, clock ""20 min"" @stat:20/MINUTES OF YOUR GOAL?
 Big ""?"" open loop
-Three icons pop: card, timer ring, scoreboard
+Three icons pop: card, timer ring, scoreboard @list:A clear mission/A timer/A live rating
 Icons fly onto the hero's goal flag
-MISSION cards, ""33"" ring, live rating bar
+MISSION cards, ""33"" ring, live rating bar @list:Missions/Timer/Live rating
 Brain icon wearing an X cap
 Ixia orb","Agree or disagree: ""People aren't lazy — their goals are just badly designed."" 👇",Your brain loves games. So we made your goal one. #thegamex #motivation
 TGX-005,A,Mission → action → proof,THE WHOLE GAME IN ONE LOOP,ORIGINAL,35,37,clarity,want,IXIA,"The whole game fits in one loop.
@@ -86,12 +86,12 @@ They build missions, open doors, and film your real progress.
 Knowledge is free now. Teammates aren't.
 Meet Ixia — link in bio.","Stack of video lessons gets crossed out
 Coach figure with a whistle fades @cross:COACH
-TV with a dramatic couple fades
+TV with a dramatic couple fades @cross:REALITY SHOW DRAMA
 Open ""?"" loop
 Book icon, speech bubble icon @versus:COURSE = KNOWLEDGE/COACH = ADVICE
 Producer, Ixia and 3 people step next to hero
 Doors open, camera follows hero
-Text KNOWLEDGE = FREE / TEAM = RARE
+Text KNOWLEDGE = FREE / TEAM = RARE @versus:KNOWLEDGE = FREE/TEAMMATES = RARE
 Ixia orb","What helped you more in life: a course, a coach, or one right person? 1 / 2 / 3",Not a course. A team that plays with you. #thegamex
 TGX-007,A,111 days,111 DAYS. ONE CHANGE.,GOD,35,62,urgency,want,IXIA,"111 days.
 That's how long a season of THE GAME X lasts.
@@ -101,12 +101,12 @@ Because in a year you'll start ""next Monday"" fifty times.
 Long enough to change something real.
 And on day 111, you compare yourself… to day one.
 Meet Ixia — link in bio.","Big ring ""111"" draws itself
-Ring fills with a hero walking around it
+Ring fills with a hero walking around it @stat:1 SEASON/111 DAYS
 ""365"" crossed out
-Calendar flips, ""MONDAY"" stamped again and again
-Ring splits into 3 smaller rings ""33""
+Calendar flips, ""MONDAY"" stamped again and again @cross:NEXT MONDAY ×50
+Ring splits into 3 smaller rings ""33"" @stat:3 × 33/DAYS
 Hero at start vs hero at end, visibly stronger, flag planted
-Split screen: DAY 1 video vs DAY 111 video
+Split screen: DAY 1 video vs DAY 111 video @versus:DAY 1/DAY 111
 Ixia orb",Where do you want to be in 111 days? One sentence.,111 days. Three games. One real change. #thegamex #111days
 TGX-008,A,Who is it for?,THIS IS NOT FOR EVERYONE,ORIGINAL,35,59,identification,share,IXIA,"This is not for everyone.
 It's not for people waiting for the ""perfect moment"".
@@ -115,13 +115,13 @@ It's for people who already do something…
 Founders. Experts. Creators. Athletes. Anyone with a real goal.
 You don't need to become famous. You need to move.
 Know someone like that? Send them this.
-Meet Ixia — link in bio.","Crowd; a spotlight searches
-Figure on a bench with a clock; spotlight passes
+Meet Ixia — link in bio.","Crowd; a spotlight searches @cross:FOR EVERYONE
+Figure on a bench with a clock; spotlight passes @cross:PERFECT MOMENT
 Spotlight stops on a figure building a box @stat:DOERS/NOT DREAMERS
 Fast-forward arrows around the figure @stat:▶▶/FASTER
 Icons: rocket, mic, camera, medal, flag
 ""FAMOUS"" fades, ""MOVE"" bolds
-Phone sends the video to a friend icon
+Phone sends the video to a friend icon @button:SEND TO A FRIEND ↗
 Ixia orb",Tag the person who never waits for the perfect moment 👇,For people who already move — and want to move faster. #thegamex
 TGX-009,A,Your goal + an audience,NOBODY WATCHES = NOBODY CARES?,ORIGINAL,35,69,inspiration,want,IXIA,"When nobody watches your goal… it's easy to quit.
 So should everyone watch?
@@ -181,7 +181,7 @@ Viewer voice: open ""?"" loop
 Silhouette 1 fills: Producer @steps:3/1/PRODUCER
 Silhouette 2 fills: Ixia (AI)
 Silhouette 3 fills: partner with a key; a door opens
-Calendar pages fly
+Calendar pages fly @stat:YEARS/OF SEARCHING
 Gift box labeled X opens: all three inside @list:Producer/AI/Collaborations
 Labels appear
 Ixia orb","Which one are you missing most: 1 a guide, 2 speed, 3 the right door?",Producer + AI + the right people. #thegamex
@@ -207,8 +207,8 @@ Time compression. Hollywood in your pocket. Attention. 111 days and 11 levels.
 No forms. No ""pay first"".
 Already know the game? There's a skip button.
 Then Ixia asks you six simple questions…
-…and draws your first hero card. Meet her — link in bio.","Popcorn, cinema screen
-Film strip with 7 frames
+…and draws your first hero card. Meet her — link in bio.","Popcorn, cinema screen @stat:🎬 5:00/A MOVIE
+Film strip with 7 frames @steps:7/1/7 CHAPTERS
 Frames 1–3 light up
 Frames 4–7 light up
 Form icon and $ icon crossed out
@@ -256,7 +256,7 @@ Ten missions. Thirty-three days. Proof every step.
 Because a good life is also a result.
 What's yours? Tell Ixia — link in bio.","Hero whispers into hands @stat:🤫
 Viewer voice: open ""?"" loop
-Icons: medal, wave, phone with heart
+Icons: medal, wave, phone with heart @list:Run a marathon/Learn to surf/Call your dad
 Business chart pushes the icons off the table @versus:BUSINESS GOALS · PLAN/LIFE GOALS · NO PLAN
 Green door opens, icons get mission cards
 Cards 1–10, ""33"" ring, ✓ stamps
@@ -322,7 +322,7 @@ Ladder fades
 Warm glowing word HAPPINESS @stat:HAPPINESS
 Big house shrinks into a cozy home with people
 Hero sits with friends, sunset
-Phone sends to a friend
+Phone sends to a friend @button:SEND TO SOMEONE ↗
 Ixia orb",What's one small thing that made you happy this week?,HAPPINESS — a game with no levels. #thegamex
 TGX-022,B,LIFE vs BUSINESS,YOUR BUSINESS IS GROWING. YOUR HEALTH ISN'T.,ATHLETE,35,52,tension,debate,IXIA,"Your business is growing. Your health isn't.
 Sound familiar?
@@ -333,7 +333,7 @@ So ""later"" gets a date.
 Because a rich founder in a hospital bed didn't win.
 Meet Ixia — link in bio.","Two bars: gold goes up, green goes down
 Open ""?"" loop
-Calendar ""LATER"" stamped repeatedly
+Calendar ""LATER"" stamped repeatedly @cross:LATER
 Both doors same size
 Cards side by side
 ""LATER"" turns into ""DAY 12""
@@ -351,7 +351,7 @@ Viewer voice: open ""?"" loop
 Selfie-stick crossed out
 Trend arrow crossed out
 Hero works; producer with camera nearby
-Three thumbnails
+Three thumbnails @list:Reality series/Short videos/A hero film
 Speech bubble from the work, not the hero
 Ixia orb",What's your thing that deserves a story? Tell us in 5 words.,Media for people who hate being bloggers. #thegamex
 TGX-024,B,"One goal, three lines",ONE GOAL. THREE ANGLES.,ORIGINAL,35,59,clarity,comment,IXIA,"Let's take one goal: open a café.
@@ -378,10 +378,10 @@ And suddenly ""someday""… is day 27.
 Send this to your ""someday"" travel buddy.
 Meet Ixia — link in bio.","Hero daydreaming of mountains
 Viewer voice: open ""?"" loop
-Calendar with no day called SOMEDAY
+Calendar with no day called SOMEDAY @cross:SOMEDAY
 Ticket becomes a MISSION card
 Timer, ✓ photo, crowd
-Calendar flips to 27, plane takes off
+Calendar flips to 27, plane takes off @stat:DAY 27/✈
 Two figures with backpacks
 Ixia orb","What's your ""someday"" adventure? Tag the person you'd take.",Someday is not a date. #thegamex
 TGX-026,B,The deal you're scared to ask for,THE DEAL YOU'RE SCARED TO ASK FOR,BUSINESS,35,67,courage,want,CLOSED,"There's a deal you're scared to ask for.
@@ -405,12 +405,12 @@ In LIFE X, family can be a mission.
 Sounds strange to ""gamify"" love?
 It's not. It's just finally putting it on the calendar.
 Send this to someone you miss.
-Meet Ixia — link in bio.","Calendar full of work blocks
+Meet Ixia — link in bio.","Calendar full of work blocks @list:Meetings ✓/Launches ✓/Family?
 One tiny empty slot, ""?""
 Green MISSION card ""Sunday with mom""
 Heart with a game controller, ""?""
-Heart moves into the calendar, gets a big block
-Phone sends a heart
+Heart moves into the calendar, gets a big block @stat:❤ → 📅
+Phone sends a heart @button:SEND ❤ ↗
 Ixia orb","Is it weird to make family time a ""mission""? Weird / Genius",Love deserves a calendar slot. #thegamex
 TGX-028,C,48 hours and you're out,48 HOURS AND YOU'RE OUT,BOXER,35,66,fear,debate,IXIA,"In this game, if you do nothing for 48 hours… you're out.
 24 hours with no move — you get a warning.
@@ -434,11 +434,11 @@ TGX-029,C,33 days,WHY 33 DAYS?,KARATE,30,65,urgency,want,IXIA,"One game lasts 33
 Ten missions. One measurable win.
 Then a short pause… and the next game.
 What could you win in 33 days? Ask Ixia — link in bio.","Ring ""33""
-""7"" ring breaks
-""90"" ring fades, hero yawns
+""7"" ring breaks @cross:7 DAYS
+""90"" ring fades, hero yawns @cross:90 DAYS
 Hero at start sees a flag at the end of a short road
 Cards ×10 → trophy
-Bench icon, then ring 2
+Bench icon, then ring 2 @steps:3/2/PAUSE → GAME 2
 Ixia orb",What could you realistically win in 33 days? Be specific.,33 days: close enough to see the finish line. #thegamex
 TGX-030,C,"3 games, 1 season",3 × 33 = 111,KARATE,35,61,clarity,share,IXIA,"Three times thirty-three… plus pauses… equals one hundred and eleven.
 Wait — why the pauses?
@@ -448,12 +448,12 @@ Game two: you speed up.
 Game three: you finish what you started.
 Thirty missions. One season. One new version of you.
 Save this so you don't forget the math.
-Meet Ixia — link in bio.","Math animates: 3×33 + pauses = 111
+Meet Ixia — link in bio.","Math animates: 3×33 + pauses = 111 @stat:3×33 + ❚❚ = 111
 Viewer voice: open ""?"" loop
 Big ring 111
-Ring 1 fills
-Ring 2 fills faster
-Ring 3 closes; flag planted
+Ring 1 fills @steps:3/1/START
+Ring 2 fills faster @steps:3/2/SPEED UP
+Ring 3 closes; flag planted @steps:3/3/FINISH
 30 cards stack into the hero's X badge
 Bookmark icon @stat:33 · 33 · 33/+ PAUSES = 111
 Ixia orb","Which game would be hardest for you: 1, 2 or 3?",Three games. One season. 111 days. #thegamex
@@ -466,7 +466,7 @@ Because the game rewards what happened…
 …not what you said would happen.
 What's your hardest-to-prove goal? Ask Ixia — link in bio.","Speech bubble ""I DID IT"" with a red ✗
 Viewer voice: open ""?"" loop
-Photo, contract, video thumbnail
+Photo, contract, video thumbnail @list:Finish-line photo ✓/Signed contract ✓/Published video ✓
 ✓ PROOF stamp
 Mission card → proof card
 Real event icon glows
@@ -496,9 +496,9 @@ Just… only for you.
 And if one day you want to go public — your story is already there.
 Meet Ixia — link in bio.","Cameras switch off one by one
 Viewer voice: open ""?"" loop
-Crowd fades
+Crowd fades @list:No audience/No posts
 Locked diary, pages filling with ✓
-Cards, stamp, team behind hero
+Cards, stamp, team behind hero @list:Same missions/Same proof/Same team
 Small spotlight on hero alone, calm
 Diary opens into a film reel
 Ixia orb",Would you play in private or in public? 🔒 / 📣,You can play with the cameras off. #thegamex
@@ -511,7 +511,7 @@ And the rules are published before the game starts.
 Meet Ixia — link in bio.","Leaderboard frowning at a money bag @stat:LEADERBOARD
 Money bag rolls away; board shrugs @cross:MONEY
 Board with 4 empty rows @stat:4/THINGS COUNT
-Rows fill: card, stamp, timer, arrow
+Rows fill: card, stamp, timer, arrow @list:Missions done/Quality of proof/Deadlines/Progress
 Package box, hero doesn't move @cross:BIGGER PACKAGE
 Rule book opens, date stamp BEFORE START
 Ixia orb",Would you trust a game more if money couldn't buy rank? Why?,"Live Rating: earned, not bought. #thegamex"
@@ -528,7 +528,7 @@ Name falls off the board @stat:GAME OVER
 Cards fly into hero's backpack
 Hero stands up, dusts off
 Built tower stays standing @list:Your skills/Your results/Your story
-Phone sends
+Phone sends @button:SEND ↗
 Ixia orb","What's something you ""failed"" at that still made you better?",Game Over ≠ zero. #thegamex
 TGX-036,C,The hero card,THIS CARD CHANGES EVERYTHING,KARATE,35,60,want,comment,IXIA,"Every player starts with one card.
 What's on it?
@@ -581,8 +581,8 @@ Tell the team. Take the pause. Come back.
 That's not weakness. That's playing smart.
 Meet Ixia — link in bio.","Hero with a thermometer, then a suitcase
 Text with ""OR A PAUSE"" highlighted
-Calendar with a pause icon
-Phone with no messages, clock ticking
+Calendar with a pause icon @stat:LIFE HAPPENS ✓
+Phone with no messages, clock ticking @cross:SILENCE
 Message bubble → pause → play
 Stamp SMART
 Ixia orb","What usually stops you: getting sick, travel, or just… silence?",Pausing is allowed. Disappearing isn't. #thegamex
@@ -609,8 +609,8 @@ That moment is the reason to start.
 Want your ""day one"" video? Meet Ixia — link in bio.","Phone recording, DAY 1
 Viewer voice: open ""?"" loop
 Hero talking, slightly nervous
-Ring 111 spins fast, cards fly
-Split screen DAY 1 | DAY 111
+Ring 111 spins fast, cards fly @stat:111/DAYS
+Split screen DAY 1 | DAY 111 @versus:DAY 1/DAY 111
 Two heroes, one taller with X glowing
 Spotlight on split screen
 Ixia orb",What would you say to your future self in your Day 1 video?,Day 1 vs Day 111. #thegamex
@@ -665,7 +665,7 @@ To make silence louder than the excuse.
 Meet Ixia — link in bio.","Flag with no damage
 Viewer voice: open ""?"" loop
 Flag slowly fades while hero scrolls a phone
-Calendar pages: 1, 3, JANUARY
+Calendar pages: 1, 3, JANUARY @list:1 day off/3 days off/""January""
 Hourglass 48h
 Hammer crossed out
 Alarm bell rings over ""EXCUSE""
@@ -735,11 +735,11 @@ And on day 111, it's the ""before"" in your story.
 Ready to record yours? Meet Ixia — link in bio.","Card MISSION 000 glowing
 Viewer voice: open ""?"" loop
 Title appears @stat:THE REAL ME/MISSION 000
-Phone vertical, timer 2–4 min
+Phone vertical, timer 2–4 min @stat:2–4/MINUTES · VERTICAL
 Hero talking, honest face @versus:WHERE YOU ARE/WHAT YOU DREAM
 Filter icon and script crossed out
 Toggle 🔒 / 📣 @versus:🔒 PRIVATE/📣 PUBLIC
-DAY 1 video slides next to DAY 111
+DAY 1 video slides next to DAY 111 @versus:BEFORE · DAY 1/AFTER · DAY 111
 Ixia orb","Could you film a 2-minute ""Real Me"" video today? Yes / Not yet",Mission 000 — The Real Me. #thegamex
 TGX-051,D,Discover → Deep Dive → Activate,HOW YOU ACTUALLY GET IN,KARATE,35,57,clarity,share,IXIA,"How do you actually get into THE GAME X? Four steps.
 DISCOVER: six questions, your first hero card.
@@ -774,11 +774,11 @@ Why would anyone skip their own premiere?
 …and then we added a skip button.
 Because if you already know — you shouldn't have to sit through it.
 Respecting your time is rule number zero.
-Meet Ixia — link in bio.","Film strip, 5:00
+Meet Ixia — link in bio.","Film strip, 5:00 @stat:5:00/PREMIERE
 Viewer voice: open ""?"" loop
 Button ""I ALREADY KNOW THE GAME""
 Hero taps; film fast-forwards
-Clock with a heart
+Clock with a heart @stat:RULE #0/YOUR TIME
 Ixia orb",Do you ever skip intros? Always / Never / Depends 😄,Your time matters. So we built a skip button. #thegamex
 TGX-054,D,What Ixia remembers,SHE REMEMBERS YOUR DAY ONE,AI,30,50,curiosity,want,IXIA,"Ixia remembers your day one.
 Why does that matter?
@@ -789,7 +789,7 @@ Sometimes the best motivation is your own past.
 Meet Ixia — link in bio.","Ixia orb with a small photo of DAY 1
 Viewer voice: open ""?"" loop
 Three items orbit Ixia
-Calendar 80, hero tired
+Calendar 80, hero tired @stat:DAY 80
 Ixia projects DAY 1 next to DAY 80
 Two heroes, one smiles at the other @versus:DAY 1 YOU/TODAY YOU
 Ixia orb","What would your ""day one"" self think of you right now?",Your past self is your best motivator. #thegamex
@@ -799,7 +799,7 @@ Walk, drive, cook — and tell her about your goal.
 She turns your voice into your first hero card.
 Meet Ixia — link in bio.","Mic icon pulses @stat:🎙/JUST TALK
 Voice wave flows into Ixia
-Hero walking with phone
+Hero walking with phone @list:Walk/Drive/Cook/…and talk
 Voice wave → hero card
 Ixia orb",Voice or text — how do you prefer to talk to AI? 🎙 / ⌨️,Just talk. She'll take notes. #thegamex
 TGX-056,D,"First you want, then we learn",WE DO IT BACKWARDS,AI,30,48,insight,debate,IXIA,"Most programs study you first, then try to make you want it.
@@ -850,11 +850,11 @@ Same result. Eleven months saved.
 That's time compression.
 A producer knows who to call. AI does the boring prep. You show up and act.
 Your life is finite. Your shortcuts shouldn't be.
-Meet Ixia — link in bio.","Calendar pages flying, hero searching with a flashlight
+Meet Ixia — link in bio.","Calendar pages flying, hero searching with a flashlight @stat:12/MONTHS OF SEARCHING
 Viewer voice: open ""?"" loop
 Phone rings once; door opens
-Calendar shrinks to one page
-Clock squeezed in a press
+Calendar shrinks to one page @stat:11/MONTHS SAVED
+Clock squeezed in a press @stat:TIME COMPRESSION
 Producer with phone, Ixia with docs, hero runs
 Hourglass
 Ixia orb",What's the one introduction that would save you a year?,Time compression: one intro can save a year. #thegamex
@@ -867,10 +867,10 @@ In THE GAME X, the producer is the director…
 Hollywood in your pocket — with a team behind it.
 Meet Ixia — link in bio.","Phone turns into a tiny studio with lights
 Viewer voice: open ""?"" loop
-Icons pop out of the phone
+Icons pop out of the phone @list:Camera/Editing/AI voices/AI graphics
 Empty director's chair @stat:🎬/NO DIRECTOR
 Producer sits in the chair with a megaphone
-Script titled ""MY 111 DAYS""
+Script titled ""MY 111 DAYS"" @stat:MY 111 DAYS/THE SCRIPT
 Phone with a mini crew
 Ixia orb","If your life was a movie, what genre would this year be? 🎬",Hollywood in your pocket. #thegamex
 TGX-061,E,What a producer actually does,WHAT DOES A PRODUCER EVEN DO?,AI,35,42,clarity,comment,IXIA,"""What does a producer even do?""
@@ -897,7 +897,7 @@ Icons fly into Ixia
 Ixia orb processes, sparkles
 Hero holding a glowing heart/idea @stat:YOUR PART
 Three verbs stamp
-Phone sends
+Phone sends @button:SEND ↗
 Ixia orb",What's the most boring part of your goal? Let's see who has it worst 😅,AI does the boring part. You do the real part. #thegamex
 TGX-063,E,You don't need to know the right people,"""IT'S ALL ABOUT WHO YOU KNOW""",BUSINESS,30,41,hope,debate,IXIA,"""It's all about who you know.""
 So what if you don't know anyone?
@@ -918,7 +918,7 @@ Like a Formula 1 driver with a pit crew.
 You drive. They make you faster.
 Ever had a pit crew for your goal?
 Meet Ixia — link in bio.","Single hero on an empty stage @stat:1/PLAYER
-Team appears behind, one by one
+Team appears behind, one by one @list:Producer/AI/Camera crew/Editor/Partners
 Hero in a race car, pit crew swaps tyres in 2 seconds @versus:DRIVER/PIT CREW
 Car zooms forward
 ""?"" over the hero
@@ -943,7 +943,7 @@ Episode ten: the win.
 Your real life — edited like a show.
 Meet Ixia — link in bio.","Paper diary @stat:DEAR DIARY…
 Diary pages turn into episode thumbnails
-Thumbnails with titles
+Thumbnails with titles @list:EP 1 · The decision/EP 2 · The first fail
 Thumbnail with a trophy
 Remote control, ""PLAY""
 Ixia orb",What would episode 1 of your series be called?,"Your diary, but watchable. #thegamex"
@@ -953,12 +953,12 @@ Not celebrities. People with a real goal and a real story.
 A quick interview — and maybe the start of their game.
 It's called Hero Hunter X.
 Know a hidden hero? Send them this.
-Meet Ixia — link in bio.","Event stage, crowd
-Spotlight scanning the crowd
+Meet Ixia — link in bio.","Event stage, crowd @stat:LIVE EVENTS
+Spotlight scanning the crowd @stat:HERO HUNT
 Spotlight stops on an ordinary person @versus:CELEBRITIES/REAL PEOPLE
 Mic, then a MISSION 000 card
 Logo text HERO HUNTER X @stat:HERO HUNTER X
-Phone sends
+Phone sends @button:SEND TO A HERO ↗
 Ixia orb",Tag someone whose story deserves a camera 🎥,Hero Hunter X — we find the heroes no one films. #thegamex
 TGX-068,E,Formats of the show,"YOUR STORY, 6 WAYS",BUSINESS,35,40,curiosity,comment,IXIA,"Your story can be told six ways.
 Which one fits you?
@@ -967,13 +967,13 @@ A Hero Film.
 Short videos.
 Interviews at events.
 A Creative Lab and a Business Show.
-Which one fits your story? Ask Ixia — link in bio.","Six empty screens
+Which one fits your story? Ask Ixia — link in bio.","Six empty screens @stat:6/WAYS TO TELL IT
 Viewer voice: open ""?"" loop
-Screen 1: episodes
-Screen 2: cinema poster
-Screen 3: vertical clip
-Screen 4: mic on stage
-Screens 5–6: paint palette, business podium
+Screen 1: episodes @steps:6/1/REALITY SERIES
+Screen 2: cinema poster @steps:6/2/HERO FILM
+Screen 3: vertical clip @steps:6/3/SHORT VIDEOS
+Screen 4: mic on stage @steps:6/4/EVENT INTERVIEWS
+Screens 5–6: paint palette, business podium @steps:6/6/LAB + BUSINESS SHOW
 Ixia orb","Pick your format: series, film, shorts, interview, lab, or business show?",One real story. Six formats. #thegamex
 TGX-069,E,People + AI + collabs = proof,WE'RE TRYING TO PROVE ONE THING,AI,35,47,conviction,debate,IXIA,"We're trying to prove one thing.
 What thing?
@@ -1001,7 +1001,7 @@ Age bar 25–55 highlighted
 ""ZERO"" crossed out
 Hero carries a backpack labeled EXPERIENCE up the ladder
 Backpack glows POWER-UP @versus:BAGGAGE/POWER-UP
-Phone sends
+Phone sends @button:SEND ↗
 Ixia orb",What age did you start the thing you're proudest of?,Experience isn't baggage. It's a power-up. #thegamex
 TGX-071,F,You're already playing,YOU'RE ALREADY PLAYING,BUSINESS,30,46,recognition,want,CLOSED,"You launched something in the last 90 days.
 You've paid for ads, tools, or help.
@@ -1024,7 +1024,7 @@ People trust what they watched grow.
 Already playing? Talk to Ixia about a closed game — link in bio.","Great product box in an empty room @versus:GREAT PRODUCT/0 VIEWERS
 Viewer voice: open ""?"" loop
 Ad cost meter rising @stat:ADS ↑/COST KEEPS RISING
-Posting calendar with gaps
+Posting calendar with gaps @list:Post/Post/No time
 ""MARKETING"" swaps to ""STORY""
 Camera crew filming the hero's actual work
 Seedling grows into a tree; crowd watches
@@ -1052,7 +1052,7 @@ In BUSINESS X, your deals become missions — and episodes.
 Your next clients watch how you close.
 Already playing? Talk to Ixia about a closed game — link in bio.","House with suspense music notes @stat:🏠 THRILLER
 Viewer voice: open ""?"" loop
-Figure, timer, lightning bolt
+Figure, timer, lightning bolt @list:A buyer/A deadline/A twist
 Camera icon crossed out
 Deals turn into episode thumbnails
 Crowd watching, then signing
@@ -1063,11 +1063,11 @@ But you're stuck making the same content.
 Your audience wants a story — not another tip.
 A real goal, 111 days, a real result.
 That's a season your audience will binge.
-Already playing? Talk to Ixia about a closed game — link in bio.","Creator with followers and coins
+Already playing? Talk to Ixia about a closed game — link in bio.","Creator with followers and coins @list:Audience ✓/Income ✓
 Viewer voice: open ""?"" loop
-Same video on repeat
-Crowd yawning at ""TIP #47""
-Flag, ring 111, trophy
+Same video on repeat @stat:↻/SAME CONTENT
+Crowd yawning at ""TIP #47"" @versus:TIP #47/A STORY
+Flag, ring 111, trophy @list:A real goal/111 days/A real result
 Crowd glued to the screen, popcorn
 Ixia orb",Creators: are your followers tired of tips? Be honest.,"Your audience wants a story, not tip #47. #thegamex"
 TGX-076,F,Athletes and artists,TALENT ISN'T THE PROBLEM,ATHLETE,30,44,aspiration,share,CLOSED,"Talent isn't the problem.
@@ -1089,7 +1089,7 @@ Now you want your own.
 You have the experience. And a budget for it.
 What you don't have is a team outside the office.
 THE GAME X gives you one — for your next chapter.
-Talk to Ixia about a closed game — link in bio.","Office tower, hero in a suit, calendar 15 YEARS
+Talk to Ixia about a closed game — link in bio.","Office tower, hero in a suit, calendar 15 YEARS @stat:15/YEARS · SOMEONE ELSE'S DREAM
 Viewer voice: open ""?"" loop
 Hero looks at a small seedling with his name
 Backpack EXPERIENCE + wallet @list:Experience/A budget
@@ -1104,7 +1104,7 @@ So for now: closed games for people ready to move.
 Everyone else: follow the heroes' stories and join the waitlist.
 Talk to Ixia — link in bio.","Gate with a small sign CLOSED GAMES
 One hero, whole team behind
-Clocks, cameras, handshakes
+Clocks, cameras, handshakes @list:Producer hours/Camera days/Real introductions
 ""SCALE"" with a stop sign
 Gate opens for one hero
 Crowd watching screens, list with names
@@ -1114,7 +1114,7 @@ You already have a business, clients, skills.
 THE GAME X starts from where you are.
 And asks one question: what's the next level?
 Already playing? Talk to Ixia — link in bio.","""NEW LIFE"" banner crossed out
-Shop, people, toolbox
+Shop, people, toolbox @list:Business ✓/Clients ✓/Skills ✓
 Hero card POINT A filled with real numbers
 Ladder, next step glows
 Ixia orb",What's one thing you already have that most people don't see?,Start from where you are. #thegamex
@@ -1152,7 +1152,7 @@ Going alone is the expensive option.
 A team that's done it before is the shortcut.
 Already playing? Talk to Ixia about a closed game — link in bio.","Price tag $0 on a lone hero @stat:ALONE = CHEAP?
 Viewer voice: open ""?"" loop
-Calendar pages pile up
+Calendar pages pile up @stat:⏳/COUNT THE TIME
 Three money bags burning @list:Wrong hires/Wrong ads/A lost year
 Price tag flips to a huge number @versus:ALONE = EXPENSIVE/TEAM = SHORTCUT
 Shortcut path through the mountain
@@ -1188,7 +1188,7 @@ People binge it. Then they buy from you.
 That's the Business Show format in THE GAME X.
 Already playing? Talk to Ixia — link in bio.","TV with the hero's logo
 ""AD"" crossed out, ""SHOW"" lights @versus:ADS/A SHOW
-Episode thumbnails
+Episode thumbnails @list:Your team/Your launches/Your wins/Your fails
 Crowd binge-watching, then a line at the shop
 Text BUSINESS SHOW @stat:BUSINESS SHOW
 Ixia orb",Would you watch a show about a real company's daily life? Which company?,Don't run ads. Run a show. #thegamex
@@ -1201,9 +1201,9 @@ That's why THE GAME X gives you missions, deadlines and an audience.
 Meet Ixia — link in bio.","Word MOTIVATION shatters @cross:MOTIVATION
 Viewer voice: open ""?"" loop
 Hero groggy at 6am @stat:6:00 AM
-Calendar date, plan card, crowd at a finish line
+Calendar date, plan card, crowd at a finish line @list:A date/A plan/People waiting
 STRUCTURE punches MOTIVATION (boxer form) @versus:MOTIVATION/STRUCTURE
-Cards, timer, crowd
+Cards, timer, crowd @list:Missions/Deadlines/Audience
 Ixia orb",Motivation or discipline — which one actually got you results?,Structure beats motivation. #thegamex
 TGX-087,G,Your goals are boring because nobody's watching,YOUR GOAL ISN'T HARD. IT'S BORING.,BOXER,30,48,provocation,debate,IXIA,"Your goal isn't hard. It's boring.
 Boring? Really?
@@ -1214,7 +1214,7 @@ Boring goals die. Stories don't.
 Meet Ixia — link in bio.","Hero yawning at a flag
 Viewer voice: open ""?"" loop
 Three empty slots
-Timer, crowd, lightning bolt added
+Timer, crowd, lightning bolt added @list:A timer/People watching/A twist
 Hero leaning forward, eyes glowing
 Flag fades; film reel glows
 Ixia orb","Hot take: most people quit because their goal is boring, not hard. Agree?",Boring goals die. Stories don't. #thegamex
@@ -1238,7 +1238,7 @@ Fair? Or naive?
 We think it's the only way a real-life game can work.
 Meet Ixia — link in bio.","Hero in business form with stacks of gold; podium refuses @cross:BUY 1ST PLACE
 Rating board and locked gate both say NO
-Cards, stamp, timer push a regular hero up
+Cards, stamp, timer push a regular hero up @list:Missions/Proof/Deadlines
 Scales wobbling, ""?""
 Scales settle, FAIR
 Ixia orb",Should money be able to buy an advantage in a real-life game? Fair / Naive,Rank can't be bought. Fair or naive? #thegamex
@@ -1260,7 +1260,7 @@ You need your next move.
 And someone who checks you did it.
 That's the whole idea behind THE GAME X.
 Okay — you can finish this video. Then go do something.
-Meet Ixia — link in bio.","Hero buried in phones
+Meet Ixia — link in bio.","Hero buried in phones @cross:MORE VIDEOS
 Viewer voice: open ""?"" loop
 Bookshelf overflowing @cross:MORE INFO
 Single card glows
@@ -1289,8 +1289,8 @@ Here's the detail they miss: you can pause.
 The rule doesn't punish life. It punishes disappearing.
 Meet Ixia — link in bio.","Hourglass 48h
 Viewer voice: open ""?"" loop
-Thumbs up crowd
-Thumbs down crowd
+Thumbs up crowd @stat:👍/GENIUS
+Thumbs down crowd @stat:👎/CRUEL
 Pause icon glows @stat:❚❚/PAUSE
 ""LIFE ✓"" / ""DISAPPEARING ✗"" @versus:LIFE HAPPENS ✓/SILENCE ✕
 Ixia orb",48-hour rule: genius 🧠 or cruel 😈?,Genius or cruel? You decide. #thegamex
@@ -1314,7 +1314,7 @@ Meet Ixia — link in bio.","Hero in a spotlight, crowd silhouettes
 Hero falls, gets up
 Hero hiding under a blanket @stat:FILM MY LIFE?/NO WAY
 Hero stepping into the light @stat:FILM MY LIFE?/YES
-Split screen: blanket / spotlight
+Split screen: blanket / spotlight @versus:BLANKET/SPOTLIGHT
 Ixia orb",Would you let strangers watch you try? Yes 🔥 / Absolutely not 🫣,Would you play in the spotlight? #thegamex
 TGX-096,H,"""It's just another cheap reality show""","""SO IT'S A CHEAP REALITY SHOW?""",BOXER,35,48,trust,debate,IXIA,"""So it's a cheap reality show?""
 Cheap reality shows need drama. Fake fights. Staged tears.
@@ -1340,7 +1340,7 @@ Stamp: EXACTLY
 Pile of tasks; half of it vanishes @cross:WASTED WORK
 Producer erases a maze; Ixia takes papers
 Hero with three cards
-Phone sends
+Phone sends @button:SEND ↗
 Ixia orb",Tag the busiest person you know 👇,No time? That's exactly who it's for. #thegamex
 TGX-098,H,"""They won't actually do anything""","""THEY'LL TAKE THE MONEY AND DISAPPEAR""",ORIGINAL,35,65,trust,comment,IXIA,"""They'll take the money and disappear.""
 Fair question. So how do you know?
@@ -1351,7 +1351,7 @@ Terms are fixed before any payment.
 Don't trust us. Watch us. Meet Ixia — link in bio.","Money bag running away
 Viewer voice: open ""?"" loop
 Promise bubble crossed out
-Behind-the-scenes: team at desks
+Behind-the-scenes: team at desks @list:The process/The team/The work
 Episode thumbnails + a boundary line
 Contract before wallet @steps:2/1/TERMS → THEN PAY
 Ixia orb",What would YOU need to see to trust a program like this?,Don't trust us. Watch us. #thegamex
@@ -1363,8 +1363,8 @@ And if you're truly not ready — Ixia will tell you honestly.
 Then you'll follow the heroes and join the waitlist.
 Meet Ixia — link in bio.","Hero waiting on a bench
 Viewer voice: open ""?"" loop
-Bench full of waiting people, cobwebs
-Calendar with a circled day
+Bench full of waiting people, cobwebs @cross:READY
+Calendar with a circled day @versus:A FEELING/A DECISION + DATE
 Ixia: ""NOT YET"" sign
 Hero watching episodes, name on a list
 Ixia orb","What are you ""waiting to be ready"" for? Be honest.","Ready is a decision, not a feeling. #thegamex"
@@ -1375,7 +1375,7 @@ On day 111, that ""stupid"" video becomes the proof of how far you came.
 The only truly stupid thing is never starting.
 Your day one starts with Ixia — link in bio.","Hero imagines a laughing crowd
 Many heroes falling on day 1 @stat:DAY 1/EVERYONE
-DAY 1 video glows
-DAY 1 next to DAY 111 — the crowd applauds
+DAY 1 video glows @stat:DAY 1/BEST EPISODE
+DAY 1 next to DAY 111 — the crowd applauds @versus:DAY 1 · ""STUPID""/DAY 111 · PROOF
 ""NEVER STARTED"" crossed out
 Ixia orb","What did you look stupid doing at first, but now you're great at?",Day one always looks stupid. That's the point. #thegamex

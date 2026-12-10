@@ -17,11 +17,11 @@ caption: 1 + 1 = 11. The math of collaboration. #thegamex
 ## TGX-059 | Time compression
 pillar: E | len: 35 | emotion: urgency | trigger: share | cta: IXIA | accent: #E9B949
 hook: A YEAR VS ONE PHONE CALL
-- You can spend a year looking for the right person… || Calendar pages flying, hero searching with a flashlight
+- You can spend a year looking for the right person… || Calendar pages flying, hero searching with a flashlight @stat:12/MONTHS OF SEARCHING
 - Which one would you pick? || Viewer voice: open "?" loop
 - …or get one introduction. || Phone rings once; door opens
-- Same result. Eleven months saved. || Calendar shrinks to one page
-- That's time compression. || Clock squeezed in a press
+- Same result. Eleven months saved. || Calendar shrinks to one page @stat:11/MONTHS SAVED
+- That's time compression. || Clock squeezed in a press @stat:TIME COMPRESSION
 - A producer knows who to call. AI does the boring prep. You show up and act. || Producer with phone, Ixia with docs, hero runs
 - Your life is finite. Your shortcuts shouldn't be. || Hourglass
 - Meet Ixia — link in bio. || Ixia orb
@@ -33,10 +33,10 @@ pillar: E | len: 35 | emotion: wonder | trigger: want | cta: IXIA | accent: #3EE
 hook: YOU HAVE A FILM STUDIO IN YOUR POCKET
 - You have a film studio in your pocket. || Phone turns into a tiny studio with lights
 - So what's missing? || Viewer voice: open "?" loop
-- Camera. Editing. AI voices. AI graphics. || Icons pop out of the phone
+- Camera. Editing. AI voices. AI graphics. || Icons pop out of the phone @list:Camera/Editing/AI voices/AI graphics
 - What you don't have is a director. || Empty director's chair @stat:🎬/NO DIRECTOR
 - In THE GAME X, the producer is the director… || Producer sits in the chair with a megaphone
-- …and your real life is the script. || Script titled "MY 111 DAYS"
+- …and your real life is the script. || Script titled "MY 111 DAYS" @stat:MY 111 DAYS/THE SCRIPT
 - Hollywood in your pocket — with a team behind it. || Phone with a mini crew
 - Meet Ixia — link in bio. || Ixia orb
 comment: If your life was a movie, what genre would this year be? 🎬
@@ -63,7 +63,7 @@ hook: WHAT IF THE BORING PART JUST… DISAPPEARED?
 - AI handles it. || Ixia orb processes, sparkles
 - You keep the part only you can do. || Hero holding a glowing heart/idea @stat:YOUR PART
 - Showing up. Deciding. Acting. || Three verbs stamp
-- Send this to someone drowning in admin. || Phone sends
+- Send this to someone drowning in admin. || Phone sends @button:SEND ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's the most boring part of your goal? Let's see who has it worst 😅
 caption: AI does the boring part. You do the real part. #thegamex
@@ -85,7 +85,7 @@ caption: If it's who you know — let's change who you know. #thegamex
 pillar: E | len: 30 | emotion: awe | trigger: want | cta: IXIA | accent: #E9B949
 hook: ONE PLAYER. A WHOLE TEAM.
 - One player. || Single hero on an empty stage @stat:1/PLAYER
-- Behind him: a producer, an AI, a camera crew, an editor and partners. || Team appears behind, one by one
+- Behind him: a producer, an AI, a camera crew, an editor and partners. || Team appears behind, one by one @list:Producer/AI/Camera crew/Editor/Partners
 - Like a Formula 1 driver with a pit crew. || Hero in a race car, pit crew swaps tyres in 2 seconds @versus:DRIVER/PIT CREW
 - You drive. They make you faster. || Car zooms forward
 - Ever had a pit crew for your goal? || "?" over the hero
@@ -111,7 +111,7 @@ pillar: E | len: 30 | emotion: wonder | trigger: want | cta: IXIA | accent: #3EE
 hook: YOUR DIARY, BUT WATCHABLE
 - Remember keeping a diary? || Paper diary @stat:DEAR DIARY…
 - Now imagine the team turns it into a reality series. || Diary pages turn into episode thumbnails
-- Episode one: the decision. Episode two: the first fail. || Thumbnails with titles
+- Episode one: the decision. Episode two: the first fail. || Thumbnails with titles @list:EP 1 · The decision/EP 2 · The first fail
 - Episode ten: the win. || Thumbnail with a trophy
 - Your real life — edited like a show. || Remote control, "PLAY"
 - Meet Ixia — link in bio. || Ixia orb
@@ -121,12 +121,12 @@ caption: Your diary, but watchable. #thegamex
 ## TGX-067 | Hero Hunter X
 pillar: E | len: 30 | emotion: curiosity | trigger: share | cta: IXIA | accent: #3EE6FF
 hook: WE HUNT FOR HEROES AT EVENTS
-- At events, we do something unusual. || Event stage, crowd
-- We hunt for heroes. || Spotlight scanning the crowd
+- At events, we do something unusual. || Event stage, crowd @stat:LIVE EVENTS
+- We hunt for heroes. || Spotlight scanning the crowd @stat:HERO HUNT
 - Not celebrities. People with a real goal and a real story. || Spotlight stops on an ordinary person @versus:CELEBRITIES/REAL PEOPLE
 - A quick interview — and maybe the start of their game. || Mic, then a MISSION 000 card
 - It's called Hero Hunter X. || Logo text HERO HUNTER X @stat:HERO HUNTER X
-- Know a hidden hero? Send them this. || Phone sends
+- Know a hidden hero? Send them this. || Phone sends @button:SEND TO A HERO ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: Tag someone whose story deserves a camera 🎥
 caption: Hero Hunter X — we find the heroes no one films. #thegamex
@@ -134,13 +134,13 @@ caption: Hero Hunter X — we find the heroes no one films. #thegamex
 ## TGX-068 | Formats of the show
 pillar: E | len: 35 | emotion: curiosity | trigger: comment | cta: IXIA | accent: #3EE6FF
 hook: YOUR STORY, 6 WAYS
-- Your story can be told six ways. || Six empty screens
+- Your story can be told six ways. || Six empty screens @stat:6/WAYS TO TELL IT
 - Which one fits you? || Viewer voice: open "?" loop
-- A reality series. || Screen 1: episodes
-- A Hero Film. || Screen 2: cinema poster
-- Short videos. || Screen 3: vertical clip
-- Interviews at events. || Screen 4: mic on stage
-- A Creative Lab and a Business Show. || Screens 5–6: paint palette, business podium
+- A reality series. || Screen 1: episodes @steps:6/1/REALITY SERIES
+- A Hero Film. || Screen 2: cinema poster @steps:6/2/HERO FILM
+- Short videos. || Screen 3: vertical clip @steps:6/3/SHORT VIDEOS
+- Interviews at events. || Screen 4: mic on stage @steps:6/4/EVENT INTERVIEWS
+- A Creative Lab and a Business Show. || Screens 5–6: paint palette, business podium @steps:6/6/LAB + BUSINESS SHOW
 - Which one fits your story? Ask Ixia — link in bio. || Ixia orb
 comment: Pick your format: series, film, shorts, interview, lab, or business show?
 caption: One real story. Six formats. #thegamex
@@ -167,7 +167,7 @@ hook: "I'M TOO OLD TO START"
 - Because the game isn't about starting from zero. || "ZERO" crossed out
 - It's about your next level — with everything you already know. || Hero carries a backpack labeled EXPERIENCE up the ladder
 - Experience isn't baggage. It's a power-up. || Backpack glows POWER-UP @versus:BAGGAGE/POWER-UP
-- Send this to someone who thinks it's too late. || Phone sends
+- Send this to someone who thinks it's too late. || Phone sends @button:SEND ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: What age did you start the thing you're proudest of?
 caption: Experience isn't baggage. It's a power-up. #thegamex

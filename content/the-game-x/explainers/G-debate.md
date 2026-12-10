@@ -6,9 +6,9 @@ hook: MOTIVATION IS A MYTH
 - Motivation is a myth. || Word MOTIVATION shatters @cross:MOTIVATION
 - Then what actually works? || Viewer voice: open "?" loop
 - Nobody runs a marathon because they "feel motivated" every morning. || Hero groggy at 6am @stat:6:00 AM
-- They run because there's a date, a plan, and people waiting at the finish. || Calendar date, plan card, crowd at a finish line
+- They run because there's a date, a plan, and people waiting at the finish. || Calendar date, plan card, crowd at a finish line @list:A date/A plan/People waiting
 - Structure beats motivation. Every time. || STRUCTURE punches MOTIVATION (boxer form) @versus:MOTIVATION/STRUCTURE
-- That's why THE GAME X gives you missions, deadlines and an audience. || Cards, timer, crowd
+- That's why THE GAME X gives you missions, deadlines and an audience. || Cards, timer, crowd @list:Missions/Deadlines/Audience
 - Meet Ixia — link in bio. || Ixia orb
 comment: Motivation or discipline — which one actually got you results?
 caption: Structure beats motivation. #thegamex
@@ -19,7 +19,7 @@ hook: YOUR GOAL ISN'T HARD. IT'S BORING.
 - Your goal isn't hard. It's boring. || Hero yawning at a flag
 - Boring? Really? || Viewer voice: open "?" loop
 - No stakes. No audience. No story. || Three empty slots
-- Put the same goal on a timer, in front of people, with a twist… || Timer, crowd, lightning bolt added
+- Put the same goal on a timer, in front of people, with a twist… || Timer, crowd, lightning bolt added @list:A timer/People watching/A twist
 - …and suddenly you can't wait to see what happens. || Hero leaning forward, eyes glowing
 - Boring goals die. Stories don't. || Flag fades; film reel glows
 - Meet Ixia — link in bio. || Ixia orb
@@ -44,7 +44,7 @@ pillar: G | len: 30 | emotion: provocation | trigger: debate | cta: IXIA | accen
 hook: A BILLIONAIRE COULDN'T BUY FIRST PLACE HERE
 - A billionaire couldn't buy first place here. || Hero in business form with stacks of gold; podium refuses @cross:BUY 1ST PLACE
 - Not in the rating. Not in the top levels. || Rating board and locked gate both say NO
-- Only missions, proof and deadlines count. || Cards, stamp, timer push a regular hero up
+- Only missions, proof and deadlines count. || Cards, stamp, timer push a regular hero up @list:Missions/Proof/Deadlines
 - Fair? Or naive? || Scales wobbling, "?"
 - We think it's the only way a real-life game can work. || Scales settle, FAIR
 - Meet Ixia — link in bio. || Ixia orb
@@ -66,7 +66,7 @@ caption: Real is more interesting. #thegamex
 ## TGX-091 | You don't need more information
 pillar: G | len: 30 | emotion: provocation | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: STOP WATCHING THIS VIDEO
-- Stop watching videos like this one. || Hero buried in phones
+- Stop watching videos like this one. || Hero buried in phones @cross:MORE VIDEOS
 - Wait — why? || Viewer voice: open "?" loop
 - You don't need more information. || Bookshelf overflowing @cross:MORE INFO
 - You need your next move. || Single card glows
@@ -95,8 +95,8 @@ pillar: G | len: 30 | emotion: tension | trigger: debate | cta: IXIA | accent: #
 hook: 48 HOURS: GENIUS OR CRUEL?
 - Forty-eight hours without a move and you're out. || Hourglass 48h
 - So which is it? || Viewer voice: open "?" loop
-- Some people say: genius. That's how you finally finish things. || Thumbs up crowd
-- Some say: cruel. Life is messy. || Thumbs down crowd
+- Some people say: genius. That's how you finally finish things. || Thumbs up crowd @stat:👍/GENIUS
+- Some say: cruel. Life is messy. || Thumbs down crowd @stat:👎/CRUEL
 - Here's the detail they miss: you can pause. || Pause icon glows @stat:❚❚/PAUSE
 - The rule doesn't punish life. It punishes disappearing. || "LIFE ✓" / "DISAPPEARING ✗" @versus:LIFE HAPPENS ✓/SILENCE ✕
 - Meet Ixia — link in bio. || Ixia orb
@@ -122,7 +122,7 @@ hook: WOULD YOU LET STRANGERS WATCH YOU TRY?
 - Not the highlight reel. The trying. || Hero falls, gets up
 - Some people would rather die. || Hero hiding under a blanket @stat:FILM MY LIFE?/NO WAY
 - Some people say: that's exactly what I need. || Hero stepping into the light @stat:FILM MY LIFE?/YES
-- In THE GAME X you choose. Which one are you? || Split screen: blanket / spotlight
+- In THE GAME X you choose. Which one are you? || Split screen: blanket / spotlight @versus:BLANKET/SPOTLIGHT
 - Meet Ixia — link in bio. || Ixia orb
 comment: Would you let strangers watch you try? Yes 🔥 / Absolutely not 🫣
 caption: Would you play in the spotlight? #thegamex

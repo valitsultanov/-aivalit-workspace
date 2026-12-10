@@ -8,7 +8,7 @@ hook: WHAT IF YOUR GOAL WAS A GAME?
 - You bring one real goal. || Hero drops a card "MY GOAL" into a glowing box with an X
 - A producer, AI and the right people turn it into missions. || The box spits out cards: MISSION 01, 02, 03…
 - You act. You show proof. You level up. || Hero runs, a ✓ PROOF stamp hits, a ladder step lights
-- And here's the twist: your actions become a show. || Camera icons pop around hero; small crowd appears cheering
+- And here's the twist: your actions become a show. || Camera icons pop around hero; small crowd appears cheering @versus:YOUR ACTIONS/A SHOW
 - People don't watch you pretend. They watch you play. || Crowd hearts rise; word "REAL" stamped
 - Meet Ixia — our AI producer. Link in bio. || Ixia orb glows; logo THE GAME X
 comment: If your life was a game — what's the ONE goal you'd bring? Write it in 3 words.
@@ -19,10 +19,10 @@ pillar: A | len: 25 | emotion: curiosity | trigger: share | cta: IXIA | accent: 
 hook: EXPLAIN IT IN 5 SECONDS
 - Someone asked me to explain THE GAME X in five seconds. || A stopwatch "5" appears above hero
 - Five seconds? For a whole game? || Viewer voice: open "?" loop
-- Here it is. || Stopwatch starts ticking
+- Here it is. || Stopwatch starts ticking @stat:5/SECONDS
 - Your real goal becomes a mission. || Flag → MISSION card (morph)
 - And the way to it becomes your show. || Road from card to flag; cameras pop along the road
-- That's it. || Stopwatch stops at 4.8
+- That's it. || Stopwatch stops at 4.8 @stat:4.8/SECONDS
 - Okay, one more second: you don't play alone. || Producer + Ixia + 3 figures join the hero
 - Meet Ixia — link in bio. || Ixia orb, logo
 comment: Explain YOUR dream in 5 words. Go.
@@ -45,12 +45,12 @@ caption: Be, not seem. #thegamex #authenticity
 ## TGX-004 | Why games work and goals don't
 pillar: A | len: 40 | emotion: recognition | trigger: debate | cta: IXIA | accent: #E9B949
 hook: YOU CAN PLAY 6 HOURS STRAIGHT…
-- You can play a game for six hours straight… || Hero on sofa, game controller, clock spinning fast
-- …but you can't do your real goal for twenty minutes. || Same hero at a desk, falls asleep, clock "20 min"
+- You can play a game for six hours straight… || Hero on sofa, game controller, clock spinning fast @stat:6/HOURS OF GAMING
+- …but you can't do your real goal for twenty minutes. || Same hero at a desk, falls asleep, clock "20 min" @stat:20/MINUTES OF YOUR GOAL?
 - Why? || Big "?" open loop
-- Games give you three things life doesn't: a clear mission, a timer, and a score. || Three icons pop: card, timer ring, scoreboard
+- Games give you three things life doesn't: a clear mission, a timer, and a score. || Three icons pop: card, timer ring, scoreboard @list:A clear mission/A timer/A live rating
 - So what if your real goal had all three? || Icons fly onto the hero's goal flag
-- That's THE GAME X. Your goal becomes missions, with a timer, with a live rating. || MISSION cards, "33" ring, live rating bar
+- That's THE GAME X. Your goal becomes missions, with a timer, with a live rating. || MISSION cards, "33" ring, live rating bar @list:Missions/Timer/Live rating
 - Same brain. Different game. || Brain icon wearing an X cap
 - Meet Ixia — she'll turn your goal into missions. Link in bio. || Ixia orb
 comment: Agree or disagree: "People aren't lazy — their goals are just badly designed." 👇
@@ -76,12 +76,12 @@ pillar: A | len: 35 | emotion: curiosity | trigger: debate | cta: IXIA | accent:
 hook: IT'S NOT A COURSE
 - It's not a course. || Stack of video lessons gets crossed out
 - It's not a coach. || Coach figure with a whistle fades @cross:COACH
-- And it's not a reality show. || TV with a dramatic couple fades
+- And it's not a reality show. || TV with a dramatic couple fades @cross:REALITY SHOW DRAMA
 - So… what is it? || Open "?" loop
 - A course gives you knowledge. A coach gives you advice. || Book icon, speech bubble icon @versus:COURSE = KNOWLEDGE/COACH = ADVICE
 - THE GAME X gives you a team that plays WITH you. || Producer, Ixia and 3 people step next to hero
 - They build missions, open doors, and film your real progress. || Doors open, camera follows hero
-- Knowledge is free now. Teammates aren't. || Text KNOWLEDGE = FREE / TEAM = RARE
+- Knowledge is free now. Teammates aren't. || Text KNOWLEDGE = FREE / TEAM = RARE @versus:KNOWLEDGE = FREE/TEAMMATES = RARE
 - Meet Ixia — link in bio. || Ixia orb
 comment: What helped you more in life: a course, a coach, or one right person? 1 / 2 / 3
 caption: Not a course. A team that plays with you. #thegamex
@@ -90,12 +90,12 @@ caption: Not a course. A team that plays with you. #thegamex
 pillar: A | len: 35 | emotion: urgency | trigger: want | cta: IXIA | accent: #E9B949
 hook: 111 DAYS. ONE CHANGE.
 - 111 days. || Big ring "111" draws itself
-- That's how long a season of THE GAME X lasts. || Ring fills with a hero walking around it
+- That's how long a season of THE GAME X lasts. || Ring fills with a hero walking around it @stat:1 SEASON/111 DAYS
 - Why not a year? || "365" crossed out
-- Because in a year you'll start "next Monday" fifty times. || Calendar flips, "MONDAY" stamped again and again
-- 111 days is three games of 33 days. Short enough to feel the timer. || Ring splits into 3 smaller rings "33"
+- Because in a year you'll start "next Monday" fifty times. || Calendar flips, "MONDAY" stamped again and again @cross:NEXT MONDAY ×50
+- 111 days is three games of 33 days. Short enough to feel the timer. || Ring splits into 3 smaller rings "33" @stat:3 × 33/DAYS
 - Long enough to change something real. || Hero at start vs hero at end, visibly stronger, flag planted
-- And on day 111, you compare yourself… to day one. || Split screen: DAY 1 video vs DAY 111 video
+- And on day 111, you compare yourself… to day one. || Split screen: DAY 1 video vs DAY 111 video @versus:DAY 1/DAY 111
 - Meet Ixia — link in bio. || Ixia orb
 comment: Where do you want to be in 111 days? One sentence.
 caption: 111 days. Three games. One real change. #thegamex #111days
@@ -103,13 +103,13 @@ caption: 111 days. Three games. One real change. #thegamex #111days
 ## TGX-008 | Who is it for?
 pillar: A | len: 35 | emotion: identification | trigger: share | cta: IXIA | accent: #E9B949
 hook: THIS IS NOT FOR EVERYONE
-- This is not for everyone. || Crowd; a spotlight searches
-- It's not for people waiting for the "perfect moment". || Figure on a bench with a clock; spotlight passes
+- This is not for everyone. || Crowd; a spotlight searches @cross:FOR EVERYONE
+- It's not for people waiting for the "perfect moment". || Figure on a bench with a clock; spotlight passes @cross:PERFECT MOMENT
 - It's for people who already do something… || Spotlight stops on a figure building a box @stat:DOERS/NOT DREAMERS
 - …and want to get there faster. || Fast-forward arrows around the figure @stat:▶▶/FASTER
 - Founders. Experts. Creators. Athletes. Anyone with a real goal. || Icons: rocket, mic, camera, medal, flag
 - You don't need to become famous. You need to move. || "FAMOUS" fades, "MOVE" bolds
-- Know someone like that? Send them this. || Phone sends the video to a friend icon
+- Know someone like that? Send them this. || Phone sends the video to a friend icon @button:SEND TO A FRIEND ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: Tag the person who never waits for the perfect moment 👇
 caption: For people who already move — and want to move faster. #thegamex
@@ -164,7 +164,7 @@ hook: YOU'RE 3 PEOPLE AWAY FROM YOUR GOAL
 - The one who tells you what to do next. || Silhouette 1 fills: Producer @steps:3/1/PRODUCER
 - The one who does the boring part faster. || Silhouette 2 fills: Ixia (AI)
 - And the one who opens the right door. || Silhouette 3 fills: partner with a key; a door opens
-- Most people spend years looking for them. || Calendar pages fly
+- Most people spend years looking for them. || Calendar pages fly @stat:YEARS/OF SEARCHING
 - In THE GAME X they come with the game. || Gift box labeled X opens: all three inside @list:Producer/AI/Collaborations
 - Producer. AI. Collaborations. || Labels appear
 - Meet Ixia — link in bio. || Ixia orb
@@ -188,8 +188,8 @@ caption: Attention for your work, not your face. #thegamex
 ## TGX-014 | What happens in the first 5 minutes
 pillar: A | len: 40 | emotion: curiosity | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: 5 MINUTES. 7 CHAPTERS.
-- The first five minutes of THE GAME X look like a movie. || Popcorn, cinema screen
-- Seven short chapters. || Film strip with 7 frames
+- The first five minutes of THE GAME X look like a movie. || Popcorn, cinema screen @stat:🎬 5:00/A MOVIE
+- Seven short chapters. || Film strip with 7 frames @steps:7/1/7 CHAPTERS
 - What the game is. Why "be, not seem". The three lines. || Frames 1–3 light up
 - Time compression. Hollywood in your pocket. Attention. 111 days and 11 levels. || Frames 4–7 light up
 - No forms. No "pay first". || Form icon and $ icon crossed out

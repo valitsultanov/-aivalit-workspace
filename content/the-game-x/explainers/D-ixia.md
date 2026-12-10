@@ -59,11 +59,11 @@ hook: THE HARDEST MISSION IS NUMBER ZERO
 - The hardest mission in THE GAME X is number zero. || Card MISSION 000 glowing
 - Why zero? || Viewer voice: open "?" loop
 - It's called "The Real Me". || Title appears @stat:THE REAL ME/MISSION 000
-- A two-to-four-minute vertical video. || Phone vertical, timer 2–4 min
+- A two-to-four-minute vertical video. || Phone vertical, timer 2–4 min @stat:2–4/MINUTES · VERTICAL
 - Where you are right now. What you really dream about. || Hero talking, honest face @versus:WHERE YOU ARE/WHAT YOU DREAM
 - No filters. No script. || Filter icon and script crossed out
 - It's published only if you agree. Or kept private. || Toggle 🔒 / 📣 @versus:🔒 PRIVATE/📣 PUBLIC
-- And on day 111, it's the "before" in your story. || DAY 1 video slides next to DAY 111
+- And on day 111, it's the "before" in your story. || DAY 1 video slides next to DAY 111 @versus:BEFORE · DAY 1/AFTER · DAY 111
 - Ready to record yours? Meet Ixia — link in bio. || Ixia orb
 comment: Could you film a 2-minute "Real Me" video today? Yes / Not yet
 caption: Mission 000 — The Real Me. #thegamex
@@ -98,11 +98,11 @@ caption: Goal first. Money last. #thegamex
 ## TGX-053 | The skip button
 pillar: D | len: 25 | emotion: respect | trigger: comment | cta: IXIA | accent: #C8FF2E
 hook: WE BUILT A SKIP BUTTON
-- We built a five-minute premiere about the game… || Film strip, 5:00
+- We built a five-minute premiere about the game… || Film strip, 5:00 @stat:5:00/PREMIERE
 - Why would anyone skip their own premiere? || Viewer voice: open "?" loop
 - …and then we added a skip button. || Button "I ALREADY KNOW THE GAME"
 - Because if you already know — you shouldn't have to sit through it. || Hero taps; film fast-forwards
-- Respecting your time is rule number zero. || Clock with a heart
+- Respecting your time is rule number zero. || Clock with a heart @stat:RULE #0/YOUR TIME
 - Meet Ixia — link in bio. || Ixia orb
 comment: Do you ever skip intros? Always / Never / Depends 😄
 caption: Your time matters. So we built a skip button. #thegamex
@@ -113,7 +113,7 @@ hook: SHE REMEMBERS YOUR DAY ONE
 - Ixia remembers your day one. || Ixia orb with a small photo of DAY 1
 - Why does that matter? || Viewer voice: open "?" loop
 - Your first answers. Your first card. Your first video. || Three items orbit Ixia
-- So when you're on day 80 and want to quit… || Calendar 80, hero tired
+- So when you're on day 80 and want to quit… || Calendar 80, hero tired @stat:DAY 80
 - …she can show you how far you've come. || Ixia projects DAY 1 next to DAY 80
 - Sometimes the best motivation is your own past. || Two heroes, one smiles at the other @versus:DAY 1 YOU/TODAY YOU
 - Meet Ixia — link in bio. || Ixia orb
@@ -125,7 +125,7 @@ pillar: D | len: 25 | emotion: ease | trigger: want | cta: IXIA | accent: #C8FF2
 hook: YOU CAN JUST TALK
 - Don't like typing? Just talk. || Mic icon pulses @stat:🎙/JUST TALK
 - Ixia listens to voice messages. || Voice wave flows into Ixia
-- Walk, drive, cook — and tell her about your goal. || Hero walking with phone
+- Walk, drive, cook — and tell her about your goal. || Hero walking with phone @list:Walk/Drive/Cook/…and talk
 - She turns your voice into your first hero card. || Voice wave → hero card
 - Meet Ixia — link in bio. || Ixia orb
 comment: Voice or text — how do you prefer to talk to AI? 🎙 / ⌨️

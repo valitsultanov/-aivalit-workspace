@@ -18,7 +18,7 @@ hook: YOUR PRODUCT IS GOOD. NOBODY KNOWS.
 - Your product is good. Nobody knows. || Great product box in an empty room @versus:GREAT PRODUCT/0 VIEWERS
 - So why aren't they buying? || Viewer voice: open "?" loop
 - You've tried ads. They're getting more expensive. || Ad cost meter rising @stat:ADS ↑/COST KEEPS RISING
-- You've tried posting. You're too busy to keep it up. || Posting calendar with gaps
+- You've tried posting. You're too busy to keep it up. || Posting calendar with gaps @list:Post/Post/No time
 - What's missing isn't marketing. It's a story. || "MARKETING" swaps to "STORY"
 - In BUSINESS X, your growth itself becomes the story — filmed by a team. || Camera crew filming the hero's actual work
 - People trust what they watched grow. || Seedling grows into a tree; crowd watches
@@ -45,7 +45,7 @@ pillar: F | len: 30 | emotion: curiosity | trigger: want | cta: CLOSED | accent:
 hook: EVERY DEAL IS A THRILLER
 - Every real estate deal is a thriller. || House with suspense music notes @stat:🏠 THRILLER
 - So why does nobody film it? || Viewer voice: open "?" loop
-- A buyer. A deadline. A twist at the last minute. || Figure, timer, lightning bolt
+- A buyer. A deadline. A twist at the last minute. || Figure, timer, lightning bolt @list:A buyer/A deadline/A twist
 - And nobody films it. || Camera icon crossed out
 - In BUSINESS X, your deals become missions — and episodes. || Deals turn into episode thumbnails
 - Your next clients watch how you close. || Crowd watching, then signing
@@ -56,11 +56,11 @@ caption: Every deal is a thriller. Film it. #thegamex
 ## TGX-075 | Creators with income
 pillar: F | len: 30 | emotion: ambition | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: YOU HAVE AN AUDIENCE. NOW WHAT?
-- You have an audience. You have income. || Creator with followers and coins
+- You have an audience. You have income. || Creator with followers and coins @list:Audience ✓/Income ✓
 - So what's the next level? || Viewer voice: open "?" loop
-- But you're stuck making the same content. || Same video on repeat
-- Your audience wants a story — not another tip. || Crowd yawning at "TIP #47"
-- A real goal, 111 days, a real result. || Flag, ring 111, trophy
+- But you're stuck making the same content. || Same video on repeat @stat:↻/SAME CONTENT
+- Your audience wants a story — not another tip. || Crowd yawning at "TIP #47" @versus:TIP #47/A STORY
+- A real goal, 111 days, a real result. || Flag, ring 111, trophy @list:A real goal/111 days/A real result
 - That's a season your audience will binge. || Crowd glued to the screen, popcorn
 - Already playing? Talk to Ixia about a closed game — link in bio. || Ixia orb
 comment: Creators: are your followers tired of tips? Be honest.
@@ -82,7 +82,7 @@ caption: Talent needs a spotlight. #thegamex
 ## TGX-077 | The CEO's new chapter
 pillar: F | len: 30 | emotion: reflection | trigger: want | cta: CLOSED | accent: #E9B949
 hook: YOU BUILT SOMEONE ELSE'S DREAM FOR 15 YEARS
-- You built someone else's dream for fifteen years. || Office tower, hero in a suit, calendar 15 YEARS
+- You built someone else's dream for fifteen years. || Office tower, hero in a suit, calendar 15 YEARS @stat:15/YEARS · SOMEONE ELSE'S DREAM
 - So what now? || Viewer voice: open "?" loop
 - Now you want your own. || Hero looks at a small seedling with his name
 - You have the experience. And a budget for it. || Backpack EXPERIENCE + wallet @list:Experience/A budget
@@ -97,7 +97,7 @@ pillar: F | len: 35 | emotion: trust | trigger: debate | cta: CLOSED | accent: #
 hook: WHY CAN'T EVERYONE PLAY YET?
 - "Why can't everyone play yet?" || Gate with a small sign CLOSED GAMES
 - Because every closed game has a real team behind one player. || One hero, whole team behind
-- Producer hours. Camera days. Real introductions. || Clocks, cameras, handshakes
+- Producer hours. Camera days. Real introductions. || Clocks, cameras, handshakes @list:Producer hours/Camera days/Real introductions
 - That doesn't scale overnight. And we don't fake it. || "SCALE" with a stop sign
 - So for now: closed games for people ready to move. || Gate opens for one hero
 - Everyone else: follow the heroes' stories and join the waitlist. || Crowd watching screens, list with names
@@ -109,7 +109,7 @@ caption: Closed games first. Real teams don't scale overnight. #thegamex
 pillar: F | len: 30 | emotion: relief | trigger: share | cta: CLOSED | accent: #E9B949
 hook: WE'RE NOT ASKING YOU TO START OVER
 - We're not asking you to start your life from scratch. || "NEW LIFE" banner crossed out
-- You already have a business, clients, skills. || Shop, people, toolbox
+- You already have a business, clients, skills. || Shop, people, toolbox @list:Business ✓/Clients ✓/Skills ✓
 - THE GAME X starts from where you are. || Hero card POINT A filled with real numbers
 - And asks one question: what's the next level? || Ladder, next step glows
 - Already playing? Talk to Ixia — link in bio. || Ixia orb
@@ -147,7 +147,7 @@ pillar: F | len: 35 | emotion: tension | trigger: share | cta: CLOSED | accent: 
 hook: DOING IT ALONE IS THE EXPENSIVE OPTION
 - Doing it alone looks cheap. || Price tag $0 on a lone hero @stat:ALONE = CHEAP?
 - How can 'free' be expensive? || Viewer voice: open "?" loop
-- Until you count the time. || Calendar pages pile up
+- Until you count the time. || Calendar pages pile up @stat:⏳/COUNT THE TIME
 - The wrong hires. The wrong ads. The year of figuring it out. || Three money bags burning @list:Wrong hires/Wrong ads/A lost year
 - Going alone is the expensive option. || Price tag flips to a huge number @versus:ALONE = EXPENSIVE/TEAM = SHORTCUT
 - A team that's done it before is the shortcut. || Shortcut path through the mountain
@@ -185,7 +185,7 @@ pillar: F | len: 35 | emotion: excitement | trigger: want | cta: CLOSED | accent
 hook: WHAT IF YOUR COMPANY HAD A SHOW?
 - What if your company had its own show? || TV with the hero's logo
 - Not ads. A show. || "AD" crossed out, "SHOW" lights @versus:ADS/A SHOW
-- Your team, your launches, your wins and your fails. || Episode thumbnails
+- Your team, your launches, your wins and your fails. || Episode thumbnails @list:Your team/Your launches/Your wins/Your fails
 - People binge it. Then they buy from you. || Crowd binge-watching, then a line at the shop
 - That's the Business Show format in THE GAME X. || Text BUSINESS SHOW @stat:BUSINESS SHOW
 - Already playing? Talk to Ixia — link in bio. || Ixia orb

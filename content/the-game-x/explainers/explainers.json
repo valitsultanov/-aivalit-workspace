@@ -35,9 +35,13 @@
    },
    {
     "vo": "And here's the twist: your actions become a show.",
-    "visual": "Camera icons pop around hero; small crowd appears cheering",
+    "visual": "Camera icons pop around hero; small crowd appears cheering @versus:YOUR ACTIONS/A SHOW",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "YOUR ACTIONS",
+     "b": "A SHOW"
+    }
    },
    {
     "vo": "People don't watch you pretend. They watch you play.",
@@ -86,9 +90,13 @@
    },
    {
     "vo": "Here it is.",
-    "visual": "Stopwatch starts ticking",
+    "visual": "Stopwatch starts ticking @stat:5/SECONDS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "5",
+     "sub": "SECONDS"
+    }
    },
    {
     "vo": "Your real goal becomes a mission.",
@@ -104,9 +112,13 @@
    },
    {
     "vo": "That's it.",
-    "visual": "Stopwatch stops at 4.8",
+    "visual": "Stopwatch stops at 4.8 @stat:4.8/SECONDS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "4.8",
+     "sub": "SECONDS"
+    }
    },
    {
     "vo": "Okay, one more second: you don't play alone.",
@@ -231,15 +243,23 @@
   "lines": [
    {
     "vo": "You can play a game for six hours straight…",
-    "visual": "Hero on sofa, game controller, clock spinning fast",
+    "visual": "Hero on sofa, game controller, clock spinning fast @stat:6/HOURS OF GAMING",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "6",
+     "sub": "HOURS OF GAMING"
+    }
    },
    {
     "vo": "…but you can't do your real goal for twenty minutes.",
-    "visual": "Same hero at a desk, falls asleep, clock \"20 min\"",
+    "visual": "Same hero at a desk, falls asleep, clock \"20 min\" @stat:20/MINUTES OF YOUR GOAL?",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "20",
+     "sub": "MINUTES OF YOUR GOAL?"
+    }
    },
    {
     "vo": "Why?",
@@ -249,9 +269,17 @@
    },
    {
     "vo": "Games give you three things life doesn't: a clear mission, a timer, and a score.",
-    "visual": "Three icons pop: card, timer ring, scoreboard",
+    "visual": "Three icons pop: card, timer ring, scoreboard @list:A clear mission/A timer/A live rating",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "A clear mission",
+      "A timer",
+      "A live rating"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "So what if your real goal had all three?",
@@ -261,9 +289,17 @@
    },
    {
     "vo": "That's THE GAME X. Your goal becomes missions, with a timer, with a live rating.",
-    "visual": "MISSION cards, \"33\" ring, live rating bar",
+    "visual": "MISSION cards, \"33\" ring, live rating bar @list:Missions/Timer/Live rating",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Missions",
+      "Timer",
+      "Live rating"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Same brain. Different game.",
@@ -421,9 +457,12 @@
    },
    {
     "vo": "And it's not a reality show.",
-    "visual": "TV with a dramatic couple fades",
+    "visual": "TV with a dramatic couple fades @cross:REALITY SHOW DRAMA",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "REALITY SHOW DRAMA"
+    }
    },
    {
     "vo": "So… what is it?",
@@ -455,9 +494,13 @@
    },
    {
     "vo": "Knowledge is free now. Teammates aren't.",
-    "visual": "Text KNOWLEDGE = FREE / TEAM = RARE",
+    "visual": "Text KNOWLEDGE = FREE / TEAM = RARE @versus:KNOWLEDGE = FREE/TEAMMATES = RARE",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "KNOWLEDGE = FREE",
+     "b": "TEAMMATES = RARE"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -491,9 +534,13 @@
    },
    {
     "vo": "That's how long a season of THE GAME X lasts.",
-    "visual": "Ring fills with a hero walking around it",
+    "visual": "Ring fills with a hero walking around it @stat:1 SEASON/111 DAYS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "1 SEASON",
+     "sub": "111 DAYS"
+    }
    },
    {
     "vo": "Why not a year?",
@@ -506,15 +553,22 @@
    },
    {
     "vo": "Because in a year you'll start \"next Monday\" fifty times.",
-    "visual": "Calendar flips, \"MONDAY\" stamped again and again",
+    "visual": "Calendar flips, \"MONDAY\" stamped again and again @cross:NEXT MONDAY ×50",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "NEXT MONDAY ×50"
+    }
    },
    {
     "vo": "111 days is three games of 33 days. Short enough to feel the timer.",
-    "visual": "Ring splits into 3 smaller rings \"33\"",
+    "visual": "Ring splits into 3 smaller rings \"33\" @stat:3 × 33/DAYS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "3 × 33",
+     "sub": "DAYS"
+    }
    },
    {
     "vo": "Long enough to change something real.",
@@ -524,9 +578,13 @@
    },
    {
     "vo": "And on day 111, you compare yourself… to day one.",
-    "visual": "Split screen: DAY 1 video vs DAY 111 video",
+    "visual": "Split screen: DAY 1 video vs DAY 111 video @versus:DAY 1/DAY 111",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "DAY 1",
+     "b": "DAY 111"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -554,15 +612,21 @@
   "lines": [
    {
     "vo": "This is not for everyone.",
-    "visual": "Crowd; a spotlight searches",
+    "visual": "Crowd; a spotlight searches @cross:FOR EVERYONE",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "FOR EVERYONE"
+    }
    },
    {
     "vo": "It's not for people waiting for the \"perfect moment\".",
-    "visual": "Figure on a bench with a clock; spotlight passes",
+    "visual": "Figure on a bench with a clock; spotlight passes @cross:PERFECT MOMENT",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "PERFECT MOMENT"
+    }
    },
    {
     "vo": "It's for people who already do something…",
@@ -601,9 +665,12 @@
    },
    {
     "vo": "Know someone like that? Send them this.",
-    "visual": "Phone sends the video to a friend icon",
+    "visual": "Phone sends the video to a friend icon @button:SEND TO A FRIEND ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND TO A FRIEND ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -911,9 +978,13 @@
    },
    {
     "vo": "Most people spend years looking for them.",
-    "visual": "Calendar pages fly",
+    "visual": "Calendar pages fly @stat:YEARS/OF SEARCHING",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "YEARS",
+     "sub": "OF SEARCHING"
+    }
    },
    {
     "vo": "In THE GAME X they come with the game.",
@@ -1050,15 +1121,24 @@
   "lines": [
    {
     "vo": "The first five minutes of THE GAME X look like a movie.",
-    "visual": "Popcorn, cinema screen",
+    "visual": "Popcorn, cinema screen @stat:🎬 5:00/A MOVIE",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "🎬 5:00",
+     "sub": "A MOVIE"
+    }
    },
    {
     "vo": "Seven short chapters.",
-    "visual": "Film strip with 7 frames",
+    "visual": "Film strip with 7 frames @steps:7/1/7 CHAPTERS",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 7,
+     "k": 1,
+     "text": "7 CHAPTERS"
+    }
    },
    {
     "vo": "What the game is. Why \"be, not seem\". The three lines.",
@@ -1303,9 +1383,17 @@
    },
    {
     "vo": "Run a marathon. Learn to surf. Finally call your dad.",
-    "visual": "Icons: medal, wave, phone with heart",
+    "visual": "Icons: medal, wave, phone with heart @list:Run a marathon/Learn to surf/Call your dad",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Run a marathon",
+      "Learn to surf",
+      "Call your dad"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "It's not \"business\". So it never gets a plan.",
@@ -1663,9 +1751,12 @@
    },
    {
     "vo": "Send this to someone who needs to hear it.",
-    "visual": "Phone sends to a friend",
+    "visual": "Phone sends to a friend @button:SEND TO SOMEONE ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND TO SOMEONE ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -1713,9 +1804,12 @@
    },
    {
     "vo": "Most founders fix it \"later\".",
-    "visual": "Calendar \"LATER\" stamped repeatedly",
+    "visual": "Calendar \"LATER\" stamped repeatedly @cross:LATER",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "LATER"
+    }
    },
    {
     "vo": "In THE GAME X, LIFE is a line just like BUSINESS.",
@@ -1813,9 +1907,17 @@
    },
    {
     "vo": "Reality series. Short videos. A hero film.",
-    "visual": "Three thumbnails",
+    "visual": "Three thumbnails @list:Reality series/Short videos/A hero film",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Reality series",
+      "Short videos",
+      "A hero film"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Your work talks. You don't have to.",
@@ -1938,9 +2040,12 @@
    },
    {
     "vo": "\"Someday\" is not a date.",
-    "visual": "Calendar with no day called SOMEDAY",
+    "visual": "Calendar with no day called SOMEDAY @cross:SOMEDAY",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "SOMEDAY"
+    }
    },
    {
     "vo": "In LIFE X, adventure is a mission.",
@@ -1956,9 +2061,13 @@
    },
    {
     "vo": "And suddenly \"someday\"… is day 27.",
-    "visual": "Calendar flips to 27, plane takes off",
+    "visual": "Calendar flips to 27, plane takes off @stat:DAY 27/✈",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "DAY 27",
+     "sub": "✈"
+    }
    },
    {
     "vo": "Send this to your \"someday\" travel buddy.",
@@ -2074,9 +2183,17 @@
   "lines": [
    {
     "vo": "You plan meetings. You plan launches.",
-    "visual": "Calendar full of work blocks",
+    "visual": "Calendar full of work blocks @list:Meetings ✓/Launches ✓/Family?",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Meetings ✓",
+      "Launches ✓",
+      "Family?"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "When did you last plan time with family?",
@@ -2098,15 +2215,21 @@
    },
    {
     "vo": "It's not. It's just finally putting it on the calendar.",
-    "visual": "Heart moves into the calendar, gets a big block",
+    "visual": "Heart moves into the calendar, gets a big block @stat:❤ → 📅",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "❤ → 📅"
+    }
    },
    {
     "vo": "Send this to someone you miss.",
-    "visual": "Phone sends a heart",
+    "visual": "Phone sends a heart @button:SEND ❤ ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND ❤ ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -2217,15 +2340,21 @@
    },
    {
     "vo": "7 days is too short to change anything.",
-    "visual": "\"7\" ring breaks",
+    "visual": "\"7\" ring breaks @cross:7 DAYS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "7 DAYS"
+    }
    },
    {
     "vo": "90 days is long enough to forget why you started.",
-    "visual": "\"90\" ring fades, hero yawns",
+    "visual": "\"90\" ring fades, hero yawns @cross:90 DAYS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "90 DAYS"
+    }
    },
    {
     "vo": "33 is the sweet spot: you can see the finish line from the start.",
@@ -2241,9 +2370,14 @@
    },
    {
     "vo": "Then a short pause… and the next game.",
-    "visual": "Bench icon, then ring 2",
+    "visual": "Bench icon, then ring 2 @steps:3/2/PAUSE → GAME 2",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 3,
+     "k": 2,
+     "text": "PAUSE → GAME 2"
+    }
    },
    {
     "vo": "What could you win in 33 days? Ask Ixia — link in bio.",
@@ -2271,9 +2405,12 @@
   "lines": [
    {
     "vo": "Three times thirty-three… plus pauses… equals one hundred and eleven.",
-    "visual": "Math animates: 3×33 + pauses = 111",
+    "visual": "Math animates: 3×33 + pauses = 111 @stat:3×33 + ❚❚ = 111",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "3×33 + ❚❚ = 111"
+    }
    },
    {
     "vo": "Wait — why the pauses?",
@@ -2292,21 +2429,36 @@
    },
    {
     "vo": "Game one: you start.",
-    "visual": "Ring 1 fills",
+    "visual": "Ring 1 fills @steps:3/1/START",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 3,
+     "k": 1,
+     "text": "START"
+    }
    },
    {
     "vo": "Game two: you speed up.",
-    "visual": "Ring 2 fills faster",
+    "visual": "Ring 2 fills faster @steps:3/2/SPEED UP",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 3,
+     "k": 2,
+     "text": "SPEED UP"
+    }
    },
    {
     "vo": "Game three: you finish what you started.",
-    "visual": "Ring 3 closes; flag planted",
+    "visual": "Ring 3 closes; flag planted @steps:3/3/FINISH",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 3,
+     "k": 3,
+     "text": "FINISH"
+    }
    },
    {
     "vo": "Thirty missions. One season. One new version of you.",
@@ -2368,9 +2520,17 @@
    },
    {
     "vo": "A photo of the finish line. A signed contract. A published video.",
-    "visual": "Photo, contract, video thumbnail",
+    "visual": "Photo, contract, video thumbnail @list:Finish-line photo ✓/Signed contract ✓/Published video ✓",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Finish-line photo ✓",
+      "Signed contract ✓",
+      "Published video ✓"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "That's proof.",
@@ -2511,9 +2671,16 @@
    },
    {
     "vo": "No audience. No posts.",
-    "visual": "Crowd fades",
+    "visual": "Crowd fades @list:No audience/No posts",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "No audience",
+      "No posts"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Your game becomes a private diary of your progress.",
@@ -2523,9 +2690,17 @@
    },
    {
     "vo": "Same missions. Same proof. Same team.",
-    "visual": "Cards, stamp, team behind hero",
+    "visual": "Cards, stamp, team behind hero @list:Same missions/Same proof/Same team",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Same missions",
+      "Same proof",
+      "Same team"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Just… only for you.",
@@ -2593,9 +2768,18 @@
    },
    {
     "vo": "Missions done. Quality of proof. Deadlines. Progress.",
-    "visual": "Rows fill: card, stamp, timer, arrow",
+    "visual": "Rows fill: card, stamp, timer, arrow @list:Missions done/Quality of proof/Deadlines/Progress",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Missions done",
+      "Quality of proof",
+      "Deadlines",
+      "Progress"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Buying a bigger package? Doesn't move you an inch.",
@@ -2685,9 +2869,12 @@
    },
    {
     "vo": "Send this to someone who thinks they've \"failed\".",
-    "visual": "Phone sends",
+    "visual": "Phone sends @button:SEND ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -2988,15 +3175,21 @@
    },
    {
     "vo": "Life happens. The game knows that.",
-    "visual": "Calendar with a pause icon",
+    "visual": "Calendar with a pause icon @stat:LIFE HAPPENS ✓",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "LIFE HAPPENS ✓"
+    }
    },
    {
     "vo": "What it doesn't accept is silence.",
-    "visual": "Phone with no messages, clock ticking",
+    "visual": "Phone with no messages, clock ticking @cross:SILENCE",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "SILENCE"
+    }
    },
    {
     "vo": "Tell the team. Take the pause. Come back.",
@@ -3134,15 +3327,23 @@
    },
    {
     "vo": "Then you play. 111 days.",
-    "visual": "Ring 111 spins fast, cards fly",
+    "visual": "Ring 111 spins fast, cards fly @stat:111/DAYS",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "111",
+     "sub": "DAYS"
+    }
    },
    {
     "vo": "On day 111, the team puts that video next to your result.",
-    "visual": "Split screen DAY 1 | DAY 111",
+    "visual": "Split screen DAY 1 | DAY 111 @versus:DAY 1/DAY 111",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "DAY 1",
+     "b": "DAY 111"
+    }
    },
    {
     "vo": "Same person. Different person.",
@@ -3428,9 +3629,17 @@
    },
    {
     "vo": "One day off. Then three. Then \"I'll start again in January\".",
-    "visual": "Calendar pages: 1, 3, JANUARY",
+    "visual": "Calendar pages: 1, 3, JANUARY @list:1 day off/3 days off/\"January\"",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "1 day off",
+      "3 days off",
+      "\"January\""
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "That's why THE GAME X has a 48-hour rule.",
@@ -3820,9 +4029,13 @@
    },
    {
     "vo": "A two-to-four-minute vertical video.",
-    "visual": "Phone vertical, timer 2–4 min",
+    "visual": "Phone vertical, timer 2–4 min @stat:2–4/MINUTES · VERTICAL",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "2–4",
+     "sub": "MINUTES · VERTICAL"
+    }
    },
    {
     "vo": "Where you are right now. What you really dream about.",
@@ -3855,9 +4068,13 @@
    },
    {
     "vo": "And on day 111, it's the \"before\" in your story.",
-    "visual": "DAY 1 video slides next to DAY 111",
+    "visual": "DAY 1 video slides next to DAY 111 @versus:BEFORE · DAY 1/AFTER · DAY 111",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "BEFORE · DAY 1",
+     "b": "AFTER · DAY 111"
+    }
    },
    {
     "vo": "Ready to record yours? Meet Ixia — link in bio.",
@@ -4057,9 +4274,13 @@
   "lines": [
    {
     "vo": "We built a five-minute premiere about the game…",
-    "visual": "Film strip, 5:00",
+    "visual": "Film strip, 5:00 @stat:5:00/PREMIERE",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "5:00",
+     "sub": "PREMIERE"
+    }
    },
    {
     "vo": "Why would anyone skip their own premiere?",
@@ -4087,9 +4308,13 @@
    },
    {
     "vo": "Respecting your time is rule number zero.",
-    "visual": "Clock with a heart",
+    "visual": "Clock with a heart @stat:RULE #0/YOUR TIME",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "RULE #0",
+     "sub": "YOUR TIME"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -4138,9 +4363,12 @@
    },
    {
     "vo": "So when you're on day 80 and want to quit…",
-    "visual": "Calendar 80, hero tired",
+    "visual": "Calendar 80, hero tired @stat:DAY 80",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "DAY 80"
+    }
    },
    {
     "vo": "…she can show you how far you've come.",
@@ -4200,9 +4428,18 @@
    },
    {
     "vo": "Walk, drive, cook — and tell her about your goal.",
-    "visual": "Hero walking with phone",
+    "visual": "Hero walking with phone @list:Walk/Drive/Cook/…and talk",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Walk",
+      "Drive",
+      "Cook",
+      "…and talk"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "She turns your voice into your first hero card.",
@@ -4468,9 +4705,13 @@
   "lines": [
    {
     "vo": "You can spend a year looking for the right person…",
-    "visual": "Calendar pages flying, hero searching with a flashlight",
+    "visual": "Calendar pages flying, hero searching with a flashlight @stat:12/MONTHS OF SEARCHING",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "12",
+     "sub": "MONTHS OF SEARCHING"
+    }
    },
    {
     "vo": "Which one would you pick?",
@@ -4489,15 +4730,22 @@
    },
    {
     "vo": "Same result. Eleven months saved.",
-    "visual": "Calendar shrinks to one page",
+    "visual": "Calendar shrinks to one page @stat:11/MONTHS SAVED",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "11",
+     "sub": "MONTHS SAVED"
+    }
    },
    {
     "vo": "That's time compression.",
-    "visual": "Clock squeezed in a press",
+    "visual": "Clock squeezed in a press @stat:TIME COMPRESSION",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "TIME COMPRESSION"
+    }
    },
    {
     "vo": "A producer knows who to call. AI does the boring prep. You show up and act.",
@@ -4552,9 +4800,18 @@
    },
    {
     "vo": "Camera. Editing. AI voices. AI graphics.",
-    "visual": "Icons pop out of the phone",
+    "visual": "Icons pop out of the phone @list:Camera/Editing/AI voices/AI graphics",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Camera",
+      "Editing",
+      "AI voices",
+      "AI graphics"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "What you don't have is a director.",
@@ -4574,9 +4831,13 @@
    },
    {
     "vo": "…and your real life is the script.",
-    "visual": "Script titled \"MY 111 DAYS\"",
+    "visual": "Script titled \"MY 111 DAYS\" @stat:MY 111 DAYS/THE SCRIPT",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "MY 111 DAYS",
+     "sub": "THE SCRIPT"
+    }
    },
    {
     "vo": "Hollywood in your pocket — with a team behind it.",
@@ -4730,9 +4991,12 @@
    },
    {
     "vo": "Send this to someone drowning in admin.",
-    "visual": "Phone sends",
+    "visual": "Phone sends @button:SEND ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -4840,9 +5104,19 @@
    },
    {
     "vo": "Behind him: a producer, an AI, a camera crew, an editor and partners.",
-    "visual": "Team appears behind, one by one",
+    "visual": "Team appears behind, one by one @list:Producer/AI/Camera crew/Editor/Partners",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Producer",
+      "AI",
+      "Camera crew",
+      "Editor",
+      "Partners"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Like a Formula 1 driver with a pit crew.",
@@ -4980,9 +5254,16 @@
    },
    {
     "vo": "Episode one: the decision. Episode two: the first fail.",
-    "visual": "Thumbnails with titles",
+    "visual": "Thumbnails with titles @list:EP 1 · The decision/EP 2 · The first fail",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "EP 1 · The decision",
+      "EP 2 · The first fail"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Episode ten: the win.",
@@ -5025,15 +5306,21 @@
   "lines": [
    {
     "vo": "At events, we do something unusual.",
-    "visual": "Event stage, crowd",
+    "visual": "Event stage, crowd @stat:LIVE EVENTS",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "LIVE EVENTS"
+    }
    },
    {
     "vo": "We hunt for heroes.",
-    "visual": "Spotlight scanning the crowd",
+    "visual": "Spotlight scanning the crowd @stat:HERO HUNT",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "HERO HUNT"
+    }
    },
    {
     "vo": "Not celebrities. People with a real goal and a real story.",
@@ -5062,9 +5349,12 @@
    },
    {
     "vo": "Know a hidden hero? Send them this.",
-    "visual": "Phone sends",
+    "visual": "Phone sends @button:SEND TO A HERO ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND TO A HERO ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -5092,9 +5382,13 @@
   "lines": [
    {
     "vo": "Your story can be told six ways.",
-    "visual": "Six empty screens",
+    "visual": "Six empty screens @stat:6/WAYS TO TELL IT",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "6",
+     "sub": "WAYS TO TELL IT"
+    }
    },
    {
     "vo": "Which one fits you?",
@@ -5107,33 +5401,58 @@
    },
    {
     "vo": "A reality series.",
-    "visual": "Screen 1: episodes",
+    "visual": "Screen 1: episodes @steps:6/1/REALITY SERIES",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 6,
+     "k": 1,
+     "text": "REALITY SERIES"
+    }
    },
    {
     "vo": "A Hero Film.",
-    "visual": "Screen 2: cinema poster",
+    "visual": "Screen 2: cinema poster @steps:6/2/HERO FILM",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 6,
+     "k": 2,
+     "text": "HERO FILM"
+    }
    },
    {
     "vo": "Short videos.",
-    "visual": "Screen 3: vertical clip",
+    "visual": "Screen 3: vertical clip @steps:6/3/SHORT VIDEOS",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 6,
+     "k": 3,
+     "text": "SHORT VIDEOS"
+    }
    },
    {
     "vo": "Interviews at events.",
-    "visual": "Screen 4: mic on stage",
+    "visual": "Screen 4: mic on stage @steps:6/4/EVENT INTERVIEWS",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 6,
+     "k": 4,
+     "text": "EVENT INTERVIEWS"
+    }
    },
    {
     "vo": "A Creative Lab and a Business Show.",
-    "visual": "Screens 5–6: paint palette, business podium",
+    "visual": "Screens 5–6: paint palette, business podium @steps:6/6/LAB + BUSINESS SHOW",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "steps",
+     "n": 6,
+     "k": 6,
+     "text": "LAB + BUSINESS SHOW"
+    }
    },
    {
     "vo": "Which one fits your story? Ask Ixia — link in bio.",
@@ -5294,9 +5613,12 @@
    },
    {
     "vo": "Send this to someone who thinks it's too late.",
-    "visual": "Phone sends",
+    "visual": "Phone sends @button:SEND ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -5420,9 +5742,17 @@
    },
    {
     "vo": "You've tried posting. You're too busy to keep it up.",
-    "visual": "Posting calendar with gaps",
+    "visual": "Posting calendar with gaps @list:Post/Post/No time",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Post",
+      "Post",
+      "No time"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "What's missing isn't marketing. It's a story.",
@@ -5564,9 +5894,17 @@
    },
    {
     "vo": "A buyer. A deadline. A twist at the last minute.",
-    "visual": "Figure, timer, lightning bolt",
+    "visual": "Figure, timer, lightning bolt @list:A buyer/A deadline/A twist",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "A buyer",
+      "A deadline",
+      "A twist"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "And nobody films it.",
@@ -5615,9 +5953,16 @@
   "lines": [
    {
     "vo": "You have an audience. You have income.",
-    "visual": "Creator with followers and coins",
+    "visual": "Creator with followers and coins @list:Audience ✓/Income ✓",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Audience ✓",
+      "Income ✓"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "So what's the next level?",
@@ -5630,21 +5975,37 @@
    },
    {
     "vo": "But you're stuck making the same content.",
-    "visual": "Same video on repeat",
+    "visual": "Same video on repeat @stat:↻/SAME CONTENT",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "↻",
+     "sub": "SAME CONTENT"
+    }
    },
    {
     "vo": "Your audience wants a story — not another tip.",
-    "visual": "Crowd yawning at \"TIP #47\"",
+    "visual": "Crowd yawning at \"TIP #47\" @versus:TIP #47/A STORY",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "TIP #47",
+     "b": "A STORY"
+    }
    },
    {
     "vo": "A real goal, 111 days, a real result.",
-    "visual": "Flag, ring 111, trophy",
+    "visual": "Flag, ring 111, trophy @list:A real goal/111 days/A real result",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "A real goal",
+      "111 days",
+      "A real result"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "That's a season your audience will binge.",
@@ -5751,9 +6112,13 @@
   "lines": [
    {
     "vo": "You built someone else's dream for fifteen years.",
-    "visual": "Office tower, hero in a suit, calendar 15 YEARS",
+    "visual": "Office tower, hero in a suit, calendar 15 YEARS @stat:15/YEARS · SOMEONE ELSE'S DREAM",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "15",
+     "sub": "YEARS · SOMEONE ELSE'S DREAM"
+    }
    },
    {
     "vo": "So what now?",
@@ -5844,9 +6209,17 @@
    },
    {
     "vo": "Producer hours. Camera days. Real introductions.",
-    "visual": "Clocks, cameras, handshakes",
+    "visual": "Clocks, cameras, handshakes @list:Producer hours/Camera days/Real introductions",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Producer hours",
+      "Camera days",
+      "Real introductions"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "That doesn't scale overnight. And we don't fake it.",
@@ -5904,9 +6277,17 @@
    },
    {
     "vo": "You already have a business, clients, skills.",
-    "visual": "Shop, people, toolbox",
+    "visual": "Shop, people, toolbox @list:Business ✓/Clients ✓/Skills ✓",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Business ✓",
+      "Clients ✓",
+      "Skills ✓"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "THE GAME X starts from where you are.",
@@ -6120,9 +6501,13 @@
    },
    {
     "vo": "Until you count the time.",
-    "visual": "Calendar pages pile up",
+    "visual": "Calendar pages pile up @stat:⏳/COUNT THE TIME",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "⏳",
+     "sub": "COUNT THE TIME"
+    }
    },
    {
     "vo": "The wrong hires. The wrong ads. The year of figuring it out.",
@@ -6331,9 +6716,18 @@
    },
    {
     "vo": "Your team, your launches, your wins and your fails.",
-    "visual": "Episode thumbnails",
+    "visual": "Episode thumbnails @list:Your team/Your launches/Your wins/Your fails",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Your team",
+      "Your launches",
+      "Your wins",
+      "Your fails"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "People binge it. Then they buy from you.",
@@ -6403,9 +6797,17 @@
    },
    {
     "vo": "They run because there's a date, a plan, and people waiting at the finish.",
-    "visual": "Calendar date, plan card, crowd at a finish line",
+    "visual": "Calendar date, plan card, crowd at a finish line @list:A date/A plan/People waiting",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "A date",
+      "A plan",
+      "People waiting"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Structure beats motivation. Every time.",
@@ -6419,9 +6821,17 @@
    },
    {
     "vo": "That's why THE GAME X gives you missions, deadlines and an audience.",
-    "visual": "Cards, timer, crowd",
+    "visual": "Cards, timer, crowd @list:Missions/Deadlines/Audience",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Missions",
+      "Deadlines",
+      "Audience"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -6477,9 +6887,17 @@
    },
    {
     "vo": "Put the same goal on a timer, in front of people, with a twist…",
-    "visual": "Timer, crowd, lightning bolt added",
+    "visual": "Timer, crowd, lightning bolt added @list:A timer/People watching/A twist",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "A timer",
+      "People watching",
+      "A twist"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "…and suddenly you can't wait to see what happens.",
@@ -6615,9 +7033,17 @@
    },
    {
     "vo": "Only missions, proof and deadlines count.",
-    "visual": "Cards, stamp, timer push a regular hero up",
+    "visual": "Cards, stamp, timer push a regular hero up @list:Missions/Proof/Deadlines",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "Missions",
+      "Proof",
+      "Deadlines"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Fair? Or naive?",
@@ -6725,9 +7151,12 @@
   "lines": [
    {
     "vo": "Stop watching videos like this one.",
-    "visual": "Hero buried in phones",
+    "visual": "Hero buried in phones @cross:MORE VIDEOS",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "MORE VIDEOS"
+    }
    },
    {
     "vo": "Wait — why?",
@@ -6882,15 +7311,23 @@
    },
    {
     "vo": "Some people say: genius. That's how you finally finish things.",
-    "visual": "Thumbs up crowd",
+    "visual": "Thumbs up crowd @stat:👍/GENIUS",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "👍",
+     "sub": "GENIUS"
+    }
    },
    {
     "vo": "Some say: cruel. Life is messy.",
-    "visual": "Thumbs down crowd",
+    "visual": "Thumbs down crowd @stat:👎/CRUEL",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "👎",
+     "sub": "CRUEL"
+    }
    },
    {
     "vo": "Here's the detail they miss: you can pause.",
@@ -7042,9 +7479,13 @@
    },
    {
     "vo": "In THE GAME X you choose. Which one are you?",
-    "visual": "Split screen: blanket / spotlight",
+    "visual": "Split screen: blanket / spotlight @versus:BLANKET/SPOTLIGHT",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "BLANKET",
+     "b": "SPOTLIGHT"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -7188,9 +7629,12 @@
    },
    {
     "vo": "Send this to the busiest person you know.",
-    "visual": "Phone sends",
+    "visual": "Phone sends @button:SEND ↗",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "button",
+     "text": "SEND ↗"
+    }
    },
    {
     "vo": "Meet Ixia — link in bio.",
@@ -7245,9 +7689,17 @@
    },
    {
     "vo": "We show the process. The team. The amount of work.",
-    "visual": "Behind-the-scenes: team at desks",
+    "visual": "Behind-the-scenes: team at desks @list:The process/The team/The work",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "list",
+     "items": [
+      "The process",
+      "The team",
+      "The work"
+     ],
+     "k": 1
+    }
    },
    {
     "vo": "Real cases as they happen. And clear limits of what we do and don't.",
@@ -7310,15 +7762,22 @@
    },
    {
     "vo": "Nobody's ready.",
-    "visual": "Bench full of waiting people, cobwebs",
+    "visual": "Bench full of waiting people, cobwebs @cross:READY",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "cross",
+     "text": "READY"
+    }
    },
    {
     "vo": "Ready isn't a feeling. It's a decision with a date.",
-    "visual": "Calendar with a circled day",
+    "visual": "Calendar with a circled day @versus:A FEELING/A DECISION + DATE",
     "prop": "ring",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "A FEELING",
+     "b": "A DECISION + DATE"
+    }
    },
    {
     "vo": "And if you're truly not ready — Ixia will tell you honestly.",
@@ -7377,15 +7836,23 @@
    },
    {
     "vo": "That's why day one is the best part of the story.",
-    "visual": "DAY 1 video glows",
+    "visual": "DAY 1 video glows @stat:DAY 1/BEST EPISODE",
     "prop": "phone",
-    "scene": null
+    "scene": {
+     "type": "stat",
+     "text": "DAY 1",
+     "sub": "BEST EPISODE"
+    }
    },
    {
     "vo": "On day 111, that \"stupid\" video becomes the proof of how far you came.",
-    "visual": "DAY 1 next to DAY 111 — the crowd applauds",
+    "visual": "DAY 1 next to DAY 111 — the crowd applauds @versus:DAY 1 · \"STUPID\"/DAY 111 · PROOF",
     "prop": "crowd",
-    "scene": null
+    "scene": {
+     "type": "versus",
+     "a": "DAY 1 · \"STUPID\"",
+     "b": "DAY 111 · PROOF"
+    }
    },
    {
     "vo": "The only truly stupid thing is never starting.",

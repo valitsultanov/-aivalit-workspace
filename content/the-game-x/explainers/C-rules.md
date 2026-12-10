@@ -18,11 +18,11 @@ caption: There's a real price for doing nothing. #thegamex
 pillar: C | len: 30 | emotion: urgency | trigger: want | cta: IXIA | accent: #E9B949
 hook: WHY 33 DAYS?
 - One game lasts 33 days. Why 33? || Ring "33"
-- 7 days is too short to change anything. || "7" ring breaks
-- 90 days is long enough to forget why you started. || "90" ring fades, hero yawns
+- 7 days is too short to change anything. || "7" ring breaks @cross:7 DAYS
+- 90 days is long enough to forget why you started. || "90" ring fades, hero yawns @cross:90 DAYS
 - 33 is the sweet spot: you can see the finish line from the start. || Hero at start sees a flag at the end of a short road
 - Ten missions. One measurable win. || Cards ×10 → trophy
-- Then a short pause… and the next game. || Bench icon, then ring 2
+- Then a short pause… and the next game. || Bench icon, then ring 2 @steps:3/2/PAUSE → GAME 2
 - What could you win in 33 days? Ask Ixia — link in bio. || Ixia orb
 comment: What could you realistically win in 33 days? Be specific.
 caption: 33 days: close enough to see the finish line. #thegamex
@@ -30,12 +30,12 @@ caption: 33 days: close enough to see the finish line. #thegamex
 ## TGX-030 | 3 games, 1 season
 pillar: C | len: 35 | emotion: clarity | trigger: share | cta: IXIA | accent: #E9B949
 hook: 3 × 33 = 111
-- Three times thirty-three… plus pauses… equals one hundred and eleven. || Math animates: 3×33 + pauses = 111
+- Three times thirty-three… plus pauses… equals one hundred and eleven. || Math animates: 3×33 + pauses = 111 @stat:3×33 + ❚❚ = 111
 - Wait — why the pauses? || Viewer voice: open "?" loop
 - That's one season of THE GAME X. || Big ring 111
-- Game one: you start. || Ring 1 fills
-- Game two: you speed up. || Ring 2 fills faster
-- Game three: you finish what you started. || Ring 3 closes; flag planted
+- Game one: you start. || Ring 1 fills @steps:3/1/START
+- Game two: you speed up. || Ring 2 fills faster @steps:3/2/SPEED UP
+- Game three: you finish what you started. || Ring 3 closes; flag planted @steps:3/3/FINISH
 - Thirty missions. One season. One new version of you. || 30 cards stack into the hero's X badge
 - Save this so you don't forget the math. || Bookmark icon @stat:33 · 33 · 33/+ PAUSES = 111
 - Meet Ixia — link in bio. || Ixia orb
@@ -47,7 +47,7 @@ pillar: C | len: 35 | emotion: curiosity | trigger: comment | cta: IXIA | accent
 hook: "I DID IT" IS NOT PROOF
 - "I did it" is not proof. || Speech bubble "I DID IT" with a red ✗
 - Then what is? || Viewer voice: open "?" loop
-- A photo of the finish line. A signed contract. A published video. || Photo, contract, video thumbnail
+- A photo of the finish line. A signed contract. A published video. || Photo, contract, video thumbnail @list:Finish-line photo ✓/Signed contract ✓/Published video ✓
 - That's proof. || ✓ PROOF stamp
 - Every mission ends with something you can show. || Mission card → proof card
 - Because the game rewards what happened… || Real event icon glows
@@ -75,9 +75,9 @@ pillar: C | len: 30 | emotion: relief | trigger: want | cta: IXIA | accent: #C8F
 hook: YOU CAN PLAY WITH THE CAMERAS OFF
 - Here's something most people don't know: you can play with the cameras off. || Cameras switch off one by one
 - Then what's the point? || Viewer voice: open "?" loop
-- No audience. No posts. || Crowd fades
+- No audience. No posts. || Crowd fades @list:No audience/No posts
 - Your game becomes a private diary of your progress. || Locked diary, pages filling with ✓
-- Same missions. Same proof. Same team. || Cards, stamp, team behind hero
+- Same missions. Same proof. Same team. || Cards, stamp, team behind hero @list:Same missions/Same proof/Same team
 - Just… only for you. || Small spotlight on hero alone, calm
 - And if one day you want to go public — your story is already there. || Diary opens into a film reel
 - Meet Ixia — link in bio. || Ixia orb
@@ -90,7 +90,7 @@ hook: THIS LEADERBOARD HATES RICH PEOPLE
 - This leaderboard hates rich people. || Leaderboard frowning at a money bag @stat:LEADERBOARD
 - Just kidding. It just doesn't care about money. || Money bag rolls away; board shrugs @cross:MONEY
 - The Live Rating counts four things: || Board with 4 empty rows @stat:4/THINGS COUNT
-- Missions done. Quality of proof. Deadlines. Progress. || Rows fill: card, stamp, timer, arrow
+- Missions done. Quality of proof. Deadlines. Progress. || Rows fill: card, stamp, timer, arrow @list:Missions done/Quality of proof/Deadlines/Progress
 - Buying a bigger package? Doesn't move you an inch. || Package box, hero doesn't move @cross:BIGGER PACKAGE
 - And the rules are published before the game starts. || Rule book opens, date stamp BEFORE START
 - Meet Ixia — link in bio. || Ixia orb
@@ -106,7 +106,7 @@ hook: YOU GOT GAME OVER. NOW WHAT?
 - Every confirmed result stays yours. || Cards fly into hero's backpack
 - Failing in real life works the same way. || Hero stands up, dusts off
 - What you built doesn't disappear when you stop. || Built tower stays standing @list:Your skills/Your results/Your story
-- Send this to someone who thinks they've "failed". || Phone sends
+- Send this to someone who thinks they've "failed". || Phone sends @button:SEND ↗
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's something you "failed" at that still made you better?
 caption: Game Over ≠ zero. #thegamex
@@ -157,8 +157,8 @@ pillar: C | len: 30 | emotion: realism | trigger: comment | cta: IXIA | accent: 
 hook: WHAT IF I GET SICK?
 - "What if I get sick? Or travel?" || Hero with a thermometer, then a suitcase
 - The rule is "48 hours without a move… or a pause." || Text with "OR A PAUSE" highlighted
-- Life happens. The game knows that. || Calendar with a pause icon
-- What it doesn't accept is silence. || Phone with no messages, clock ticking
+- Life happens. The game knows that. || Calendar with a pause icon @stat:LIFE HAPPENS ✓
+- What it doesn't accept is silence. || Phone with no messages, clock ticking @cross:SILENCE
 - Tell the team. Take the pause. Come back. || Message bubble → pause → play
 - That's not weakness. That's playing smart. || Stamp SMART
 - Meet Ixia — link in bio. || Ixia orb
@@ -184,8 +184,8 @@ hook: DAY 1 YOU VS DAY 111 YOU
 - On day one, you record a video. || Phone recording, DAY 1
 - Why record it on day one? || Viewer voice: open "?" loop
 - Where you are. What you dream about. Honest. || Hero talking, slightly nervous
-- Then you play. 111 days. || Ring 111 spins fast, cards fly
-- On day 111, the team puts that video next to your result. || Split screen DAY 1 | DAY 111
+- Then you play. 111 days. || Ring 111 spins fast, cards fly @stat:111/DAYS
+- On day 111, the team puts that video next to your result. || Split screen DAY 1 | DAY 111 @versus:DAY 1/DAY 111
 - Same person. Different person. || Two heroes, one taller with X glowing
 - That moment is the reason to start. || Spotlight on split screen
 - Want your "day one" video? Meet Ixia — link in bio. || Ixia orb
@@ -238,7 +238,7 @@ hook: MOST GOALS DIE IN SILENCE
 - Most goals don't die from failure. || Flag with no damage
 - So what kills them? || Viewer voice: open "?" loop
 - They die in silence. || Flag slowly fades while hero scrolls a phone
-- One day off. Then three. Then "I'll start again in January". || Calendar pages: 1, 3, JANUARY
+- One day off. Then three. Then "I'll start again in January". || Calendar pages: 1, 3, JANUARY @list:1 day off/3 days off/"January"
 - That's why THE GAME X has a 48-hour rule. || Hourglass 48h
 - Not to punish you. || Hammer crossed out
 - To make silence louder than the excuse. || Alarm bell rings over "EXCUSE"
