@@ -30,8 +30,8 @@ SCENES = [
 FLASH = ("s8.mp4", 0.3, 1.5)  # флешфорвард: кусок кульминации в самом начале
 
 
-def overlays(timer, extra=""):
-    f = [label("СЕРИЯ 1", 70, 34, F_HEAD, "white", box="0x000000AA").replace(
+def overlays(timer, extra="", badge="СЕРИЯ 1"):
+    f = [label(badge, 70, 34, F_HEAD, "white", box="0x000000AA").replace(
         "x=(w-text_w)/2", "x=60")]
     if timer:
         f.append(f"drawtext=fontfile={F_HEAD}:text='{esc(timer)}':fontsize=44:fontcolor=white"
@@ -41,9 +41,9 @@ def overlays(timer, extra=""):
     return ",".join(f)
 
 
-def clip(src, out, timer, subs, extra="", ss=None, dur=None):
+def clip(src, out, timer, subs, extra="", ss=None, dur=None, badge="СЕРИЯ 1"):
     vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
-          + overlays(timer, extra) + ("," + subs_filter(subs) if subs else "") + ",format=yuv420p[v]")
+          + overlays(timer, extra, badge) + ("," + subs_filter(subs) if subs else "") + ",format=yuv420p[v]")
     cut = (["-ss", str(ss)] if ss is not None else []) + (["-t", str(dur)] if dur else [])
     run(["ffmpeg", "-y", *cut, "-i", src, "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-ar", "48000", "-ac", "2", out])
@@ -70,7 +70,7 @@ def main():
                 extra = label("18 МИНУТ НАЗАД", 860, 64, F_HEAD, "white", box="0x000000CC") + ":enable='lt(t,1.2)'"
             clip(os.path.join(D, src), o, timer, subs, extra)
         parts.append(o)
-    cta(f"{tmp}/cta.mp4", 2.5, "Серия 2 → 40 тарелок к субботе", "4trends.app")
+    cta(f"{tmp}/cta.mp4", 2.5, "Серия 2: 40 тарелок к субботе", "4trends.app")
     parts.append(f"{tmp}/cta.mp4")
     with open(f"{tmp}/list.txt", "w") as fh:
         fh.writelines(f"file '{x}'\n" for x in parts)
