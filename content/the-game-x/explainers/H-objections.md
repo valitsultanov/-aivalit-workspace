@@ -5,7 +5,7 @@ pillar: H | len: 35 | emotion: trust | trigger: debate | cta: IXIA | accent: #C8
 hook: "SO IT'S A CHEAP REALITY SHOW?"
 - "So it's a cheap reality show?" || TV with drama, cheap tag
 - Cheap reality shows need drama. Fake fights. Staged tears. || Fake fight, fake tears
-- THE GAME X needs one thing: your real progress. || Hero working, bar rising
+- THE GAME X needs one thing: your real progress. || Hero working, bar rising @stat:1 THING/REAL PROGRESS
 - No scripts against you. No humiliating tasks. || Script and bug-on-plate crossed out
 - And you can play with the cameras off. || Camera off, lock icon
 - Judge for yourself — meet Ixia, link in bio. || Ixia orb
@@ -18,7 +18,7 @@ hook: "I DON'T HAVE TIME FOR THIS"
 - "I don't have time for this." || Hero buried under clocks
 - Wait, what? || Viewer voice: open "?" loop
 - That's exactly who it's for. || Stamp: EXACTLY
-- The game doesn't add work. It cuts wasted work. || Pile of tasks; half of it vanishes
+- The game doesn't add work. It cuts wasted work. || Pile of tasks; half of it vanishes @cross:WASTED WORK
 - The producer cuts the wrong turns. AI does the admin. || Producer erases a maze; Ixia takes papers
 - You keep only the moves that matter. || Hero with three cards
 - Send this to the busiest person you know. || Phone sends
@@ -34,7 +34,7 @@ hook: "THEY'LL TAKE THE MONEY AND DISAPPEAR"
 - We've heard it. So here's what we do instead of promises. || Promise bubble crossed out
 - We show the process. The team. The amount of work. || Behind-the-scenes: team at desks
 - Real cases as they happen. And clear limits of what we do and don't. || Episode thumbnails + a boundary line
-- Terms are fixed before any payment. || Contract before wallet
+- Terms are fixed before any payment. || Contract before wallet @steps:2/1/TERMS → THEN PAY
 - Don't trust us. Watch us. Meet Ixia — link in bio. || Ixia orb
 comment: What would YOU need to see to trust a program like this?
 caption: Don't trust us. Watch us. #thegamex
@@ -56,7 +56,7 @@ caption: Ready is a decision, not a feeling. #thegamex
 pillar: H | len: 35 | emotion: courage | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: "WHAT IF I LOOK STUPID?"
 - "What if I start… and look stupid?" || Hero imagines a laughing crowd
-- Here's a secret: everyone looks stupid on day one. || Many heroes falling on day 1
+- Here's a secret: everyone looks stupid on day one. || Many heroes falling on day 1 @stat:DAY 1/EVERYONE
 - That's why day one is the best part of the story. || DAY 1 video glows
 - On day 111, that "stupid" video becomes the proof of how far you came. || DAY 1 next to DAY 111 — the crowd applauds
 - The only truly stupid thing is never starting. || "NEVER STARTED" crossed out

@@ -1,9 +1,15 @@
 import React from 'react';
-import {AbsoluteFill, Sequence, interpolate, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {C, Explainer as E, T, timeline} from './theme';
 import {XHero} from './components/XHero';
 import {Prop, Ixia} from './components/Props';
-import {Background, BigWord, Caption, EndCard, Hook, LoopMark, TopBar, fontCss, pickWord} from './components/Chrome';
+import {Scene} from './components/Scenes';
+import {Background, BigWord, SlamWord, Caption, EndCard, Hook, LoopMark, TopBar, fontCss, pickWord} from './components/Chrome';
+
+const sfx = (n: string) => staticFile(`sfx/${n}.wav`);
+const Sfx: React.FC<{name: string; at?: number; vol?: number}> = ({name, at = 0, vol = 0.6}) => (
+  <Sequence from={at} durationInFrames={60} layout="none"><Audio src={sfx(name)} volume={vol} /></Sequence>
+);
 
 const Stage: React.FC<{children: React.ReactNode; dur: number}> = ({children, dur}) => {
   const f = useCurrentFrame();
@@ -21,6 +27,9 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
     <AbsoluteFill style={{backgroundColor: C.black}}>
       <style>{fontCss}</style>
       <Background accent={e.accent} />
+      <Audio src={sfx('bed')} loop volume={(fr) => 0.32 * interpolate(fr, [0, 20, tl.total - 40, tl.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Sfx name="riser" vol={0.35} />
+      <Sfx name="stamp" at={T.hook - 2} vol={0.7} />
       <Sequence durationInFrames={T.hook}>
         <Hook text={e.hook} />
         <div style={{position: 'absolute', left: 0, right: 0, top: 1180, display: 'flex', justifyContent: 'center'}}>
@@ -31,9 +40,19 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
         const {from, dur} = tl.lines[i];
         const isLast = i === e.lines.length - 1;
         const mood = /\?|out\b|over\b|no\.|not /i.test(l.vo) ? 'shock' : isLast || /win|level up|cheer/i.test(l.vo) ? 'happy' : 'idle';
-        const solo = l.prop === 'hero' || !l.prop;
+        const isSolo = (k: number) => !e.lines[k].scene && (e.lines[k].prop === 'hero' || !e.lines[k].prop);
+        let run = 0;
+        for (let k = i - 1; k >= 0 && isSolo(k); k--) run++;
+        const slam = isSolo(i) && run % 2 === 1;
+        const solo = isSolo(i) && !slam;
         return (
           <Sequence key={i} from={from} durationInFrames={dur}>
+            <Sfx name="whoosh" vol={0.35} />
+            {i > 0 && /\?\s*["”]?$/.test(e.lines[i - 1].vo.trim()) && <Sfx name="ding" at={6} vol={0.45} />}
+            {l.scene?.type === 'cross' && <Sfx name="stamp" at={16} vol={0.7} />}
+            {l.scene && ['stat', 'steps', 'button'].includes(l.scene.type) && <Sfx name="pop" at={4} vol={0.5} />}
+            {l.scene?.type === 'viewer' && <Sfx name="pop" at={0} vol={0.4} />}
+            {l.scene?.type === 'list' && l.scene.items?.map((_, k) => <Sfx key={k} name="tick" at={k * Math.max(8, Math.min(20, (dur - 20) / (l.scene?.items?.length ?? 1)))} vol={0.6} />)}
             <Stage dur={dur}>
               {solo ? (
                 <>
@@ -44,21 +63,24 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
                 </>
               ) : (
                 <>
+                  {slam ? <SlamWord word={pickWord(l.vo)} color={e.accent} /> : (
                   <div style={{position: 'absolute', left: 0, right: 0, top: 360, height: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'scale(0.92)'}}>
-                    {l.prop === 'ixia' && isLast ? <Ixia /> : <Prop name={l.prop} vo={l.vo} index={i} />}
-                  </div>
+                    {l.scene ? <Scene spec={l.scene} accent={e.accent} dur={dur} /> : l.prop === 'ixia' && isLast ? <Ixia /> : <Prop name={l.prop} vo={l.vo} index={i} />}
+                  </div>)}
                   <div style={{position: 'absolute', left: 40, top: 1030}}>
                     <XHero form={e.form} size={250} mood={mood} delay={4} />
                   </div>
                 </>
               )}
-              <Caption text={l.vo} dur={dur} color={e.accent === C.gold ? C.gold : e.accent} compact={!solo} />
+              {!(l.scene && ['viewer', 'quote'].includes(l.scene.type)) && <Caption text={l.vo} dur={dur} color={e.accent === C.gold ? C.gold : e.accent} compact={!solo} />}
               <LoopMark state={/\?\s*$|\?\s*["”]?$/.test(l.vo.trim()) ? 'open' : i > 0 && /\?\s*["”]?$/.test(e.lines[i - 1].vo.trim()) ? 'closed' : 'none'} />
             </Stage>
           </Sequence>
         );
       })}
       <Sequence from={tl.endFrom} durationInFrames={T.end}>
+        <Sfx name="stamp" vol={0.8} />
+        <Sfx name="ding" at={18} vol={0.5} />
         <EndCard cta={e.cta_text} comment={e.comment} />
       </Sequence>
       {f >= T.hook && f < tl.endFrom && <TopBar id={e.id} title={e.title} progress={progress} ticks={ticks} />}

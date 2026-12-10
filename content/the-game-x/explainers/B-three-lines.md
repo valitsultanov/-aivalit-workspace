@@ -18,10 +18,10 @@ caption: Three lines. One game. #thegamex
 ## TGX-017 | LIFE X
 pillar: B | len: 35 | emotion: hope | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: THE GOAL YOU'RE EMBARRASSED TO SAY OUT LOUD
-- Everyone has a life goal they're embarrassed to say out loud. || Hero whispers into hands
+- Everyone has a life goal they're embarrassed to say out loud. || Hero whispers into hands @stat:🤫
 - Why does nobody plan those? || Viewer voice: open "?" loop
 - Run a marathon. Learn to surf. Finally call your dad. || Icons: medal, wave, phone with heart
-- It's not "business". So it never gets a plan. || Business chart pushes the icons off the table
+- It's not "business". So it never gets a plan. || Business chart pushes the icons off the table @versus:BUSINESS GOALS · PLAN/LIFE GOALS · NO PLAN
 - In LIFE X it does. || Green door opens, icons get mission cards
 - Ten missions. Thirty-three days. Proof every step. || Cards 1–10, "33" ring, ✓ stamps
 - Because a good life is also a result. || Smiling hero at sunset with a flag
@@ -32,7 +32,7 @@ caption: LIFE X — because a good life is a result too. #thegamex #lifegoals
 ## TGX-018 | MEDIA X
 pillar: B | len: 35 | emotion: ambition | trigger: want | cta: IXIA | accent: #3EE6FF
 hook: YOU HAVE SOMETHING TO SAY. NOBODY HEARS IT.
-- You have something to say. Nobody hears it. || Hero speaks, sound waves hit a wall
+- You have something to say. Nobody hears it. || Hero speaks, sound waves hit a wall @stat:0/LISTENERS
 - Why not? || Viewer voice: open "?" loop
 - Not because you're boring. Because you're alone. || Hero alone in a dark room with a phone
 - No editor. No strategy. No plan. || Three empty chairs
@@ -47,10 +47,10 @@ caption: MEDIA X — your voice, your audience, your show. #thegamex
 ## TGX-019 | BUSINESS X
 pillar: B | len: 35 | emotion: ambition | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: YOUR BUSINESS IS ALREADY A GAME
-- Your business is already a game. || Board game with product, sales, deals squares
+- Your business is already a game. || Board game with product, sales, deals squares @list:Product/Sales/Deals
 - Then what's missing? || Viewer voice: open "?" loop
-- You're just playing it with no score and no audience. || Scoreboard blank, empty stands
-- BUSINESS X adds both. || Scoreboard lights, stands fill
+- You're just playing it with no score and no audience. || Scoreboard blank, empty stands @list:No score/No audience
+- BUSINESS X adds both. || Scoreboard lights, stands fill @list:Score/Audience
 - Products, sales, deals, capital — each one a mission. || Gold mission cards
 - Your progress becomes a business show people follow. || Chart turns into a TV episode thumbnail
 - And people who follow… become clients. || Followers walk into a shop
@@ -61,7 +61,7 @@ caption: BUSINESS X — play your business with a score and an audience. #thegam
 ## TGX-020 | All three at once
 pillar: B | len: 35 | emotion: aspiration | trigger: debate | cta: IXIA | accent: #E9B949 | form: ORIGINAL
 hook: CAN YOU WIN AT EVERYTHING?
-- Can you win at life, media and business at the same time? || Three trophies on a shelf
+- Can you win at life, media and business at the same time? || Three trophies on a shelf @bars:LIFE/MEDIA/BUSINESS
 - Most people say no. You have to sacrifice something. || One trophy falls and breaks
 - In THE GAME X you can play one line… or all three. || Three doors light one by one
 - But here's the trick: you don't do it alone. || Team appears behind the hero
@@ -78,7 +78,7 @@ hook: THERE'S A GAME WITH NO LEVELS
 - There's one game inside THE GAME X with no levels. || Ladder of 11 steps; a separate warm circle beside it
 - Then how do you win? || Viewer voice: open "?" loop
 - No climbing. No ranking. || Ladder fades
-- It's called HAPPINESS. || Warm glowing word HAPPINESS
+- It's called HAPPINESS. || Warm glowing word HAPPINESS @stat:HAPPINESS
 - A game about a happy life. Not a bigger one. || Big house shrinks into a cozy home with people
 - Because sometimes the next level… is just feeling good where you are. || Hero sits with friends, sunset
 - Send this to someone who needs to hear it. || Phone sends to a friend
@@ -117,7 +117,7 @@ caption: Media for people who hate being bloggers. #thegamex
 ## TGX-024 | One goal, three lines
 pillar: B | len: 35 | emotion: clarity | trigger: comment | cta: IXIA | accent: #E9B949 | form: ORIGINAL
 hook: ONE GOAL. THREE ANGLES.
-- Let's take one goal: open a café. || Café sign
+- Let's take one goal: open a café. || Café sign @stat:☕/OPEN A CAFÉ
 - BUSINESS line: menu, suppliers, first hundred customers. || Gold cards
 - MEDIA line: the café's story, filmed from day one. || Red camera follows building the café
 - LIFE line: not losing your family while you build it. || Green: family dinner at the café
@@ -145,7 +145,7 @@ caption: Someday is not a date. #thegamex
 ## TGX-026 | The deal you're scared to ask for
 pillar: B | len: 35 | emotion: courage | trigger: want | cta: CLOSED | accent: #E9B949
 hook: THE DEAL YOU'RE SCARED TO ASK FOR
-- There's a deal you're scared to ask for. || Hero holds a contract, hand shaking
+- There's a deal you're scared to ask for. || Hero holds a contract, hand shaking @stat:THE ASK
 - What if it goes wrong? || Viewer voice: open "?" loop
 - A bigger client. A partner. An investor. || Three silhouettes behind glass
 - You know it'd change everything. || Chart jumps on a thought bubble

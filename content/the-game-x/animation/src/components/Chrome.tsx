@@ -168,3 +168,17 @@ export const BigWord: React.FC<{word: string; color: string}> = ({word, color}) 
     </div>
   );
 };
+
+// Type slam: alternate layout for back-to-back hero lines — the key word, solid and huge.
+export const SlamWord: React.FC<{word: string; color: string}> = ({word, color}) => {
+  const f = useCurrentFrame();
+  const s = interpolate(f, [0, 7, 11], [2.2, 0.94, 1], {extrapolateRight: 'clamp'});
+  const bar = interpolate(f, [8, 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const size = word.length > 9 ? 130 : word.length > 6 ? 170 : word.length > 4 ? 220 : 280;
+  return (
+    <div style={{position: 'absolute', left: 40, right: 40, top: 480, height: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontFamily: FONT}}>
+      <div style={{fontWeight: 900, fontSize: size, color: C.white, letterSpacing: 2, lineHeight: 1, transform: `scale(${s})`, textShadow: `0 0 50px ${color}88, 6px 6px 0 ${color}`}}>{word}</div>
+      <div style={{marginTop: 30, height: 14, width: `${bar * 70}%`, background: color, borderRadius: 7, boxShadow: `0 0 30px ${color}`}} />
+    </div>
+  );
+};

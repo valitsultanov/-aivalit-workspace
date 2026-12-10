@@ -5,7 +5,7 @@ pillar: C | len: 35 | emotion: fear | trigger: debate | cta: IXIA | accent: #3EE
 hook: 48 HOURS AND YOU'RE OUT
 - In this game, if you do nothing for 48 hours… you're out. || Hourglass "48h" drops sand fast
 - 24 hours with no move — you get a warning. || Yellow WARNING sign
-- Another 24 — last chance. || Orange LAST CHANCE sign
+- Another 24 — last chance. || Orange LAST CHANCE sign @stat:24/LAST CHANCE
 - 48 without a pause — Game Over. || Circle bursts, GAME OVER
 - Harsh? || Open "?" loop
 - That's the point. Real life has no pause button either. || Pause button crossed out
@@ -37,7 +37,7 @@ hook: 3 × 33 = 111
 - Game two: you speed up. || Ring 2 fills faster
 - Game three: you finish what you started. || Ring 3 closes; flag planted
 - Thirty missions. One season. One new version of you. || 30 cards stack into the hero's X badge
-- Save this so you don't forget the math. || Bookmark icon
+- Save this so you don't forget the math. || Bookmark icon @stat:33 · 33 · 33/+ PAUSES = 111
 - Meet Ixia — link in bio. || Ixia orb
 comment: Which game would be hardest for you: 1, 2 or 3?
 caption: Three games. One season. 111 days. #thegamex
@@ -87,11 +87,11 @@ caption: You can play with the cameras off. #thegamex
 ## TGX-034 | The rating that can't be bought
 pillar: C | len: 35 | emotion: trust | trigger: debate | cta: IXIA | accent: #E9B949
 hook: THIS LEADERBOARD HATES RICH PEOPLE
-- This leaderboard hates rich people. || Leaderboard frowning at a money bag
-- Just kidding. It just doesn't care about money. || Money bag rolls away; board shrugs
-- The Live Rating counts four things: || Board with 4 empty rows
+- This leaderboard hates rich people. || Leaderboard frowning at a money bag @stat:LEADERBOARD
+- Just kidding. It just doesn't care about money. || Money bag rolls away; board shrugs @cross:MONEY
+- The Live Rating counts four things: || Board with 4 empty rows @stat:4/THINGS COUNT
 - Missions done. Quality of proof. Deadlines. Progress. || Rows fill: card, stamp, timer, arrow
-- Buying a bigger package? Doesn't move you an inch. || Package box, hero doesn't move
+- Buying a bigger package? Doesn't move you an inch. || Package box, hero doesn't move @cross:BIGGER PACKAGE
 - And the rules are published before the game starts. || Rule book opens, date stamp BEFORE START
 - Meet Ixia — link in bio. || Ixia orb
 comment: Would you trust a game more if money couldn't buy rank? Why?
@@ -101,11 +101,11 @@ caption: Live Rating: earned, not bought. #thegamex
 pillar: C | len: 30 | emotion: relief | trigger: share | cta: IXIA | accent: #3EE6FF
 hook: YOU GOT GAME OVER. NOW WHAT?
 - You got Game Over. Now what? || GAME OVER screen
-- You lose your place in the rating. || Name falls off the board
+- You lose your place in the rating. || Name falls off the board @stat:GAME OVER
 - But you don't lose what you did. || ✓ PROOF cards remain on the table
 - Every confirmed result stays yours. || Cards fly into hero's backpack
 - Failing in real life works the same way. || Hero stands up, dusts off
-- What you built doesn't disappear when you stop. || Built tower stays standing
+- What you built doesn't disappear when you stop. || Built tower stays standing @list:Your skills/Your results/Your story
 - Send this to someone who thinks they've "failed". || Phone sends
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's something you "failed" at that still made you better?
@@ -116,12 +116,12 @@ pillar: C | len: 35 | emotion: want | trigger: comment | cta: IXIA | accent: #C8
 hook: THIS CARD CHANGES EVERYTHING
 - Every player starts with one card. || Blank card spins in
 - What's on it? || Viewer voice: open "?" loop
-- Five lines. || 5 empty lines
-- Your goal for 111 days. || Line 1 fills: GOAL 111
-- A measurable win in 33 days. || Line 2: WIN 33
-- Where you are now — in numbers. || Line 3: POINT A
-- Your level and how public you want to be. || Line 4: LEVEL / 🔒📣
-- And your next move — with a deadline and a way to prove it. || Line 5: NEXT MOVE + date + ✓
+- Five lines. || 5 empty lines @stat:5/LINES
+- Your goal for 111 days. || Line 1 fills: GOAL 111 @steps:5/1/GOAL · 111 DAYS
+- A measurable win in 33 days. || Line 2: WIN 33 @steps:5/2/WIN · 33 DAYS
+- Where you are now — in numbers. || Line 3: POINT A @steps:5/3/POINT A
+- Your level and how public you want to be. || Line 4: LEVEL / 🔒📣 @steps:5/4/LEVEL + PUBLICITY
+- And your next move — with a deadline and a way to prove it. || Line 5: NEXT MOVE + date + ✓ @steps:5/5/NEXT MOVE + DEADLINE
 - Ixia helps you fill it. Link in bio. || Ixia orb, card glows
 comment: Fill in line 1 right here: my 111-day goal is ______
 caption: Your hero card: five lines that start the game. #thegamex
@@ -133,7 +133,7 @@ hook: "I'M DOING OKAY" IS NOT A STARTING POINT
 - That's not a starting point. || "OKAY" crossed out
 - Revenue: X. Weight: Y. Followers: Z. That's a starting point. || Three numbers on a board
 - Without point A in numbers, you can't prove you moved. || Arrow with no start, "?"
-- That's why every game starts with honest numbers. || Ruler measuring the hero
+- That's why every game starts with honest numbers. || Ruler measuring the hero @stat:POINT A
 - Uncomfortable? Yes. Useful? Very. || Two signs: UNCOMFORTABLE / USEFUL ✓
 - Meet Ixia — link in bio. || Ixia orb
 comment: Would you share your real numbers publicly? Yes / Only privately / Never
@@ -142,11 +142,11 @@ caption: Point A in numbers — or it didn't happen. #thegamex
 ## TGX-038 | Missions aren't toxic dares
 pillar: C | len: 30 | emotion: relief | trigger: debate | cta: IXIA | accent: #E9B949
 hook: NO, WE WON'T MAKE YOU EAT A BUG
-- No, we won't make you eat a bug on camera. || Bug on a plate, crossed out
+- No, we won't make you eat a bug on camera. || Bug on a plate, crossed out @cross:EAT A BUG ON CAMERA
 - Missions aren't dares. || "DARE" crossed out
 - They're steps toward YOUR goal. || Path of cards toward hero's flag
 - Your goal is a marathon? Mission: run 10 km this week. || Shoe + "10 km"
-- Your goal is a product? Mission: get 10 real users. || Box + "10 users"
+- Your goal is a product? Mission: get 10 real users. || Box + "10 users" @stat:10/REAL USERS
 - No humiliation. Just progress. || Stamp PROGRESS
 - Meet Ixia — link in bio. || Ixia orb
 comment: What's the most toxic "challenge" you've seen online? 👇
@@ -169,7 +169,7 @@ caption: Pausing is allowed. Disappearing isn't. #thegamex
 pillar: C | len: 30 | emotion: clarity | trigger: share | cta: IXIA | accent: #E9B949
 hook: THE MOST IMPORTANT PART OF ANY PLAN
 - The most important part of any plan isn't the goal. || Flag far away, dimmed
-- It's the next move. || Footprint right in front of the hero glows
+- It's the next move. || Footprint right in front of the hero glows @stat:NEXT MOVE
 - Not "grow the business". But "call 3 clients by Friday". || Big vague cloud → small clear card
 - Every player in THE GAME X always knows their next move. || Each hero has a glowing card in hand
 - With a deadline. And a way to prove it. || Timer + ✓
@@ -200,7 +200,7 @@ hook: NO TWO PLAYERS GET THE SAME MISSIONS
 - Because no two goals are the same. || Different flags
 - Your producer builds them from your hero card. || Producer reads a card, prints missions
 - Not a template. Not a course module. || Template sheet crossed out
-- A game designed around one person: you. || Spotlight on hero
+- A game designed around one person: you. || Spotlight on hero @stat:YOU
 - Meet Ixia — link in bio. || Ixia orb
 comment: Drop your goal — we'll reply with a possible Mission 01.
 caption: Missions made for one player: you. #thegamex
@@ -210,11 +210,11 @@ pillar: C | len: 30 | emotion: clarity | trigger: share | cta: IXIA | accent: #E
 hook: 10 MISSIONS. THAT'S IT.
 - One game. Ten missions. That's it. || 10 cards fanned out
 - Only ten? || Viewer voice: open "?" loop
-- Not a hundred tasks. Not a to-do list from hell. || Endless list scroll crossed out
+- Not a hundred tasks. Not a to-do list from hell. || Endless list scroll crossed out @cross:100 TASKS
 - Ten real steps toward one real win. || Cards become stairs to a trophy
 - Small enough to finish. || Hero climbs easily
 - Big enough to matter. || Trophy shines
-- Save this if your to-do list has 87 items. || Bookmark
+- Save this if your to-do list has 87 items. || Bookmark @cross:87 ITEMS
 - Meet Ixia — link in bio. || Ixia orb
 comment: How many items are on your to-do list right now? Be honest 😅
 caption: 10 missions beat 87 to-dos. #thegamex
@@ -222,11 +222,11 @@ caption: 10 missions beat 87 to-dos. #thegamex
 ## TGX-044 | The rules are public before the game
 pillar: C | len: 30 | emotion: trust | trigger: debate | cta: IXIA | accent: #E9B949
 hook: YOU KNOW THE RULES BEFORE YOU PLAY
-- In a lot of "challenges", rules change halfway. || Rule book pages rewritten mid-air
+- In a lot of "challenges", rules change halfway. || Rule book pages rewritten mid-air @cross:RULES CHANGE HALFWAY
 - Isn't that how it always works? || Viewer voice: open "?" loop
-- Here, the rating rules are published before the game starts. || Book sealed with a date BEFORE START
-- And your participation terms are fixed before you pay anything. || Contract signed, then a wallet icon
-- No surprises in the middle. || Road with no hidden holes
+- Here, the rating rules are published before the game starts. || Book sealed with a date BEFORE START @stat:RULES FIRST
+- And your participation terms are fixed before you pay anything. || Contract signed, then a wallet icon @steps:2/1/TERMS → THEN PAY
+- No surprises in the middle. || Road with no hidden holes @cross:SURPRISES
 - Fair rules. Real game. || Scales balanced
 - Meet Ixia — link in bio. || Ixia orb
 comment: Have you ever joined something where the rules changed halfway? What happened?

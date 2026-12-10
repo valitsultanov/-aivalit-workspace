@@ -60,12 +60,100 @@ def form_for(v):
 
 
 def prop_for(visual):
-    low = visual.lower()
+    low = re.sub(r"@.*$", "", visual).lower()
     for name, rx in PROPS:
         if re.search(rx, low):
             return name
     return "hero"
 
+
+DROP = {"icon", "generic", "sheet", "figure", "bubble", "fake", "a", "the", "big", "small"}
+
+
+def _quoted(visual):
+    return [q.strip() for q in re.findall(r'"([^"]{1,30})"', visual) if q.strip() not in ("?", "?!")]
+
+
+def _segments(vo):
+    rx = r"(?<=[.!…?])\s+" if '"' in vo else r"(?<=[.!…?])\s+|,\s+"
+    return [p.strip(" .,…—-") for p in re.split(rx, vo) if p.strip(" .,…—-")]
+
+
+NEG = r"\b(?:not|no|isn't|aren't|won't|don't|doesn't|never)\s+(?:a |an |the |by |to |more |about )?([A-Za-z][\w'-]+)"
+
+
+def _cross_word(vo, visual, q):
+    if q and q[0] == q[0].upper():
+        return q[0]
+    head = re.split(r"\s+crossed out", visual, flags=re.I)[0]
+    head = re.split(r"[;,:]", head)[-1]
+    words = [w for w in head.split() if w.lower() not in DROP and re.match(r"[\w$-]", w)]
+    if 1 <= len(words) <= 2:
+        return " ".join(words)
+    if m := re.search(NEG, vo, re.I):
+        return m[1]
+    return None
+
+
+def scene_for(vo, visual, prop, video_lines, nmax):
+    """Pick a parametric scene filled with this line's own words (None = keep prop/hero)."""
+    if m := re.search(r"@(\w+)(?::(.+))?$", visual):
+        t, arg = m[1], [x.strip() for x in (m[2] or "").split("/")]
+        if t == "hero":
+            return None
+        if t in ("cross", "quote", "button", "viewer"):
+            return {"type": t, "text": arg[0]}
+        if t == "stat":
+            return {"type": t, "text": arg[0], **({"sub": arg[1]} if len(arg) > 1 else {})}
+        if t == "versus":
+            return {"type": t, "a": arg[0], "b": arg[1]}
+        if t == "steps":
+            return {"type": t, "n": int(arg[0]), "k": int(arg[1]), "text": arg[2] if len(arg) > 2 else None}
+        if t in ("list", "bars"):
+            return {"type": t, "items": arg, "k": 1}
+    low = visual.lower()
+    q = _quoted(visual)
+    if prop == "ixia":
+        return None
+    if low.startswith("viewer voice"):
+        return {"type": "viewer", "text": vo}
+    if "crossed out" in low or "✗" in visual:
+        t = _cross_word(vo, visual, q)
+        if t:
+            return {"type": "cross", "text": t.upper()[:24]}
+    if "button" in low and q:
+        return {"type": "button", "text": q[0].upper()}
+    if m := re.search(r"\b([A-Z][A-Z0-9 ]{1,14}?)\s+vs\.?\s+([A-Z][A-Z0-9 ]{1,14})\b", visual):
+        return {"type": "versus", "a": m[1].strip(), "b": m[2].strip()}
+    seg_vo = vo.strip(" .…")
+    short = seg_vo if len(seg_vo.split()) <= 3 and ":" not in seg_vo else None
+    if m := re.search(r"\b(path|road|line) with (\d+) (stones|steps|stops)", low):
+        return {"type": "steps", "n": int(m[2]), "k": 1, "text": None}
+    if m := re.search(r"\b(stone|arrow|slot|step|line|door) (\d+)\b", low):
+        k = int(m[2])
+        lab = vo.split(":")[0] if ":" in vo and len(vo.split(":")[0].split()) <= 3 else short
+        return {"type": "steps", "n": max(nmax, k), "k": k, "text": (lab or "").upper()[:22] or None}
+    if re.fullmatch(r'["“].+["”][.!?]?', vo.strip()):
+        return {"type": "quote", "text": vo.strip().strip('"“”')}
+    if prop not in ("hero", "loop"):
+        return None
+    if "bars" in low:
+        return {"type": "bars", "items": ["LIFE", "MEDIA", "BUSINESS"], "k": 1}
+    if q and len(q[0]) <= 18 and q[0] == q[0].upper():
+        return {"type": "stat", "text": q[0]}
+    if m := re.search(r"\b(\d+)\s*(to|–|-)\s*(\d+)\b", vo):
+        return {"type": "stat", "text": f"{m[1]}–{m[3]}"}
+    if m := re.search(r"\b(\d+)\s*(hours?|days?|km|minutes?|weeks?|missions?|games?)\b", vo, re.I):
+        return {"type": "stat", "text": m[1], "sub": m[2].upper()}
+    seg = _segments(vo)
+    if len(seg) >= 3 and all(len(x.split()) <= 5 for x in seg):
+        return {"type": "list", "items": seg[:5]}
+    if len(seg) == 2 and all(len(x.split()) <= 4 for x in seg):
+        a, b = seg
+        fa, fb = a.split()[0].lower(), b.split()[0].lower()
+        if fa == fb or fa in ("same", "like") or fb in ("not", "no") or fa in ("not", "no"):
+            return {"type": "versus", "a": a.upper(), "b": b.upper()}
+    return None
 
 def parse(path):
     out, cur = [], None
@@ -115,8 +203,18 @@ def main():
         v["form"] = form_for(v)
         v["cta_text"] = CTA.get(v.get("cta"), "")
         v["words"] = sum(len(l["vo"].split()) for l in v["lines"])
+        nmax = 4
+        for l in v["lines"]:
+            for mm in re.finditer(r"\b(?:stone|arrow|slot|step|line|door) (\d+)\b|with (\d+) (?:stones|steps)", l["visual"].lower()):
+                nmax = max(nmax, int(mm[1] or mm[2]))
+        for i, l in enumerate(v["lines"]):
+            last = i == len(v["lines"]) - 1
+            l["scene"] = None if last else scene_for(l["vo"], l["visual"], l["prop"], v["lines"], nmax)
     if errors:
         print("\n".join(errors)); sys.exit(1)
+    from collections import Counter
+    sc = Counter((l["scene"] or {}).get("type", l["prop"]) for v in vids for l in v["lines"])
+    print("scenes:", dict(sc.most_common()))
     json.dump(vids, open(os.path.join(HERE, "explainers.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(os.path.join(HERE, "explainers.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)

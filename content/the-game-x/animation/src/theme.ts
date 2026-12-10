@@ -19,7 +19,7 @@ export const H = 1920;
 export const FPS = 30;
 export const T = {hook: 45, end: 120, minLine: 66, wps: 2.7, pad: 15};
 export type Form = 'ORIGINAL' | 'BOXER' | 'KARATE' | 'ATHLETE' | 'BUSINESS' | 'AI' | 'GOD';
-export type Line = {vo: string; visual: string; prop: string};
+export type Line = {vo: string; visual: string; prop: string; scene?: import('./components/Scenes').SceneSpec | null};
 export type Explainer = {
   id: string; title: string; pillar: string; len: number; emotion: string; trigger: string;
   cta: string; cta_text: string; accent: string; hook: string; comment: string; caption: string;
