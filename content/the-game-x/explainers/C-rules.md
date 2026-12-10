@@ -31,6 +31,7 @@ caption: 33 days: close enough to see the finish line. #thegamex
 pillar: C | len: 35 | emotion: clarity | trigger: share | cta: IXIA | accent: #E9B949
 hook: 3 × 33 = 111
 - Three times thirty-three… plus pauses… equals one hundred and eleven. || Math animates: 3×33 + pauses = 111
+- Wait — why the pauses? || Viewer voice: open "?" loop
 - That's one season of THE GAME X. || Big ring 111
 - Game one: you start. || Ring 1 fills
 - Game two: you speed up. || Ring 2 fills faster
@@ -45,6 +46,7 @@ caption: Three games. One season. 111 days. #thegamex
 pillar: C | len: 35 | emotion: curiosity | trigger: comment | cta: IXIA | accent: #C8FF2E
 hook: "I DID IT" IS NOT PROOF
 - "I did it" is not proof. || Speech bubble "I DID IT" with a red ✗
+- Then what is? || Viewer voice: open "?" loop
 - A photo of the finish line. A signed contract. A published video. || Photo, contract, video thumbnail
 - That's proof. || ✓ PROOF stamp
 - Every mission ends with something you can show. || Mission card → proof card
@@ -72,6 +74,7 @@ caption: 11 levels. The top ones can't be bought. #thegamex
 pillar: C | len: 30 | emotion: relief | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: YOU CAN PLAY WITH THE CAMERAS OFF
 - Here's something most people don't know: you can play with the cameras off. || Cameras switch off one by one
+- Then what's the point? || Viewer voice: open "?" loop
 - No audience. No posts. || Crowd fades
 - Your game becomes a private diary of your progress. || Locked diary, pages filling with ✓
 - Same missions. Same proof. Same team. || Cards, stamp, team behind hero
@@ -112,6 +115,7 @@ caption: Game Over ≠ zero. #thegamex
 pillar: C | len: 35 | emotion: want | trigger: comment | cta: IXIA | accent: #C8FF2E
 hook: THIS CARD CHANGES EVERYTHING
 - Every player starts with one card. || Blank card spins in
+- What's on it? || Viewer voice: open "?" loop
 - Five lines. || 5 empty lines
 - Your goal for 111 days. || Line 1 fills: GOAL 111
 - A measurable win in 33 days. || Line 2: WIN 33
@@ -178,6 +182,7 @@ caption: Goals are nice. Next moves win. #thegamex
 pillar: C | len: 35 | emotion: anticipation | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: DAY 1 YOU VS DAY 111 YOU
 - On day one, you record a video. || Phone recording, DAY 1
+- Why record it on day one? || Viewer voice: open "?" loop
 - Where you are. What you dream about. Honest. || Hero talking, slightly nervous
 - Then you play. 111 days. || Ring 111 spins fast, cards fly
 - On day 111, the team puts that video next to your result. || Split screen DAY 1 | DAY 111
@@ -191,6 +196,7 @@ caption: Day 1 vs Day 111. #thegamex
 pillar: C | len: 30 | emotion: curiosity | trigger: comment | cta: IXIA | accent: #E9B949
 hook: NO TWO PLAYERS GET THE SAME MISSIONS
 - No two players get the same missions. || Two heroes, different card stacks
+- Then who designs them? || Viewer voice: open "?" loop
 - Because no two goals are the same. || Different flags
 - Your producer builds them from your hero card. || Producer reads a card, prints missions
 - Not a template. Not a course module. || Template sheet crossed out
@@ -203,6 +209,7 @@ caption: Missions made for one player: you. #thegamex
 pillar: C | len: 30 | emotion: clarity | trigger: share | cta: IXIA | accent: #E9B949
 hook: 10 MISSIONS. THAT'S IT.
 - One game. Ten missions. That's it. || 10 cards fanned out
+- Only ten? || Viewer voice: open "?" loop
 - Not a hundred tasks. Not a to-do list from hell. || Endless list scroll crossed out
 - Ten real steps toward one real win. || Cards become stairs to a trophy
 - Small enough to finish. || Hero climbs easily
@@ -216,6 +223,7 @@ caption: 10 missions beat 87 to-dos. #thegamex
 pillar: C | len: 30 | emotion: trust | trigger: debate | cta: IXIA | accent: #E9B949
 hook: YOU KNOW THE RULES BEFORE YOU PLAY
 - In a lot of "challenges", rules change halfway. || Rule book pages rewritten mid-air
+- Isn't that how it always works? || Viewer voice: open "?" loop
 - Here, the rating rules are published before the game starts. || Book sealed with a date BEFORE START
 - And your participation terms are fixed before you pay anything. || Contract signed, then a wallet icon
 - No surprises in the middle. || Road with no hidden holes
@@ -228,6 +236,7 @@ caption: Rules first. Then the game. #thegamex
 pillar: C | len: 35 | emotion: insight | trigger: debate | cta: IXIA | accent: #3EE6FF
 hook: MOST GOALS DIE IN SILENCE
 - Most goals don't die from failure. || Flag with no damage
+- So what kills them? || Viewer voice: open "?" loop
 - They die in silence. || Flag slowly fades while hero scrolls a phone
 - One day off. Then three. Then "I'll start again in January". || Calendar pages: 1, 3, JANUARY
 - That's why THE GAME X has a 48-hour rule. || Hourglass 48h

@@ -1,9 +1,10 @@
 # Block B — Three lines: LIFE / MEDIA / BUSINESS + HAPPINESS
 
 ## TGX-016 | Three doors
-pillar: B | len: 35 | emotion: choice | trigger: comment | cta: IXIA | accent: #E9B949
+pillar: B | len: 35 | emotion: choice | trigger: comment | cta: IXIA | accent: #E9B949 | form: ORIGINAL
 hook: PICK A DOOR
 - Three doors. You can open one… or all three. || Three doors: green, red, gold
+- But which one is yours? || Viewer voice: open "?" loop
 - Door one: LIFE. Family, health, sport, hobbies, adventures. || Green door opens: running shoes, family, mountain
 - Door two: MEDIA. Your voice, your audience, your show. || Red door opens: mic, camera, crowd
 - Door three: BUSINESS. Products, sales, deals, capital. || Gold door opens: box, handshake, chart
@@ -18,6 +19,7 @@ caption: Three lines. One game. #thegamex
 pillar: B | len: 35 | emotion: hope | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: THE GOAL YOU'RE EMBARRASSED TO SAY OUT LOUD
 - Everyone has a life goal they're embarrassed to say out loud. || Hero whispers into hands
+- Why does nobody plan those? || Viewer voice: open "?" loop
 - Run a marathon. Learn to surf. Finally call your dad. || Icons: medal, wave, phone with heart
 - It's not "business". So it never gets a plan. || Business chart pushes the icons off the table
 - In LIFE X it does. || Green door opens, icons get mission cards
@@ -31,6 +33,7 @@ caption: LIFE X — because a good life is a result too. #thegamex #lifegoals
 pillar: B | len: 35 | emotion: ambition | trigger: want | cta: IXIA | accent: #3EE6FF
 hook: YOU HAVE SOMETHING TO SAY. NOBODY HEARS IT.
 - You have something to say. Nobody hears it. || Hero speaks, sound waves hit a wall
+- Why not? || Viewer voice: open "?" loop
 - Not because you're boring. Because you're alone. || Hero alone in a dark room with a phone
 - No editor. No strategy. No plan. || Three empty chairs
 - MEDIA X fills those chairs. || Producer, Ixia, editor sit down
@@ -45,6 +48,7 @@ caption: MEDIA X — your voice, your audience, your show. #thegamex
 pillar: B | len: 35 | emotion: ambition | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: YOUR BUSINESS IS ALREADY A GAME
 - Your business is already a game. || Board game with product, sales, deals squares
+- Then what's missing? || Viewer voice: open "?" loop
 - You're just playing it with no score and no audience. || Scoreboard blank, empty stands
 - BUSINESS X adds both. || Scoreboard lights, stands fill
 - Products, sales, deals, capital — each one a mission. || Gold mission cards
@@ -55,7 +59,7 @@ comment: Hot take: "Every founder should build in public." Agree or disagree?
 caption: BUSINESS X — play your business with a score and an audience. #thegamex #buildinpublic
 
 ## TGX-020 | All three at once
-pillar: B | len: 35 | emotion: aspiration | trigger: debate | cta: IXIA | accent: #E9B949
+pillar: B | len: 35 | emotion: aspiration | trigger: debate | cta: IXIA | accent: #E9B949 | form: ORIGINAL
 hook: CAN YOU WIN AT EVERYTHING?
 - Can you win at life, media and business at the same time? || Three trophies on a shelf
 - Most people say no. You have to sacrifice something. || One trophy falls and breaks
@@ -72,6 +76,7 @@ caption: One line or all three. #thegamex
 pillar: B | len: 30 | emotion: warmth | trigger: share | cta: IXIA | accent: #E9B949
 hook: THERE'S A GAME WITH NO LEVELS
 - There's one game inside THE GAME X with no levels. || Ladder of 11 steps; a separate warm circle beside it
+- Then how do you win? || Viewer voice: open "?" loop
 - No climbing. No ranking. || Ladder fades
 - It's called HAPPINESS. || Warm glowing word HAPPINESS
 - A game about a happy life. Not a bigger one. || Big house shrinks into a cozy home with people
@@ -82,7 +87,7 @@ comment: What's one small thing that made you happy this week?
 caption: HAPPINESS — a game with no levels. #thegamex
 
 ## TGX-022 | LIFE vs BUSINESS
-pillar: B | len: 35 | emotion: tension | trigger: debate | cta: IXIA | accent: #C8FF2E
+pillar: B | len: 35 | emotion: tension | trigger: debate | cta: IXIA | accent: #C8FF2E | form: ATHLETE
 hook: YOUR BUSINESS IS GROWING. YOUR HEALTH ISN'T.
 - Your business is growing. Your health isn't. || Two bars: gold goes up, green goes down
 - Sound familiar? || Open "?" loop
@@ -99,6 +104,7 @@ caption: LIFE is a line, not a leftover. #thegamex
 pillar: B | len: 30 | emotion: relief | trigger: want | cta: IXIA | accent: #3EE6FF
 hook: MEDIA ≠ BLOGGER
 - You can play MEDIA X without becoming a blogger. || "BLOGGER" crossed out
+- Then who makes the content? || Viewer voice: open "?" loop
 - You don't film yourself every day. || Selfie-stick crossed out
 - You don't chase trends. || Trend arrow crossed out
 - You do your thing. The team turns it into stories. || Hero works; producer with camera nearby
@@ -109,7 +115,7 @@ comment: What's your thing that deserves a story? Tell us in 5 words.
 caption: Media for people who hate being bloggers. #thegamex
 
 ## TGX-024 | One goal, three lines
-pillar: B | len: 35 | emotion: clarity | trigger: comment | cta: IXIA | accent: #E9B949
+pillar: B | len: 35 | emotion: clarity | trigger: comment | cta: IXIA | accent: #E9B949 | form: ORIGINAL
 hook: ONE GOAL. THREE ANGLES.
 - Let's take one goal: open a café. || Café sign
 - BUSINESS line: menu, suppliers, first hundred customers. || Gold cards
@@ -126,6 +132,7 @@ caption: One goal, three lines. #thegamex
 pillar: B | len: 30 | emotion: excitement | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: "SOMEDAY" IS NOT A DATE
 - "Someday I'll go to Iceland." || Hero daydreaming of mountains
+- So when is someday? || Viewer voice: open "?" loop
 - "Someday" is not a date. || Calendar with no day called SOMEDAY
 - In LIFE X, adventure is a mission. || Ticket becomes a MISSION card
 - With a deadline. With proof. With people cheering. || Timer, ✓ photo, crowd
@@ -139,6 +146,7 @@ caption: Someday is not a date. #thegamex
 pillar: B | len: 35 | emotion: courage | trigger: want | cta: CLOSED | accent: #E9B949
 hook: THE DEAL YOU'RE SCARED TO ASK FOR
 - There's a deal you're scared to ask for. || Hero holds a contract, hand shaking
+- What if it goes wrong? || Viewer voice: open "?" loop
 - A bigger client. A partner. An investor. || Three silhouettes behind glass
 - You know it'd change everything. || Chart jumps on a thought bubble
 - In BUSINESS X it's a mission. With a producer behind you. || Producer steps behind hero

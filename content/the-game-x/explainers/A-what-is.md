@@ -18,6 +18,7 @@ caption: Your real goal. Real missions. A real show. This is THE GAME X. #thegam
 pillar: A | len: 25 | emotion: curiosity | trigger: share | cta: IXIA | accent: #E9B949
 hook: EXPLAIN IT IN 5 SECONDS
 - Someone asked me to explain THE GAME X in five seconds. || A stopwatch "5" appears above hero
+- Five seconds? For a whole game? || Viewer voice: open "?" loop
 - Here it is. || Stopwatch starts ticking
 - Your real goal becomes a mission. || Flag → MISSION card (morph)
 - And the way to it becomes your show. || Road from card to flag; cameras pop along the road
@@ -31,6 +32,7 @@ caption: The shortest explanation of the biggest game. #thegamex
 pillar: A | len: 35 | emotion: provocation | trigger: debate | cta: IXIA | accent: #3EE6FF
 hook: MOST PEOPLE ONLINE ARE PRETENDING
 - Most people online are pretending. || Row of figures holding smiling masks in front of their faces
+- So what happens if you stop pretending? || Viewer voice: open "?" loop
 - Fake trips. Fake success. Fake "I'm fine". || Masks: plane, money bag, thumbs up
 - So we built a game where pretending… doesn't score. || Mask falls, cracks; score counter stays at 0
 - In THE GAME X, proof moves you up. Posing doesn't. || ✓ PROOF stamp vs a posing figure greyed out
@@ -116,6 +118,7 @@ caption: For people who already move — and want to move faster. #thegamex
 pillar: A | len: 35 | emotion: inspiration | trigger: want | cta: IXIA | accent: #3EE6FF
 hook: NOBODY WATCHES = NOBODY CARES?
 - When nobody watches your goal… it's easy to quit. || Hero alone, gives up, sits down
+- So should everyone watch? || Viewer voice: open "?" loop
 - When people watch… you keep going. || Same hero, crowd appears, hero stands up
 - That's not vanity. That's psychology. || Brain icon, "COMMITMENT" glow
 - In THE GAME X your missions become stories people follow. || Mission cards turn into video thumbnails
@@ -157,6 +160,7 @@ caption: Life with rules. Out of the mouths of babes. #thegamex
 pillar: A | len: 35 | emotion: hope | trigger: want | cta: IXIA | accent: #E9B949
 hook: YOU'RE 3 PEOPLE AWAY FROM YOUR GOAL
 - You're probably three people away from your goal. || Hero, flag far away, 3 empty silhouettes in between
+- Which three? || Viewer voice: open "?" loop
 - The one who tells you what to do next. || Silhouette 1 fills: Producer
 - The one who does the boring part faster. || Silhouette 2 fills: Ixia (AI)
 - And the one who opens the right door. || Silhouette 3 fills: partner with a key; a door opens
@@ -171,6 +175,7 @@ caption: Producer + AI + the right people. #thegamex
 pillar: A | len: 30 | emotion: relief | trigger: debate | cta: IXIA | accent: #E9B949
 hook: I DON'T WANT TO BE FAMOUS
 - "I don't want to be famous." || Hero hiding behind a laptop
+- Then why put it on camera at all? || Viewer voice: open "?" loop
 - Good. Neither do most players. || Several figures nod
 - THE GAME X is about getting to your result faster. || Arrow speeding up toward a flag
 - The attention is a bonus. || Small star labeled BONUS

@@ -18,6 +18,7 @@ caption: 1 + 1 = 11. The math of collaboration. #thegamex
 pillar: E | len: 35 | emotion: urgency | trigger: share | cta: IXIA | accent: #E9B949
 hook: A YEAR VS ONE PHONE CALL
 - You can spend a year looking for the right person… || Calendar pages flying, hero searching with a flashlight
+- Which one would you pick? || Viewer voice: open "?" loop
 - …or get one introduction. || Phone rings once; door opens
 - Same result. Eleven months saved. || Calendar shrinks to one page
 - That's time compression. || Clock squeezed in a press
@@ -31,6 +32,7 @@ caption: Time compression: one intro can save a year. #thegamex
 pillar: E | len: 35 | emotion: wonder | trigger: want | cta: IXIA | accent: #3EE6FF
 hook: YOU HAVE A FILM STUDIO IN YOUR POCKET
 - You have a film studio in your pocket. || Phone turns into a tiny studio with lights
+- So what's missing? || Viewer voice: open "?" loop
 - Camera. Editing. AI voices. AI graphics. || Icons pop out of the phone
 - What you don't have is a director. || Empty director's chair
 - In THE GAME X, the producer is the director… || Producer sits in the chair with a megaphone
@@ -70,6 +72,7 @@ caption: AI does the boring part. You do the real part. #thegamex
 pillar: E | len: 30 | emotion: hope | trigger: debate | cta: IXIA | accent: #E9B949
 hook: "IT'S ALL ABOUT WHO YOU KNOW"
 - "It's all about who you know." || Closed circle of figures, hero outside
+- So what if you don't know anyone? || Viewer voice: open "?" loop
 - True. || Stamp TRUE
 - So the game brings the people to you. || Circle opens, a figure walks out to the hero
 - Partners, experts, collaborators — matched to your missions. || Puzzle pieces fit next to mission cards
@@ -94,6 +97,7 @@ caption: You drive. The team makes you faster. #thegamex
 pillar: E | len: 35 | emotion: insight | trigger: debate | cta: IXIA | accent: #3EE6FF
 hook: ATTENTION IS THE NEW MONEY
 - Attention is the new money. || Coins turn into eyes
+- So how do you earn it? || Viewer voice: open "?" loop
 - Brands pay for it. Startups beg for it. || Brand buying eyes; startup holding a sign
 - In THE GAME X, your real progress earns it. || Hero climbs; eyes follow
 - Not by shouting. By doing something worth watching. || Shouting figure crossed out; hero building
@@ -131,6 +135,7 @@ caption: Hero Hunter X — we find the heroes no one films. #thegamex
 pillar: E | len: 35 | emotion: curiosity | trigger: comment | cta: IXIA | accent: #3EE6FF
 hook: YOUR STORY, 6 WAYS
 - Your story can be told six ways. || Six empty screens
+- Which one fits you? || Viewer voice: open "?" loop
 - A reality series. || Screen 1: episodes
 - A Hero Film. || Screen 2: cinema poster
 - Short videos. || Screen 3: vertical clip
@@ -144,6 +149,7 @@ caption: One real story. Six formats. #thegamex
 pillar: E | len: 35 | emotion: conviction | trigger: debate | cta: IXIA | accent: #E9B949
 hook: WE'RE TRYING TO PROVE ONE THING
 - We're trying to prove one thing. || Big "1" on a board
+- What thing? || Viewer voice: open "?" loop
 - That producer, AI and collaborations together… || Three circles overlap (Venn)
 - …repeatedly get people to results. || Many heroes reach flags one after another
 - Not once. Not by luck. Again and again. || Repeat icon spins
@@ -156,6 +162,7 @@ caption: Can results be repeatable? We're proving it. #thegamex
 pillar: E | len: 30 | emotion: hope | trigger: share | cta: IXIA | accent: #E9B949
 hook: "I'M TOO OLD TO START"
 - "I'm too old to start." || Hero with a birthday cake full of candles
+- Says who? || Viewer voice: open "?" loop
 - Players in THE GAME X are mostly 28 to 45. Some up to 55. || Age bar 25–55 highlighted
 - Because the game isn't about starting from zero. || "ZERO" crossed out
 - It's about your next level — with everything you already know. || Hero carries a backpack labeled EXPERIENCE up the ladder

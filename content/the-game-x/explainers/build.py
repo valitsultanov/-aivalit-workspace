@@ -41,6 +41,13 @@ PROPS = [
 
 
 def form_for(v):
+    if v.get("form_override"):
+        return v["form_override"]
+    if v["pillar"] == "B":
+        t = (v["title"] + " " + v.get("hook", "")).upper()
+        for k, f in (("HAPPINESS", "ORIGINAL"), ("FAMILY", "ATHLETE"), ("MEDIA", "AI"), ("BUSINESS", "BUSINESS"), ("DEAL", "BUSINESS"), ("LIFE", "ATHLETE"), ("ADVENTURE", "ATHLETE")):
+            if k in t:
+                return f
     text = (v["title"] + " " + " ".join(l["vo"] for l in v["lines"][:-1])).lower()
     if v["pillar"] == "D" and "ixia" in text:
         return "AI"
@@ -72,7 +79,7 @@ def parse(path):
         elif line.startswith("pillar:"):
             for kv in line.split("|"):
                 k, _, val = kv.partition(":")
-                cur[k.strip()] = val.strip()
+                cur["form_override" if k.strip() == "form" else k.strip()] = val.strip()
             cur["len"] = int(cur["len"])
         elif line.startswith("hook:"):
             cur["hook"] = line[5:].strip()

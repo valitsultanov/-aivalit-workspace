@@ -4,6 +4,7 @@
 pillar: G | len: 30 | emotion: provocation | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: MOTIVATION IS A MYTH
 - Motivation is a myth. || Word MOTIVATION shatters
+- Then what actually works? || Viewer voice: open "?" loop
 - Nobody runs a marathon because they "feel motivated" every morning. || Hero groggy at 6am
 - They run because there's a date, a plan, and people waiting at the finish. || Calendar date, plan card, crowd at a finish line
 - Structure beats motivation. Every time. || STRUCTURE punches MOTIVATION (boxer form)
@@ -16,6 +17,7 @@ caption: Structure beats motivation. #thegamex
 pillar: G | len: 30 | emotion: provocation | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: YOUR GOAL ISN'T HARD. IT'S BORING.
 - Your goal isn't hard. It's boring. || Hero yawning at a flag
+- Boring? Really? || Viewer voice: open "?" loop
 - No stakes. No audience. No story. || Three empty slots
 - Put the same goal on a timer, in front of people, with a twist… || Timer, crowd, lightning bolt added
 - …and suddenly you can't wait to see what happens. || Hero leaning forward, eyes glowing
@@ -28,6 +30,7 @@ caption: Boring goals die. Stories don't. #thegamex
 pillar: G | len: 30 | emotion: tension | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: SHOULD YOU SHARE YOUR GOALS?
 - "Never share your goals. It kills motivation." || Book quote, finger on lips
+- So who's right? || Viewer voice: open "?" loop
 - "Always share your goals. It creates accountability." || Megaphone
 - Both sides swear they're right. || Two heroes arguing
 - THE GAME X lets you pick: play public, or play private. || Toggle 📣 / 🔒
@@ -64,6 +67,7 @@ caption: Real is more interesting. #thegamex
 pillar: G | len: 30 | emotion: provocation | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: STOP WATCHING THIS VIDEO
 - Stop watching videos like this one. || Hero buried in phones
+- Wait — why? || Viewer voice: open "?" loop
 - You don't need more information. || Bookshelf overflowing
 - You need your next move. || Single card glows
 - And someone who checks you did it. || Producer with a clipboard ✓
@@ -90,6 +94,7 @@ caption: A game is a way to take life seriously — and enjoy it. #thegamex
 pillar: G | len: 30 | emotion: tension | trigger: debate | cta: IXIA | accent: #3EE6FF
 hook: 48 HOURS: GENIUS OR CRUEL?
 - Forty-eight hours without a move and you're out. || Hourglass 48h
+- So which is it? || Viewer voice: open "?" loop
 - Some people say: genius. That's how you finally finish things. || Thumbs up crowd
 - Some say: cruel. Life is messy. || Thumbs down crowd
 - Here's the detail they miss: you can pause. || Pause icon glows
@@ -102,6 +107,7 @@ caption: Genius or cruel? You decide. #thegamex
 pillar: G | len: 30 | emotion: provocation | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: SELF-MADE DOESN'T EXIST
 - "Self-made" doesn't exist. || Word SELF-MADE cracks
+- Then who's behind them? || Viewer voice: open "?" loop
 - Every success story has a hidden team. || Curtain lifts: people behind a hero
 - A mentor. An investor. A friend who made one call. || Three figures light up
 - THE GAME X just makes the team visible — and gives it to you from day one. || Team steps forward next to the hero

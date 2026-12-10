@@ -67,6 +67,11 @@
     "prop": "ring"
    },
    {
+    "vo": "Five seconds? For a whole game?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Here it is.",
     "visual": "Stopwatch starts ticking",
     "prop": "ring"
@@ -108,7 +113,7 @@
   "caption": "The shortest explanation of the biggest game. #thegamex",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 44
+  "words": 50
  },
  {
   "id": "TGX-003",
@@ -118,6 +123,11 @@
     "vo": "Most people online are pretending.",
     "visual": "Row of figures holding smiling masks in front of their faces",
     "prop": "hero"
+   },
+   {
+    "vo": "So what happens if you stop pretending?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Fake trips. Fake success. Fake \"I'm fine\".",
@@ -161,7 +171,7 @@
   "caption": "Be, not seem. #thegamex #authenticity",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 57
+  "words": 64
  },
  {
   "id": "TGX-004",
@@ -473,6 +483,11 @@
     "prop": "hero"
    },
    {
+    "vo": "So should everyone watch?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "When people watch… you keep going.",
     "visual": "Same hero, crowd appears, hero stands up",
     "prop": "crowd"
@@ -519,7 +534,7 @@
   "caption": "Attention is fuel. You choose how much. #thegamex",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 65
+  "words": 69
  },
  {
   "id": "TGX-010",
@@ -642,6 +657,11 @@
     "prop": "flag"
    },
    {
+    "vo": "Which three?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "The one who tells you what to do next.",
     "visual": "Silhouette 1 fills: Producer",
     "prop": "hero"
@@ -688,7 +708,7 @@
   "caption": "Producer + AI + the right people. #thegamex",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 58
+  "words": 60
  },
  {
   "id": "TGX-013",
@@ -698,6 +718,11 @@
     "vo": "\"I don't want to be famous.\"",
     "visual": "Hero hiding behind a laptop",
     "prop": "hero"
+   },
+   {
+    "vo": "Then why put it on camera at all?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Good. Neither do most players.",
@@ -741,7 +766,7 @@
   "caption": "Attention for your work, not your face. #thegamex",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 52
+  "words": 60
  },
  {
   "id": "TGX-014",
@@ -869,6 +894,11 @@
     "prop": "doors"
    },
    {
+    "vo": "But which one is yours?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Door one: LIFE. Family, health, sport, hobbies, adventures.",
     "visual": "Green door opens: running shoes, family, mountain",
     "prop": "doors"
@@ -910,12 +940,13 @@
   "trigger": "comment",
   "cta": "IXIA",
   "accent": "#E9B949",
+  "form_override": "ORIGINAL",
   "hook": "PICK A DOOR",
   "comment": "LIFE, MEDIA or BUSINESS — which door are you opening first?",
   "caption": "Three lines. One game. #thegamex",
-  "form": "BUSINESS",
+  "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 65
+  "words": 70
  },
  {
   "id": "TGX-017",
@@ -925,6 +956,11 @@
     "vo": "Everyone has a life goal they're embarrassed to say out loud.",
     "visual": "Hero whispers into hands",
     "prop": "hero"
+   },
+   {
+    "vo": "Why does nobody plan those?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Run a marathon. Learn to surf. Finally call your dad.",
@@ -966,9 +1002,9 @@
   "hook": "THE GOAL YOU'RE EMBARRASSED TO SAY OUT LOUD",
   "comment": "Say it out loud here: my LIFE goal is ______",
   "caption": "LIFE X — because a good life is a result too. #thegamex #lifegoals",
-  "form": "BUSINESS",
+  "form": "ATHLETE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 58
+  "words": 63
  },
  {
   "id": "TGX-018",
@@ -978,6 +1014,11 @@
     "vo": "You have something to say. Nobody hears it.",
     "visual": "Hero speaks, sound waves hit a wall",
     "prop": "hero"
+   },
+   {
+    "vo": "Why not?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Not because you're boring. Because you're alone.",
@@ -1024,9 +1065,9 @@
   "hook": "YOU HAVE SOMETHING TO SAY. NOBODY HEARS IT.",
   "comment": "If you had a show tomorrow — what would it be about?",
   "caption": "MEDIA X — your voice, your audience, your show. #thegamex",
-  "form": "KARATE",
+  "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 50
+  "words": 52
  },
  {
   "id": "TGX-019",
@@ -1036,6 +1077,11 @@
     "vo": "Your business is already a game.",
     "visual": "Board game with product, sales, deals squares",
     "prop": "hero"
+   },
+   {
+    "vo": "Then what's missing?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "You're just playing it with no score and no audience.",
@@ -1079,7 +1125,7 @@
   "caption": "BUSINESS X — play your business with a score and an audience. #thegamex #buildinpublic",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 62
+  "words": 65
  },
  {
   "id": "TGX-020",
@@ -1132,10 +1178,11 @@
   "trigger": "debate",
   "cta": "IXIA",
   "accent": "#E9B949",
+  "form_override": "ORIGINAL",
   "hook": "CAN YOU WIN AT EVERYTHING?",
   "comment": "Can you really win at LIFE, MEDIA and BUSINESS at once? Yes / No — and why?",
   "caption": "One line or all three. #thegamex",
-  "form": "BUSINESS",
+  "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
   "words": 67
  },
@@ -1147,6 +1194,11 @@
     "vo": "There's one game inside THE GAME X with no levels.",
     "visual": "Ladder of 11 steps; a separate warm circle beside it",
     "prop": "ladder"
+   },
+   {
+    "vo": "Then how do you win?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "No climbing. No ranking.",
@@ -1188,9 +1240,9 @@
   "hook": "THERE'S A GAME WITH NO LEVELS",
   "comment": "What's one small thing that made you happy this week?",
   "caption": "HAPPINESS — a game with no levels. #thegamex",
-  "form": "ATHLETE",
+  "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 54
+  "words": 59
  },
  {
   "id": "TGX-022",
@@ -1243,10 +1295,11 @@
   "trigger": "debate",
   "cta": "IXIA",
   "accent": "#C8FF2E",
+  "form_override": "ATHLETE",
   "hook": "YOUR BUSINESS IS GROWING. YOUR HEALTH ISN'T.",
   "comment": "Founders: what did you sacrifice for your business? Be honest.",
   "caption": "LIFE is a line, not a leftover. #thegamex",
-  "form": "BUSINESS",
+  "form": "ATHLETE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
   "words": 52
  },
@@ -1258,6 +1311,11 @@
     "vo": "You can play MEDIA X without becoming a blogger.",
     "visual": "\"BLOGGER\" crossed out",
     "prop": "hero"
+   },
+   {
+    "vo": "Then who makes the content?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "You don't film yourself every day.",
@@ -1299,9 +1357,9 @@
   "hook": "MEDIA ≠ BLOGGER",
   "comment": "What's your thing that deserves a story? Tell us in 5 words.",
   "caption": "Media for people who hate being bloggers. #thegamex",
-  "form": "ATHLETE",
+  "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 49
+  "words": 54
  },
  {
   "id": "TGX-024",
@@ -1354,10 +1412,11 @@
   "trigger": "comment",
   "cta": "IXIA",
   "accent": "#E9B949",
+  "form_override": "ORIGINAL",
   "hook": "ONE GOAL. THREE ANGLES.",
   "comment": "Drop your goal. We'll suggest its LIFE / MEDIA / BUSINESS missions.",
   "caption": "One goal, three lines. #thegamex",
-  "form": "BUSINESS",
+  "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
   "words": 59
  },
@@ -1369,6 +1428,11 @@
     "vo": "\"Someday I'll go to Iceland.\"",
     "visual": "Hero daydreaming of mountains",
     "prop": "flag"
+   },
+   {
+    "vo": "So when is someday?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "\"Someday\" is not a date.",
@@ -1412,7 +1476,7 @@
   "caption": "Someday is not a date. #thegamex",
   "form": "ATHLETE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 44
+  "words": 48
  },
  {
   "id": "TGX-026",
@@ -1422,6 +1486,11 @@
     "vo": "There's a deal you're scared to ask for.",
     "visual": "Hero holds a contract, hand shaking",
     "prop": "hero"
+   },
+   {
+    "vo": "What if it goes wrong?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "A bigger client. A partner. An investor.",
@@ -1463,9 +1532,9 @@
   "hook": "THE DEAL YOU'RE SCARED TO ASK FOR",
   "comment": "What's the deal you've been too scared to ask for? (no names 😉)",
   "caption": "Fear doesn't disappear. It gets a plan. #thegamex",
-  "form": "BOXER",
+  "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 62
+  "words": 67
  },
  {
   "id": "TGX-027",
@@ -1641,6 +1710,11 @@
     "prop": "ring"
    },
    {
+    "vo": "Wait — why the pauses?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "That's one season of THE GAME X.",
     "visual": "Big ring 111",
     "prop": "ring"
@@ -1687,7 +1761,7 @@
   "caption": "Three games. One season. 111 days. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 56
+  "words": 61
  },
  {
   "id": "TGX-031",
@@ -1697,6 +1771,11 @@
     "vo": "\"I did it\" is not proof.",
     "visual": "Speech bubble \"I DID IT\" with a red ✗",
     "prop": "hero"
+   },
+   {
+    "vo": "Then what is?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "A photo of the finish line. A signed contract. A published video.",
@@ -1740,7 +1819,7 @@
   "caption": "Proof > promises. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 50
+  "words": 53
  },
  {
   "id": "TGX-032",
@@ -1810,6 +1889,11 @@
     "prop": "phone"
    },
    {
+    "vo": "Then what's the point?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "No audience. No posts.",
     "visual": "Crowd fades",
     "prop": "crowd"
@@ -1851,7 +1935,7 @@
   "caption": "You can play with the cameras off. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 57
+  "words": 61
  },
  {
   "id": "TGX-034",
@@ -1974,6 +2058,11 @@
     "prop": "card"
    },
    {
+    "vo": "What's on it?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Five lines.",
     "visual": "5 empty lines",
     "prop": "hero"
@@ -2020,7 +2109,7 @@
   "caption": "Your hero card: five lines that start the game. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 57
+  "words": 60
  },
  {
   "id": "TGX-037",
@@ -2244,6 +2333,11 @@
     "prop": "phone"
    },
    {
+    "vo": "Why record it on day one?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Where you are. What you dream about. Honest.",
     "visual": "Hero talking, slightly nervous",
     "prop": "hero"
@@ -2285,7 +2379,7 @@
   "caption": "Day 1 vs Day 111. #thegamex",
   "form": "GOD",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 54
+  "words": 60
  },
  {
   "id": "TGX-042",
@@ -2295,6 +2389,11 @@
     "vo": "No two players get the same missions.",
     "visual": "Two heroes, different card stacks",
     "prop": "card"
+   },
+   {
+    "vo": "Then who designs them?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Because no two goals are the same.",
@@ -2333,7 +2432,7 @@
   "caption": "Missions made for one player: you. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 42
+  "words": 46
  },
  {
   "id": "TGX-043",
@@ -2343,6 +2442,11 @@
     "vo": "One game. Ten missions. That's it.",
     "visual": "10 cards fanned out",
     "prop": "card"
+   },
+   {
+    "vo": "Only ten?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Not a hundred tasks. Not a to-do list from hell.",
@@ -2386,7 +2490,7 @@
   "caption": "10 missions beat 87 to-dos. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 46
+  "words": 48
  },
  {
   "id": "TGX-044",
@@ -2396,6 +2500,11 @@
     "vo": "In a lot of \"challenges\", rules change halfway.",
     "visual": "Rule book pages rewritten mid-air",
     "prop": "hero"
+   },
+   {
+    "vo": "Isn't that how it always works?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Here, the rating rules are published before the game starts.",
@@ -2434,7 +2543,7 @@
   "caption": "Rules first. Then the game. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 43
+  "words": 49
  },
  {
   "id": "TGX-045",
@@ -2444,6 +2553,11 @@
     "vo": "Most goals don't die from failure.",
     "visual": "Flag with no damage",
     "prop": "flag"
+   },
+   {
+    "vo": "So what kills them?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "They die in silence.",
@@ -2487,7 +2601,7 @@
   "caption": "Goals die in silence. We made silence loud. #thegamex",
   "form": "BOXER",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 47
+  "words": 51
  },
  {
   "id": "TGX-046",
@@ -2497,6 +2611,11 @@
     "vo": "She's not a chatbot.",
     "visual": "Generic chatbot bubble crossed out",
     "prop": "hero"
+   },
+   {
+    "vo": "Then what is she?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "She's an AI producer. Her name is Ixia.",
@@ -2540,7 +2659,7 @@
   "caption": "Ixia — the AI producer who meets you before anything else. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 51
+  "words": 55
  },
  {
   "id": "TGX-047",
@@ -2550,6 +2669,11 @@
     "vo": "I hate forms.",
     "visual": "Long form with 40 fields",
     "prop": "hero"
+   },
+   {
+    "vo": "Then how does she know you?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "\"Name, email, budget, upload your passport…\"",
@@ -2593,7 +2717,7 @@
   "caption": "Six questions. No forms. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 45
+  "words": 51
  },
  {
   "id": "TGX-048",
@@ -2603,6 +2727,11 @@
     "vo": "The first thing Ixia tells you is unusual.",
     "visual": "Ixia orb, speech bubble forming",
     "prop": "ixia"
+   },
+   {
+    "vo": "What does she say?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "\"This is a meeting. Not a commitment to buy.\"",
@@ -2641,7 +2770,7 @@
   "caption": "A meeting, not a purchase. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 51
+  "words": 55
  },
  {
   "id": "TGX-049",
@@ -2701,6 +2830,11 @@
     "prop": "card"
    },
    {
+    "vo": "Why zero?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "It's called \"The Real Me\".",
     "visual": "Title appears",
     "prop": "hero"
@@ -2747,7 +2881,7 @@
   "caption": "Mission 000 — The Real Me. #thegamex",
   "form": "GOD",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 62
+  "words": 64
  },
  {
   "id": "TGX-051",
@@ -2812,6 +2946,11 @@
     "prop": "hero"
    },
    {
+    "vo": "Why does that matter?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Ixia asks about it last.",
     "visual": "Wallet moves to the end of the path",
     "prop": "hero"
@@ -2853,7 +2992,7 @@
   "caption": "Goal first. Money last. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 44
+  "words": 48
  },
  {
   "id": "TGX-053",
@@ -2863,6 +3002,11 @@
     "vo": "We built a five-minute premiere about the game…",
     "visual": "Film strip, 5:00",
     "prop": "phone"
+   },
+   {
+    "vo": "Why would anyone skip their own premiere?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "…and then we added a skip button.",
@@ -2896,7 +3040,7 @@
   "caption": "Your time matters. So we built a skip button. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 41
+  "words": 48
  },
  {
   "id": "TGX-054",
@@ -2906,6 +3050,11 @@
     "vo": "Ixia remembers your day one.",
     "visual": "Ixia orb with a small photo of DAY 1",
     "prop": "ixia"
+   },
+   {
+    "vo": "Why does that matter?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Your first answers. Your first card. Your first video.",
@@ -2944,7 +3093,7 @@
   "caption": "Your past self is your best motivator. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 46
+  "words": 50
  },
  {
   "id": "TGX-055",
@@ -2999,6 +3148,11 @@
     "prop": "hero"
    },
    {
+    "vo": "Backwards how?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "We do it backwards.",
     "visual": "Arrows flip",
     "prop": "hero"
@@ -3035,7 +3189,7 @@
   "caption": "Want first. Then we learn. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 46
+  "words": 48
  },
  {
   "id": "TGX-057",
@@ -3045,6 +3199,11 @@
     "vo": "AI doesn't run this game.",
     "visual": "Robot on a throne crossed out",
     "prop": "hero"
+   },
+   {
+    "vo": "Then who does?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "People do.",
@@ -3083,7 +3242,7 @@
   "caption": "AI is the engine. Humans drive. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 37
+  "words": 40
  },
  {
   "id": "TGX-058",
@@ -3153,6 +3312,11 @@
     "prop": "ring"
    },
    {
+    "vo": "Which one would you pick?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "…or get one introduction.",
     "visual": "Phone rings once; door opens",
     "prop": "doors"
@@ -3194,7 +3358,7 @@
   "caption": "Time compression: one intro can save a year. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 52
+  "words": 57
  },
  {
   "id": "TGX-060",
@@ -3204,6 +3368,11 @@
     "vo": "You have a film studio in your pocket.",
     "visual": "Phone turns into a tiny studio with lights",
     "prop": "phone"
+   },
+   {
+    "vo": "So what's missing?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Camera. Editing. AI voices. AI graphics.",
@@ -3247,7 +3416,7 @@
   "caption": "Hollywood in your pocket. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 53
+  "words": 56
  },
  {
   "id": "TGX-061",
@@ -3365,6 +3534,11 @@
     "prop": "hero"
    },
    {
+    "vo": "So what if you don't know anyone?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "True.",
     "visual": "Stamp TRUE",
     "prop": "proof"
@@ -3401,7 +3575,7 @@
   "caption": "If it's who you know — let's change who you know. #thegamex",
   "form": "BUSINESS",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 34
+  "words": 41
  },
  {
   "id": "TGX-064",
@@ -3461,6 +3635,11 @@
     "prop": "hero"
    },
    {
+    "vo": "So how do you earn it?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Brands pay for it. Startups beg for it.",
     "visual": "Brand buying eyes; startup holding a sign",
     "prop": "hero"
@@ -3497,7 +3676,7 @@
   "caption": "Attention earned by real progress. #thegamex",
   "form": "BUSINESS",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 42
+  "words": 48
  },
  {
   "id": "TGX-066",
@@ -3610,6 +3789,11 @@
     "prop": "phone"
    },
    {
+    "vo": "Which one fits you?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "A reality series.",
     "visual": "Screen 1: episodes",
     "prop": "phone"
@@ -3651,7 +3835,7 @@
   "caption": "One real story. Six formats. #thegamex",
   "form": "BUSINESS",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 36
+  "words": 40
  },
  {
   "id": "TGX-069",
@@ -3661,6 +3845,11 @@
     "vo": "We're trying to prove one thing.",
     "visual": "Big \"1\" on a board",
     "prop": "hero"
+   },
+   {
+    "vo": "What thing?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "That producer, AI and collaborations together…",
@@ -3699,7 +3888,7 @@
   "caption": "Can results be repeatable? We're proving it. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 45
+  "words": 47
  },
  {
   "id": "TGX-070",
@@ -3709,6 +3898,11 @@
     "vo": "\"I'm too old to start.\"",
     "visual": "Hero with a birthday cake full of candles",
     "prop": "hero"
+   },
+   {
+    "vo": "Says who?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Players in THE GAME X are mostly 28 to 45. Some up to 55.",
@@ -3752,7 +3946,7 @@
   "caption": "Experience isn't baggage. It's a power-up. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 59
+  "words": 61
  },
  {
   "id": "TGX-071",
@@ -3812,6 +4006,11 @@
     "prop": "hero"
    },
    {
+    "vo": "So why aren't they buying?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "You've tried ads. They're getting more expensive.",
     "visual": "Ad cost meter rising",
     "prop": "hero"
@@ -3853,7 +4052,7 @@
   "caption": "People trust what they watched grow. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 63
+  "words": 68
  },
  {
   "id": "TGX-073",
@@ -3863,6 +4062,11 @@
     "vo": "Experts don't sell services.",
     "visual": "Price list crossed out",
     "prop": "hero"
+   },
+   {
+    "vo": "Then what do they sell?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "They sell trust.",
@@ -3906,7 +4110,7 @@
   "caption": "Experts sell trust. Trust is watched, not claimed. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 52
+  "words": 57
  },
  {
   "id": "TGX-074",
@@ -3916,6 +4120,11 @@
     "vo": "Every real estate deal is a thriller.",
     "visual": "House with suspense music notes",
     "prop": "hero"
+   },
+   {
+    "vo": "So why does nobody film it?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "A buyer. A deadline. A twist at the last minute.",
@@ -3954,7 +4163,7 @@
   "caption": "Every deal is a thriller. Film it. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 51
+  "words": 57
  },
  {
   "id": "TGX-075",
@@ -3964,6 +4173,11 @@
     "vo": "You have an audience. You have income.",
     "visual": "Creator with followers and coins",
     "prop": "crowd"
+   },
+   {
+    "vo": "So what's the next level?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "But you're stuck making the same content.",
@@ -4002,7 +4216,7 @@
   "caption": "Your audience wants a story, not tip #47. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 51
+  "words": 56
  },
  {
   "id": "TGX-076",
@@ -4012,6 +4226,11 @@
     "vo": "Talent isn't the problem.",
     "visual": "Athlete and artist shining",
     "prop": "hero"
+   },
+   {
+    "vo": "Then what is?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Visibility is.",
@@ -4050,7 +4269,7 @@
   "caption": "Talent needs a spotlight. #thegamex",
   "form": "ATHLETE",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 41
+  "words": 44
  },
  {
   "id": "TGX-077",
@@ -4060,6 +4279,11 @@
     "vo": "You built someone else's dream for fifteen years.",
     "visual": "Office tower, hero in a suit, calendar 15 YEARS",
     "prop": "ring"
+   },
+   {
+    "vo": "So what now?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Now you want your own.",
@@ -4098,7 +4322,7 @@
   "caption": "Your next chapter deserves a team. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 54
+  "words": 57
  },
  {
   "id": "TGX-078",
@@ -4206,6 +4430,11 @@
     "prop": "proof"
    },
    {
+    "vo": "Why say no to people who want to play?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Not because we're snobs.",
     "visual": "Snob with a monocle crossed out",
     "prop": "hero"
@@ -4242,7 +4471,7 @@
   "caption": "We say no a lot. That's why yes means something. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 63
+  "words": 72
  },
  {
   "id": "TGX-081",
@@ -4252,6 +4481,11 @@
     "vo": "THE GAME X won't make your goal easier.",
     "visual": "\"EASY\" crossed out",
     "prop": "hero"
+   },
+   {
+    "vo": "Then why do it?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "It'll make it faster.",
@@ -4290,7 +4524,7 @@
   "caption": "Not easier. Faster. #thegamex",
   "form": "KARATE",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 48
+  "words": 52
  },
  {
   "id": "TGX-082",
@@ -4300,6 +4534,11 @@
     "vo": "Doing it alone looks cheap.",
     "visual": "Price tag $0 on a lone hero",
     "prop": "hero"
+   },
+   {
+    "vo": "How can 'free' be expensive?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Until you count the time.",
@@ -4338,7 +4577,7 @@
   "caption": "Alone looks cheap. It isn't. #thegamex",
   "form": "BUSINESS",
   "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
-  "words": 50
+  "words": 55
  },
  {
   "id": "TGX-083",
@@ -4499,6 +4738,11 @@
     "prop": "hero"
    },
    {
+    "vo": "Then what actually works?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Nobody runs a marathon because they \"feel motivated\" every morning.",
     "visual": "Hero groggy at 6am",
     "prop": "hero"
@@ -4535,7 +4779,7 @@
   "caption": "Structure beats motivation. #thegamex",
   "form": "BOXER",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 51
+  "words": 55
  },
  {
   "id": "TGX-087",
@@ -4545,6 +4789,11 @@
     "vo": "Your goal isn't hard. It's boring.",
     "visual": "Hero yawning at a flag",
     "prop": "flag"
+   },
+   {
+    "vo": "Boring? Really?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "No stakes. No audience. No story.",
@@ -4583,7 +4832,7 @@
   "caption": "Boring goals die. Stories don't. #thegamex",
   "form": "BOXER",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 46
+  "words": 48
  },
  {
   "id": "TGX-088",
@@ -4593,6 +4842,11 @@
     "vo": "\"Never share your goals. It kills motivation.\"",
     "visual": "Book quote, finger on lips",
     "prop": "hero"
+   },
+   {
+    "vo": "So who's right?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "\"Always share your goals. It creates accountability.\"",
@@ -4631,7 +4885,7 @@
   "caption": "Public or private — the eternal debate. #thegamex",
   "form": "BOXER",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 40
+  "words": 43
  },
  {
   "id": "TGX-089",
@@ -4739,6 +4993,11 @@
     "prop": "phone"
    },
    {
+    "vo": "Wait — why?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "You don't need more information.",
     "visual": "Bookshelf overflowing",
     "prop": "hero"
@@ -4780,7 +5039,7 @@
   "caption": "Less info. More moves. #thegamex",
   "form": "KARATE",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 48
+  "words": 51
  },
  {
   "id": "TGX-092",
@@ -4845,6 +5104,11 @@
     "prop": "gameover"
    },
    {
+    "vo": "So which is it?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "Some people say: genius. That's how you finally finish things.",
     "visual": "Thumbs up crowd",
     "prop": "crowd"
@@ -4881,7 +5145,7 @@
   "caption": "Genius or cruel? You decide. #thegamex",
   "form": "BOXER",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 46
+  "words": 50
  },
  {
   "id": "TGX-094",
@@ -4891,6 +5155,11 @@
     "vo": "\"Self-made\" doesn't exist.",
     "visual": "Word SELF-MADE cracks",
     "prop": "hero"
+   },
+   {
+    "vo": "Then who's behind them?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Every success story has a hidden team.",
@@ -4924,7 +5193,7 @@
   "caption": "Success is a team sport. #thegamex",
   "form": "BOXER",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 43
+  "words": 47
  },
  {
   "id": "TGX-095",
@@ -5032,6 +5301,11 @@
     "prop": "ring"
    },
    {
+    "vo": "Wait, what?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
+   },
+   {
     "vo": "That's exactly who it's for.",
     "visual": "Stamp: EXACTLY",
     "prop": "proof"
@@ -5073,7 +5347,7 @@
   "caption": "No time? That's exactly who it's for. #thegamex",
   "form": "AI",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 51
+  "words": 53
  },
  {
   "id": "TGX-098",
@@ -5083,6 +5357,11 @@
     "vo": "\"They'll take the money and disappear.\"",
     "visual": "Money bag running away",
     "prop": "hero"
+   },
+   {
+    "vo": "Fair question. So how do you know?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "We've heard it. So here's what we do instead of promises.",
@@ -5121,7 +5400,7 @@
   "caption": "Don't trust us. Watch us. #thegamex",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 58
+  "words": 65
  },
  {
   "id": "TGX-099",
@@ -5131,6 +5410,11 @@
     "vo": "\"I'll join when I'm ready.\"",
     "visual": "Hero waiting on a bench",
     "prop": "hero"
+   },
+   {
+    "vo": "Then when?",
+    "visual": "Viewer voice: open \"?\" loop",
+    "prop": "loop"
    },
    {
     "vo": "Nobody's ready.",
@@ -5169,7 +5453,7 @@
   "caption": "Ready is a decision, not a feeling. #thegamex",
   "form": "ORIGINAL",
   "cta_text": "Meet Ixia — our AI producer. Link in bio.",
-  "words": 44
+  "words": 46
  },
  {
   "id": "TGX-100",

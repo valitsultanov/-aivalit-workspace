@@ -4,6 +4,7 @@
 pillar: D | len: 35 | emotion: curiosity | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: SHE'S NOT A CHATBOT
 - She's not a chatbot. || Generic chatbot bubble crossed out
+- Then what is she? || Viewer voice: open "?" loop
 - She's an AI producer. Her name is Ixia. || Ixia orb lights up, name label
 - She lives in Telegram. || Telegram-like plane icon (generic paper plane)
 - She doesn't sell you anything first. || Price tag crossed out
@@ -17,6 +18,7 @@ caption: Ixia — the AI producer who meets you before anything else. #thegamex
 pillar: D | len: 30 | emotion: relief | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: I HATE FORMS. SO DOES IXIA.
 - I hate forms. || Long form with 40 fields
+- Then how does she know you? || Viewer voice: open "?" loop
 - "Name, email, budget, upload your passport…" || Fields scroll endlessly
 - Ixia doesn't do forms. || Form torn up
 - She asks six simple questions. By voice or by text. || 6 dots, mic icon and keyboard icon
@@ -30,6 +32,7 @@ caption: Six questions. No forms. #thegamex
 pillar: D | len: 30 | emotion: trust | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: SHE SAYS IT RIGHT AWAY
 - The first thing Ixia tells you is unusual. || Ixia orb, speech bubble forming
+- What does she say? || Viewer voice: open "?" loop
 - "This is a meeting. Not a commitment to buy." || Bubble text appears
 - No pressure. No countdown timer on a sales page. || Fake countdown "00:09:59" crossed out
 - First she understands you. || Ixia listening
@@ -54,6 +57,7 @@ caption: Ixia routes every player. #thegamex
 pillar: D | len: 35 | emotion: vulnerability | trigger: want | cta: IXIA | accent: #3EE6FF
 hook: THE HARDEST MISSION IS NUMBER ZERO
 - The hardest mission in THE GAME X is number zero. || Card MISSION 000 glowing
+- Why zero? || Viewer voice: open "?" loop
 - It's called "The Real Me". || Title appears
 - A two-to-four-minute vertical video. || Phone vertical, timer 2–4 min
 - Where you are right now. What you really dream about. || Hero talking, honest face
@@ -81,6 +85,7 @@ caption: Discover → Deep Dive → Activate → The Real Me. #thegamex
 pillar: D | len: 30 | emotion: trust | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: SHE ASKS ABOUT MONEY LAST
 - Most programs ask about your budget first. || Wallet icon at the start of a path
+- Why does that matter? || Viewer voice: open "?" loop
 - Ixia asks about it last. || Wallet moves to the end of the path
 - First: your goal. Your experience. Your story. || Icons: flag, briefcase, book
 - Only after she explains WHY the money question matters… || Ixia explains, lightbulb
@@ -94,6 +99,7 @@ caption: Goal first. Money last. #thegamex
 pillar: D | len: 25 | emotion: respect | trigger: comment | cta: IXIA | accent: #C8FF2E
 hook: WE BUILT A SKIP BUTTON
 - We built a five-minute premiere about the game… || Film strip, 5:00
+- Why would anyone skip their own premiere? || Viewer voice: open "?" loop
 - …and then we added a skip button. || Button "I ALREADY KNOW THE GAME"
 - Because if you already know — you shouldn't have to sit through it. || Hero taps; film fast-forwards
 - Respecting your time is rule number zero. || Clock with a heart
@@ -105,6 +111,7 @@ caption: Your time matters. So we built a skip button. #thegamex
 pillar: D | len: 30 | emotion: curiosity | trigger: want | cta: IXIA | accent: #C8FF2E
 hook: SHE REMEMBERS YOUR DAY ONE
 - Ixia remembers your day one. || Ixia orb with a small photo of DAY 1
+- Why does that matter? || Viewer voice: open "?" loop
 - Your first answers. Your first card. Your first video. || Three items orbit Ixia
 - So when you're on day 80 and want to quit… || Calendar 80, hero tired
 - …she can show you how far you've come. || Ixia projects DAY 1 next to DAY 80
@@ -128,6 +135,7 @@ caption: Just talk. She'll take notes. #thegamex
 pillar: D | len: 30 | emotion: insight | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: WE DO IT BACKWARDS
 - Most programs study you first, then try to make you want it. || Clipboard → sales pitch
+- Backwards how? || Viewer voice: open "?" loop
 - We do it backwards. || Arrows flip
 - First you should WANT to play. || Hero's eyes light up at the game
 - Only then does Ixia start learning about you. || Ixia orb starts drawing the hero card
@@ -140,6 +148,7 @@ caption: Want first. Then we learn. #thegamex
 pillar: D | len: 30 | emotion: trust | trigger: debate | cta: IXIA | accent: #C8FF2E
 hook: AI DOESN'T RUN THIS GAME
 - AI doesn't run this game. || Robot on a throne crossed out
+- Then who does? || Viewer voice: open "?" loop
 - People do. || Producer figure takes the center
 - Ixia speeds things up: questions, cards, plans. || Ixia orb flying around quickly with cards
 - But the idea and the responsibility stay human. || Producer holds a heart and a compass

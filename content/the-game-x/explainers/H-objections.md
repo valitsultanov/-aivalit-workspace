@@ -16,6 +16,7 @@ caption: Not a reality show. A real-life game. #thegamex
 pillar: H | len: 30 | emotion: recognition | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: "I DON'T HAVE TIME FOR THIS"
 - "I don't have time for this." || Hero buried under clocks
+- Wait, what? || Viewer voice: open "?" loop
 - That's exactly who it's for. || Stamp: EXACTLY
 - The game doesn't add work. It cuts wasted work. || Pile of tasks; half of it vanishes
 - The producer cuts the wrong turns. AI does the admin. || Producer erases a maze; Ixia takes papers
@@ -29,6 +30,7 @@ caption: No time? That's exactly who it's for. #thegamex
 pillar: H | len: 35 | emotion: trust | trigger: comment | cta: IXIA | accent: #C8FF2E
 hook: "THEY'LL TAKE THE MONEY AND DISAPPEAR"
 - "They'll take the money and disappear." || Money bag running away
+- Fair question. So how do you know? || Viewer voice: open "?" loop
 - We've heard it. So here's what we do instead of promises. || Promise bubble crossed out
 - We show the process. The team. The amount of work. || Behind-the-scenes: team at desks
 - Real cases as they happen. And clear limits of what we do and don't. || Episode thumbnails + a boundary line
@@ -41,6 +43,7 @@ caption: Don't trust us. Watch us. #thegamex
 pillar: H | len: 30 | emotion: recognition | trigger: share | cta: IXIA | accent: #C8FF2E
 hook: "I'LL JOIN WHEN I'M READY"
 - "I'll join when I'm ready." || Hero waiting on a bench
+- Then when? || Viewer voice: open "?" loop
 - Nobody's ready. || Bench full of waiting people, cobwebs
 - Ready isn't a feeling. It's a decision with a date. || Calendar with a circled day
 - And if you're truly not ready — Ixia will tell you honestly. || Ixia: "NOT YET" sign

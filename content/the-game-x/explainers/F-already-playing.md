@@ -16,6 +16,7 @@ caption: You're already playing. Pick your next level. #thegamex
 pillar: F | len: 35 | emotion: recognition | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: YOUR PRODUCT IS GOOD. NOBODY KNOWS.
 - Your product is good. Nobody knows. || Great product box in an empty room
+- So why aren't they buying? || Viewer voice: open "?" loop
 - You've tried ads. They're getting more expensive. || Ad cost meter rising
 - You've tried posting. You're too busy to keep it up. || Posting calendar with gaps
 - What's missing isn't marketing. It's a story. || "MARKETING" swaps to "STORY"
@@ -29,6 +30,7 @@ caption: People trust what they watched grow. #thegamex
 pillar: F | len: 35 | emotion: insight | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: EXPERTS DON'T SELL SERVICES
 - Experts don't sell services. || Price list crossed out
+- Then what do they sell? || Viewer voice: open "?" loop
 - They sell trust. || Handshake glows TRUST
 - And trust is built by watching someone work. || Audience watching an expert solve a problem
 - Not by a perfect bio. || Shiny bio card fades
@@ -42,6 +44,7 @@ caption: Experts sell trust. Trust is watched, not claimed. #thegamex
 pillar: F | len: 30 | emotion: curiosity | trigger: want | cta: CLOSED | accent: #E9B949
 hook: EVERY DEAL IS A THRILLER
 - Every real estate deal is a thriller. || House with suspense music notes
+- So why does nobody film it? || Viewer voice: open "?" loop
 - A buyer. A deadline. A twist at the last minute. || Figure, timer, lightning bolt
 - And nobody films it. || Camera icon crossed out
 - In BUSINESS X, your deals become missions — and episodes. || Deals turn into episode thumbnails
@@ -54,6 +57,7 @@ caption: Every deal is a thriller. Film it. #thegamex
 pillar: F | len: 30 | emotion: ambition | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: YOU HAVE AN AUDIENCE. NOW WHAT?
 - You have an audience. You have income. || Creator with followers and coins
+- So what's the next level? || Viewer voice: open "?" loop
 - But you're stuck making the same content. || Same video on repeat
 - Your audience wants a story — not another tip. || Crowd yawning at "TIP #47"
 - A real goal, 111 days, a real result. || Flag, ring 111, trophy
@@ -66,6 +70,7 @@ caption: Your audience wants a story, not tip #47. #thegamex
 pillar: F | len: 30 | emotion: aspiration | trigger: share | cta: CLOSED | accent: #E9B949
 hook: TALENT ISN'T THE PROBLEM
 - Talent isn't the problem. || Athlete and artist shining
+- Then what is? || Viewer voice: open "?" loop
 - Visibility is. || Spotlight is off
 - Sponsors, managers and fans can't support what they can't see. || Sponsor with binoculars, nothing visible
 - THE GAME X turns your project into a season people follow. || Spotlight on; crowd and sponsor appear
@@ -78,6 +83,7 @@ caption: Talent needs a spotlight. #thegamex
 pillar: F | len: 30 | emotion: reflection | trigger: want | cta: CLOSED | accent: #E9B949
 hook: YOU BUILT SOMEONE ELSE'S DREAM FOR 15 YEARS
 - You built someone else's dream for fifteen years. || Office tower, hero in a suit, calendar 15 YEARS
+- So what now? || Viewer voice: open "?" loop
 - Now you want your own. || Hero looks at a small seedling with his name
 - You have the experience. And a budget for it. || Backpack EXPERIENCE + wallet
 - What you don't have is a team outside the office. || Empty chairs outside
@@ -114,6 +120,7 @@ caption: Start from where you are. #thegamex
 pillar: F | len: 35 | emotion: trust | trigger: comment | cta: CLOSED | accent: #E9B949
 hook: WE SAY NO A LOT
 - We say no a lot. || Big "NO" stamp, many times
+- Why say no to people who want to play? || Viewer voice: open "?" loop
 - Not because we're snobs. || Snob with a monocle crossed out
 - Because a closed game only works if it fits. || Puzzle piece fits
 - We look at six things: your goal, your budget, your past actions, your time, your openness, and the fit with the team. || Six icons light up one by one
@@ -126,6 +133,7 @@ caption: We say no a lot. That's why yes means something. #thegamex
 pillar: F | len: 30 | emotion: realism | trigger: debate | cta: CLOSED | accent: #E9B949
 hook: IT WON'T BE EASIER
 - THE GAME X won't make your goal easier. || "EASY" crossed out
+- Then why do it? || Viewer voice: open "?" loop
 - It'll make it faster. || Speed lines, FASTER
 - Fewer wrong turns. Fewer wasted months. || Maze with dead ends erased
 - But you still do the work. Every mission. Every proof. || Hero sweating, ✓ stamps
@@ -138,6 +146,7 @@ caption: Not easier. Faster. #thegamex
 pillar: F | len: 35 | emotion: tension | trigger: share | cta: CLOSED | accent: #E9B949
 hook: DOING IT ALONE IS THE EXPENSIVE OPTION
 - Doing it alone looks cheap. || Price tag $0 on a lone hero
+- How can 'free' be expensive? || Viewer voice: open "?" loop
 - Until you count the time. || Calendar pages pile up
 - The wrong hires. The wrong ads. The year of figuring it out. || Three money bags burning
 - Going alone is the expensive option. || Price tag flips to a huge number
