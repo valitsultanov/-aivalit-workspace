@@ -13,7 +13,7 @@ export const C = {
   red: '#FF3B3B',
 };
 export const LINE_COLORS = {LIFE: C.lime, MEDIA: C.cyan, BUSINESS: C.gold};
-export const FONT = 'Montserrat, Inter, sans-serif';
+export const FONT = "Montserrat, Inter, 'Noto Color Emoji', sans-serif";
 export const W = 1080;
 export const H = 1920;
 export const FPS = 30;

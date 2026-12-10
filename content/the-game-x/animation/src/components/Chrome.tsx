@@ -96,7 +96,7 @@ export const Medallion: React.FC<{size?: number}> = ({size = 460}) => {
       <circle cx="200" cy="200" r="190" fill="url(#med-gold)" />
       <circle cx="200" cy="200" r="172" fill="#0B0B0B" />
       <circle cx="200" cy="200" r="124" fill="none" stroke={C.gold} strokeWidth="4" />
-      <text style={{fontFamily: FONT, fontWeight: 900, fontSize: 26, fill: C.gold, letterSpacing: 6}}>
+      <text style={{fontFamily: FONT, fontWeight: 900, fontSize: 22, fill: C.gold, letterSpacing: 1.5}}>
         <textPath href="#med-arc">THE GAME X · LIFE IS A GAME · THE GAME X · LIFE IS A GAME ·</textPath>
       </text>
       <g transform="translate(200 200)" style={{filter: `drop-shadow(0 0 18px ${C.lime})`}}>
@@ -119,7 +119,12 @@ export const EndCard: React.FC<{cta: string; comment: string}> = ({cta, comment}
         THE GAME <span style={{color: C.lime}}>X</span>
       </div>
       <div style={{fontWeight: 600, fontSize: 34, color: C.gold, letterSpacing: 14, marginTop: 6}}>LIFE IS A GAME</div>
-      <div style={{opacity: fade, marginTop: 70, marginLeft: 80, marginRight: 80, fontWeight: 900, fontSize: 54, color: C.lime, lineHeight: 1.15, textTransform: 'uppercase'}}>{cta}</div>
+      <div style={{opacity: fade, display: 'flex', gap: 18, marginTop: 34, justifyContent: 'center'}}>
+        {['10 MISSIONS', 'REAL PROOF', 'TEAM + AI'].map((t) => (
+          <div key={t} style={{border: `3px solid ${C.gold}`, borderRadius: 40, padding: '10px 22px', fontWeight: 800, fontSize: 30, color: C.white, letterSpacing: 2}}>{t}</div>
+        ))}
+      </div>
+      <div style={{opacity: fade, marginTop: 50, marginLeft: 80, marginRight: 80, fontWeight: 900, fontSize: 54, color: C.lime, lineHeight: 1.15, textTransform: 'uppercase'}}>{cta}</div>
       <div style={{opacity: fade, marginTop: 50, marginLeft: 90, marginRight: 90, fontWeight: 700, fontSize: 44, color: C.white, lineHeight: 1.3}}>
         <span style={{color: C.gold}}>COMMENT ↓ </span>
         {comment}

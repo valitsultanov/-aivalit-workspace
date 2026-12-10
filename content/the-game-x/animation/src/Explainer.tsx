@@ -38,7 +38,7 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
               {solo ? (
                 <>
                 <BigWord word={pickWord(l.vo)} color={e.accent} />
-                <div style={{position: 'absolute', left: 0, right: 0, top: 400, display: 'flex', justifyContent: 'center'}}>
+                <div style={{position: 'absolute', left: 0, right: 0, top: 400, display: 'flex', justifyContent: 'center', transform: `translateX(${[0, -110, 110][i % 3]}px) rotate(${[0, -4, 4][i % 3]}deg)`}}>
                   <XHero form={e.form} size={540} mood={mood} />
                 </div>
                 </>
