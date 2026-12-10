@@ -24,8 +24,9 @@
 | `CMP_nb3_selfie.mp4` / `CMP_nb3_pov.mp4` | **Тест моделей** · NB3 → MAGI-2 vs Happy Wan | один кадр Nano Banana 3, две модели бок о бок; сначала звук MAGI-2, потом Happy Wan (`scripts/compare_models.py`) | обе |
 | `D2_mama_pirog.mp4` | **Мини-драма** · «Всё валится» | дочка снимает маму с рук, пирог едет, мука летит, сын: «На, попробуйте сервис» → настоящая пара №8 до/после | NB3 → Happy Wan 720p |
 | `D3_almaty_pletenka.mp4` | **Мини-драма** · Алматы «Клиентка ждёт фото» | муж снимает с рук («дышащая» камера), руки в шоколаде, блик, падает крышка, клиентка сомневается → сервис → «Беру две!» → настоящая пара №2 | NB3 → MAGI-2 |
+| `D4_lena_sosiski.mp4` | **Мини-драма** · «Лена» | хмурая кухня, съёмка «от 10 тысяч», курсы с софтбоксом, отчаяние → голосовое подруги про сервис → получилось → настоящая пара №5 | NB3 → MAGI-2 |
 
-Тексты монологов: [MONOLOGUES.md](MONOLOGUES.md). Сценарий драмы: [DRAMA_mama_tort.md](DRAMA_mama_tort.md) (сборка: `python3 scripts/build_drama.py`), [DRAMA_mama_pirog.md](DRAMA_mama_pirog.md) (`python3 scripts/build_drama2.py`), [DRAMA_almaty_pletenka.md](DRAMA_almaty_pletenka.md) (`python3 scripts/build_drama3.py`).
+Тексты монологов: [MONOLOGUES.md](MONOLOGUES.md). Сценарий драмы: [DRAMA_mama_tort.md](DRAMA_mama_tort.md) (сборка: `python3 scripts/build_drama.py`), [DRAMA_mama_pirog.md](DRAMA_mama_pirog.md) (`python3 scripts/build_drama2.py`), [DRAMA_almaty_pletenka.md](DRAMA_almaty_pletenka.md) (`python3 scripts/build_drama3.py`), [DRAMA_lena_sosiski.md](DRAMA_lena_sosiski.md) (`python3 scripts/build_drama4.py`).
 
 ## Исходники
 
