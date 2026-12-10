@@ -22,8 +22,9 @@
 
 | `D1_mama_tort.mp4` | **Мини-драма** · «Торт как вчерашний» | мама и дочка на провинциальной кухне, ссора → объявление → «до/после», субтитры | Happy Wan |
 | `CMP_nb3_selfie.mp4` / `CMP_nb3_pov.mp4` | **Тест моделей** · NB3 → MAGI-2 vs Happy Wan | один кадр Nano Banana 3, две модели бок о бок; сначала звук MAGI-2, потом Happy Wan (`scripts/compare_models.py`) | обе |
+| `D2_mama_pirog.mp4` | **Мини-драма** · «Всё валится» | дочка снимает маму с рук, пирог едет, мука летит, сын: «На, попробуйте сервис» → настоящая пара №8 до/после | NB3 → Happy Wan 720p |
 
-Тексты монологов: [MONOLOGUES.md](MONOLOGUES.md). Сценарий драмы: [DRAMA_mama_tort.md](DRAMA_mama_tort.md) (сборка: `python3 scripts/build_drama.py`).
+Тексты монологов: [MONOLOGUES.md](MONOLOGUES.md). Сценарий драмы: [DRAMA_mama_tort.md](DRAMA_mama_tort.md) (сборка: `python3 scripts/build_drama.py`), [DRAMA_mama_pirog.md](DRAMA_mama_pirog.md) (`python3 scripts/build_drama2.py`).
 
 ## Исходники
 
