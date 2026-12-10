@@ -1,0 +1,5222 @@
+[
+ {
+  "id": "TGX-001",
+  "title": "Your life is the game",
+  "lines": [
+   {
+    "vo": "What if the goal you keep postponing… became a game?",
+    "visual": "Hero stares at a flag on a far mountain; a game controller appears in his hands",
+    "prop": "flag"
+   },
+   {
+    "vo": "Not a video game. Your real life.",
+    "visual": "Controller dissolves; the mountain gets real texture, a road appears",
+    "prop": "flag"
+   },
+   {
+    "vo": "You bring one real goal.",
+    "visual": "Hero drops a card \"MY GOAL\" into a glowing box with an X",
+    "prop": "card"
+   },
+   {
+    "vo": "A producer, AI and the right people turn it into missions.",
+    "visual": "The box spits out cards: MISSION 01, 02, 03…",
+    "prop": "card"
+   },
+   {
+    "vo": "You act. You show proof. You level up.",
+    "visual": "Hero runs, a ✓ PROOF stamp hits, a ladder step lights",
+    "prop": "ladder"
+   },
+   {
+    "vo": "And here's the twist: your actions become a show.",
+    "visual": "Camera icons pop around hero; small crowd appears cheering",
+    "prop": "crowd"
+   },
+   {
+    "vo": "People don't watch you pretend. They watch you play.",
+    "visual": "Crowd hearts rise; word \"REAL\" stamped",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Meet Ixia — our AI producer. Link in bio.",
+    "visual": "Ixia orb glows; logo THE GAME X",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "curiosity",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "WHAT IF YOUR GOAL WAS A GAME?",
+  "comment": "If your life was a game — what's the ONE goal you'd bring? Write it in 3 words.",
+  "caption": "Your real goal. Real missions. A real show. This is THE GAME X. #thegamex #goals #reallifegame",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 68
+ },
+ {
+  "id": "TGX-002",
+  "title": "The 5-second explanation",
+  "lines": [
+   {
+    "vo": "Someone asked me to explain THE GAME X in five seconds.",
+    "visual": "A stopwatch \"5\" appears above hero",
+    "prop": "ring"
+   },
+   {
+    "vo": "Here it is.",
+    "visual": "Stopwatch starts ticking",
+    "prop": "ring"
+   },
+   {
+    "vo": "Your real goal becomes a mission.",
+    "visual": "Flag → MISSION card (morph)",
+    "prop": "card"
+   },
+   {
+    "vo": "And the way to it becomes your show.",
+    "visual": "Road from card to flag; cameras pop along the road",
+    "prop": "card"
+   },
+   {
+    "vo": "That's it.",
+    "visual": "Stopwatch stops at 4.8",
+    "prop": "ring"
+   },
+   {
+    "vo": "Okay, one more second: you don't play alone.",
+    "visual": "Producer + Ixia + 3 figures join the hero",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb, logo",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 25,
+  "emotion": "curiosity",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "EXPLAIN IT IN 5 SECONDS",
+  "comment": "Explain YOUR dream in 5 words. Go.",
+  "caption": "The shortest explanation of the biggest game. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-003",
+  "title": "Be, not seem",
+  "lines": [
+   {
+    "vo": "Most people online are pretending.",
+    "visual": "Row of figures holding smiling masks in front of their faces",
+    "prop": "hero"
+   },
+   {
+    "vo": "Fake trips. Fake success. Fake \"I'm fine\".",
+    "visual": "Masks: plane, money bag, thumbs up",
+    "prop": "hero"
+   },
+   {
+    "vo": "So we built a game where pretending… doesn't score.",
+    "visual": "Mask falls, cracks; score counter stays at 0",
+    "prop": "hero"
+   },
+   {
+    "vo": "In THE GAME X, proof moves you up. Posing doesn't.",
+    "visual": "✓ PROOF stamp vs a posing figure greyed out",
+    "prop": "proof"
+   },
+   {
+    "vo": "Real action. Real result. Real you.",
+    "visual": "Hero without mask running up a ladder",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Our rule fits in three words: be, not seem.",
+    "visual": "Text BE > SEEM, \"seem\" crossed out in red",
+    "prop": "hero"
+   },
+   {
+    "vo": "Want to play for real? Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "provocation",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "MOST PEOPLE ONLINE ARE PRETENDING",
+  "comment": "Be honest: what's the one thing you pretend about online? (anonymous answers welcome 👀)",
+  "caption": "Be, not seem. #thegamex #authenticity",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 57
+ },
+ {
+  "id": "TGX-004",
+  "title": "Why games work and goals don't",
+  "lines": [
+   {
+    "vo": "You can play a game for six hours straight…",
+    "visual": "Hero on sofa, game controller, clock spinning fast",
+    "prop": "ring"
+   },
+   {
+    "vo": "…but you can't do your real goal for twenty minutes.",
+    "visual": "Same hero at a desk, falls asleep, clock \"20 min\"",
+    "prop": "ring"
+   },
+   {
+    "vo": "Why?",
+    "visual": "Big \"?\" open loop",
+    "prop": "loop"
+   },
+   {
+    "vo": "Games give you three things life doesn't: a clear mission, a timer, and a score.",
+    "visual": "Three icons pop: card, timer ring, scoreboard",
+    "prop": "ring"
+   },
+   {
+    "vo": "So what if your real goal had all three?",
+    "visual": "Icons fly onto the hero's goal flag",
+    "prop": "flag"
+   },
+   {
+    "vo": "That's THE GAME X. Your goal becomes missions, with a timer, with a live rating.",
+    "visual": "MISSION cards, \"33\" ring, live rating bar",
+    "prop": "ring"
+   },
+   {
+    "vo": "Same brain. Different game.",
+    "visual": "Brain icon wearing an X cap",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — she'll turn your goal into missions. Link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 40,
+  "emotion": "recognition",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "YOU CAN PLAY 6 HOURS STRAIGHT…",
+  "comment": "Agree or disagree: \"People aren't lazy — their goals are just badly designed.\" 👇",
+  "caption": "Your brain loves games. So we made your goal one. #thegamex #motivation",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 75
+ },
+ {
+  "id": "TGX-005",
+  "title": "Mission → action → proof",
+  "lines": [
+   {
+    "vo": "The whole game fits in one loop.",
+    "visual": "Circle drawn with 5 empty slots",
+    "prop": "hero"
+   },
+   {
+    "vo": "Mission.",
+    "visual": "Slot 1: MISSION card (\"Run 5 km\")",
+    "prop": "card"
+   },
+   {
+    "vo": "Action.",
+    "visual": "Slot 2: hero runs",
+    "prop": "hero"
+   },
+   {
+    "vo": "Proof.",
+    "visual": "Slot 3: phone photo + ✓ PROOF stamp",
+    "prop": "proof"
+   },
+   {
+    "vo": "Result.",
+    "visual": "Slot 4: bar grows",
+    "prop": "hero"
+   },
+   {
+    "vo": "And then… next move.",
+    "visual": "Slot 5: arrow back to start, new card appears",
+    "prop": "card"
+   },
+   {
+    "vo": "Ten missions a game. Three games a season.",
+    "visual": "Loop spins faster ×10, then 3 rings stack",
+    "prop": "loop"
+   },
+   {
+    "vo": "The question is: what would your first mission be?",
+    "visual": "Empty card \"MISSION 01: ____\" with blinking cursor",
+    "prop": "card"
+   },
+   {
+    "vo": "Ask Ixia. Link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "clarity",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "THE WHOLE GAME IN ONE LOOP",
+  "comment": "Fill it in: MISSION 01 = ______",
+  "caption": "Mission → action → proof → result → next move. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 37
+ },
+ {
+  "id": "TGX-006",
+  "title": "Not a course. Not a coach. Not a reality show.",
+  "lines": [
+   {
+    "vo": "It's not a course.",
+    "visual": "Stack of video lessons gets crossed out",
+    "prop": "phone"
+   },
+   {
+    "vo": "It's not a coach.",
+    "visual": "Coach figure with a whistle fades",
+    "prop": "hero"
+   },
+   {
+    "vo": "And it's not a reality show.",
+    "visual": "TV with a dramatic couple fades",
+    "prop": "phone"
+   },
+   {
+    "vo": "So… what is it?",
+    "visual": "Open \"?\" loop",
+    "prop": "loop"
+   },
+   {
+    "vo": "A course gives you knowledge. A coach gives you advice.",
+    "visual": "Book icon, speech bubble icon",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X gives you a team that plays WITH you.",
+    "visual": "Producer, Ixia and 3 people step next to hero",
+    "prop": "ixia"
+   },
+   {
+    "vo": "They build missions, open doors, and film your real progress.",
+    "visual": "Doors open, camera follows hero",
+    "prop": "doors"
+   },
+   {
+    "vo": "Knowledge is free now. Teammates aren't.",
+    "visual": "Text KNOWLEDGE = FREE / TEAM = RARE",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "curiosity",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "IT'S NOT A COURSE",
+  "comment": "What helped you more in life: a course, a coach, or one right person? 1 / 2 / 3",
+  "caption": "Not a course. A team that plays with you. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 61
+ },
+ {
+  "id": "TGX-007",
+  "title": "111 days",
+  "lines": [
+   {
+    "vo": "111 days.",
+    "visual": "Big ring \"111\" draws itself",
+    "prop": "ring"
+   },
+   {
+    "vo": "That's how long a season of THE GAME X lasts.",
+    "visual": "Ring fills with a hero walking around it",
+    "prop": "ring"
+   },
+   {
+    "vo": "Why not a year?",
+    "visual": "\"365\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Because in a year you'll start \"next Monday\" fifty times.",
+    "visual": "Calendar flips, \"MONDAY\" stamped again and again",
+    "prop": "ring"
+   },
+   {
+    "vo": "111 days is three games of 33 days. Short enough to feel the timer.",
+    "visual": "Ring splits into 3 smaller rings \"33\"",
+    "prop": "ring"
+   },
+   {
+    "vo": "Long enough to change something real.",
+    "visual": "Hero at start vs hero at end, visibly stronger, flag planted",
+    "prop": "flag"
+   },
+   {
+    "vo": "And on day 111, you compare yourself… to day one.",
+    "visual": "Split screen: DAY 1 video vs DAY 111 video",
+    "prop": "ring"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "urgency",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "111 DAYS. ONE CHANGE.",
+  "comment": "Where do you want to be in 111 days? One sentence.",
+  "caption": "111 days. Three games. One real change. #thegamex #111days",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 62
+ },
+ {
+  "id": "TGX-008",
+  "title": "Who is it for?",
+  "lines": [
+   {
+    "vo": "This is not for everyone.",
+    "visual": "Crowd; a spotlight searches",
+    "prop": "crowd"
+   },
+   {
+    "vo": "It's not for people waiting for the \"perfect moment\".",
+    "visual": "Figure on a bench with a clock; spotlight passes",
+    "prop": "ring"
+   },
+   {
+    "vo": "It's for people who already do something…",
+    "visual": "Spotlight stops on a figure building a box",
+    "prop": "hero"
+   },
+   {
+    "vo": "…and want to get there faster.",
+    "visual": "Fast-forward arrows around the figure",
+    "prop": "hero"
+   },
+   {
+    "vo": "Founders. Experts. Creators. Athletes. Anyone with a real goal.",
+    "visual": "Icons: rocket, mic, camera, medal, flag",
+    "prop": "flag"
+   },
+   {
+    "vo": "You don't need to become famous. You need to move.",
+    "visual": "\"FAMOUS\" fades, \"MOVE\" bolds",
+    "prop": "hero"
+   },
+   {
+    "vo": "Know someone like that? Send them this.",
+    "visual": "Phone sends the video to a friend icon",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "identification",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "THIS IS NOT FOR EVERYONE",
+  "comment": "Tag the person who never waits for the perfect moment 👇",
+  "caption": "For people who already move — and want to move faster. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 59
+ },
+ {
+  "id": "TGX-009",
+  "title": "Your goal + an audience",
+  "lines": [
+   {
+    "vo": "When nobody watches your goal… it's easy to quit.",
+    "visual": "Hero alone, gives up, sits down",
+    "prop": "hero"
+   },
+   {
+    "vo": "When people watch… you keep going.",
+    "visual": "Same hero, crowd appears, hero stands up",
+    "prop": "crowd"
+   },
+   {
+    "vo": "That's not vanity. That's psychology.",
+    "visual": "Brain icon, \"COMMITMENT\" glow",
+    "prop": "hero"
+   },
+   {
+    "vo": "In THE GAME X your missions become stories people follow.",
+    "visual": "Mission cards turn into video thumbnails",
+    "prop": "card"
+   },
+   {
+    "vo": "They cheer. They argue. They wait for your next move.",
+    "visual": "Hearts, comments, \"next?\" bubble",
+    "prop": "loop"
+   },
+   {
+    "vo": "And your goal gets something money can't buy: attention.",
+    "visual": "Spotlight on hero, word ATTENTION",
+    "prop": "hero"
+   },
+   {
+    "vo": "But don't worry — you can also play in private.",
+    "visual": "Spotlight dims; a diary icon with a lock",
+    "prop": "gate"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "inspiration",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "NOBODY WATCHES = NOBODY CARES?",
+  "comment": "Would you rather play your goal PUBLIC or PRIVATE? Why?",
+  "caption": "Attention is fuel. You choose how much. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 65
+ },
+ {
+  "id": "TGX-010",
+  "title": "The X on the chest",
+  "lines": [
+   {
+    "vo": "Why is it called THE GAME X?",
+    "visual": "Big X spinning",
+    "prop": "hero"
+   },
+   {
+    "vo": "X is the unknown.",
+    "visual": "\"x = ?\" on a chalkboard",
+    "prop": "loop"
+   },
+   {
+    "vo": "The version of you that you haven't met yet.",
+    "visual": "Hero looks into a mirror; the reflection is taller, wearing the X badge",
+    "prop": "hero"
+   },
+   {
+    "vo": "Every mission solves a little bit of that X.",
+    "visual": "Equation lines solved one by one with ✓",
+    "prop": "proof"
+   },
+   {
+    "vo": "And at the end of the season…",
+    "visual": "Ring \"111\" closes",
+    "prop": "ring"
+   },
+   {
+    "vo": "…you meet him. Or her.",
+    "visual": "Hero and reflection shake hands",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia first. Link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 30,
+  "emotion": "curiosity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "WHY THE \"X\"?",
+  "comment": "Describe the \"X version\" of you in one word.",
+  "caption": "X is the you you haven't met yet. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 47
+ },
+ {
+  "id": "TGX-011",
+  "title": "A game, explained to a 7-year-old",
+  "lines": [
+   {
+    "vo": "I tried to explain THE GAME X to a seven-year-old.",
+    "visual": "Small kid figure, adult figure",
+    "prop": "hero"
+   },
+   {
+    "vo": "\"You know how in games you get quests?\" — \"Yes!\"",
+    "visual": "Speech bubbles, quest scroll",
+    "prop": "hero"
+   },
+   {
+    "vo": "\"What if grown-ups got quests for their real dreams?\"",
+    "visual": "Dream cloud turns into a quest scroll",
+    "prop": "hero"
+   },
+   {
+    "vo": "\"And people watch them do it?\" — \"Like a cartoon?\"",
+    "visual": "Kid points at a TV with the adult inside",
+    "prop": "phone"
+   },
+   {
+    "vo": "\"Exactly. And if you stop playing for two days, you're out.\"",
+    "visual": "Hourglass 48h, adult wobbles",
+    "prop": "gameover"
+   },
+   {
+    "vo": "The kid said: \"That's not a game. That's just life with rules.\"",
+    "visual": "Kid with arms crossed, text LIFE + RULES",
+    "prop": "hero"
+   },
+   {
+    "vo": "He's right. That's the point.",
+    "visual": "Text \"THAT'S THE POINT\" stamp",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "warmth",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "I EXPLAINED IT TO A 7-YEAR-OLD",
+  "comment": "Explain your job to a 7-year-old in one sentence 😄",
+  "caption": "Life with rules. Out of the mouths of babes. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 73
+ },
+ {
+  "id": "TGX-012",
+  "title": "Three people who change everything",
+  "lines": [
+   {
+    "vo": "You're probably three people away from your goal.",
+    "visual": "Hero, flag far away, 3 empty silhouettes in between",
+    "prop": "flag"
+   },
+   {
+    "vo": "The one who tells you what to do next.",
+    "visual": "Silhouette 1 fills: Producer",
+    "prop": "hero"
+   },
+   {
+    "vo": "The one who does the boring part faster.",
+    "visual": "Silhouette 2 fills: Ixia (AI)",
+    "prop": "ixia"
+   },
+   {
+    "vo": "And the one who opens the right door.",
+    "visual": "Silhouette 3 fills: partner with a key; a door opens",
+    "prop": "doors"
+   },
+   {
+    "vo": "Most people spend years looking for them.",
+    "visual": "Calendar pages fly",
+    "prop": "ring"
+   },
+   {
+    "vo": "In THE GAME X they come with the game.",
+    "visual": "Gift box labeled X opens: all three inside",
+    "prop": "hero"
+   },
+   {
+    "vo": "Producer. AI. Collaborations.",
+    "visual": "Labels appear",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "hope",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "YOU'RE 3 PEOPLE AWAY FROM YOUR GOAL",
+  "comment": "Which one are you missing most: 1 a guide, 2 speed, 3 the right door?",
+  "caption": "Producer + AI + the right people. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 58
+ },
+ {
+  "id": "TGX-013",
+  "title": "It's not about fame",
+  "lines": [
+   {
+    "vo": "\"I don't want to be famous.\"",
+    "visual": "Hero hiding behind a laptop",
+    "prop": "hero"
+   },
+   {
+    "vo": "Good. Neither do most players.",
+    "visual": "Several figures nod",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X is about getting to your result faster.",
+    "visual": "Arrow speeding up toward a flag",
+    "prop": "flag"
+   },
+   {
+    "vo": "The attention is a bonus.",
+    "visual": "Small star labeled BONUS",
+    "prop": "hero"
+   },
+   {
+    "vo": "And it goes to your work — not your face.",
+    "visual": "Camera turns from hero's face to the product he builds",
+    "prop": "phone"
+   },
+   {
+    "vo": "No dancing. No trends. Just your thing, done for real.",
+    "visual": "Dancing figure crossed out; hero working",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "I DON'T WANT TO BE FAMOUS",
+  "comment": "Would you share your work online if you never had to show your face? Yes / No",
+  "caption": "Attention for your work, not your face. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 52
+ },
+ {
+  "id": "TGX-014",
+  "title": "What happens in the first 5 minutes",
+  "lines": [
+   {
+    "vo": "The first five minutes of THE GAME X look like a movie.",
+    "visual": "Popcorn, cinema screen",
+    "prop": "phone"
+   },
+   {
+    "vo": "Seven short chapters.",
+    "visual": "Film strip with 7 frames",
+    "prop": "phone"
+   },
+   {
+    "vo": "What the game is. Why \"be, not seem\". The three lines.",
+    "visual": "Frames 1–3 light up",
+    "prop": "hero"
+   },
+   {
+    "vo": "Time compression. Hollywood in your pocket. Attention. 111 days and 11 levels.",
+    "visual": "Frames 4–7 light up",
+    "prop": "hero"
+   },
+   {
+    "vo": "No forms. No \"pay first\".",
+    "visual": "Form icon and $ icon crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Already know the game? There's a skip button.",
+    "visual": "Button \"I ALREADY KNOW THE GAME\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "Then Ixia asks you six simple questions…",
+    "visual": "Ixia orb, 6 dots",
+    "prop": "ixia"
+   },
+   {
+    "vo": "…and draws your first hero card. Meet her — link in bio.",
+    "visual": "Hero card prints out",
+    "prop": "card"
+   }
+  ],
+  "pillar": "A",
+  "len": 40,
+  "emotion": "curiosity",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "5 MINUTES. 7 CHAPTERS.",
+  "comment": "What would you ask an AI producer first?",
+  "caption": "Your first 5 minutes in the game. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 70
+ },
+ {
+  "id": "TGX-015",
+  "title": "The honest game",
+  "lines": [
+   {
+    "vo": "In most games you can buy your way to the top.",
+    "visual": "Shop icon, coins → crown",
+    "prop": "hero"
+   },
+   {
+    "vo": "Not here.",
+    "visual": "Shop icon slammed shut",
+    "prop": "hero"
+   },
+   {
+    "vo": "Money doesn't buy you a place in the rating.",
+    "visual": "Coins bounce off the rating board",
+    "prop": "hero"
+   },
+   {
+    "vo": "Money doesn't open the top levels either.",
+    "visual": "Coins bounce off a locked gate \"8–11\"",
+    "prop": "gate"
+   },
+   {
+    "vo": "Only missions, proof and deadlines do.",
+    "visual": "Mission card, ✓ PROOF, timer push the hero up",
+    "prop": "proof"
+   },
+   {
+    "vo": "Sounds unfair to rich people?",
+    "visual": "Rich figure with a sad face, \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "It's the only fair way to play.",
+    "visual": "Scales balanced, text FAIR",
+    "prop": "scales"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "A",
+  "len": 35,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "YOU CAN'T BUY YOUR WAY UP",
+  "comment": "Should money be able to buy rank in a game about real life? Fight in the comments.",
+  "caption": "Rank is earned. Not bought. #thegamex",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 53
+ },
+ {
+  "id": "TGX-016",
+  "title": "Three doors",
+  "lines": [
+   {
+    "vo": "Three doors. You can open one… or all three.",
+    "visual": "Three doors: green, red, gold",
+    "prop": "doors"
+   },
+   {
+    "vo": "Door one: LIFE. Family, health, sport, hobbies, adventures.",
+    "visual": "Green door opens: running shoes, family, mountain",
+    "prop": "doors"
+   },
+   {
+    "vo": "Door two: MEDIA. Your voice, your audience, your show.",
+    "visual": "Red door opens: mic, camera, crowd",
+    "prop": "doors"
+   },
+   {
+    "vo": "Door three: BUSINESS. Products, sales, deals, capital.",
+    "visual": "Gold door opens: box, handshake, chart",
+    "prop": "doors"
+   },
+   {
+    "vo": "Most people think they have to choose.",
+    "visual": "Hero stands confused between doors",
+    "prop": "doors"
+   },
+   {
+    "vo": "But here's the thing: they're connected.",
+    "visual": "Lines connect all three doors into one X",
+    "prop": "doors"
+   },
+   {
+    "vo": "Your health fuels your business. Your business becomes your media.",
+    "visual": "Arrows loop between doors",
+    "prop": "doors"
+   },
+   {
+    "vo": "Which door first? Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "choice",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "PICK A DOOR",
+  "comment": "LIFE, MEDIA or BUSINESS — which door are you opening first?",
+  "caption": "Three lines. One game. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 65
+ },
+ {
+  "id": "TGX-017",
+  "title": "LIFE X",
+  "lines": [
+   {
+    "vo": "Everyone has a life goal they're embarrassed to say out loud.",
+    "visual": "Hero whispers into hands",
+    "prop": "hero"
+   },
+   {
+    "vo": "Run a marathon. Learn to surf. Finally call your dad.",
+    "visual": "Icons: medal, wave, phone with heart",
+    "prop": "phone"
+   },
+   {
+    "vo": "It's not \"business\". So it never gets a plan.",
+    "visual": "Business chart pushes the icons off the table",
+    "prop": "hero"
+   },
+   {
+    "vo": "In LIFE X it does.",
+    "visual": "Green door opens, icons get mission cards",
+    "prop": "doors"
+   },
+   {
+    "vo": "Ten missions. Thirty-three days. Proof every step.",
+    "visual": "Cards 1–10, \"33\" ring, ✓ stamps",
+    "prop": "proof"
+   },
+   {
+    "vo": "Because a good life is also a result.",
+    "visual": "Smiling hero at sunset with a flag",
+    "prop": "flag"
+   },
+   {
+    "vo": "What's yours? Tell Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "hope",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "THE GOAL YOU'RE EMBARRASSED TO SAY OUT LOUD",
+  "comment": "Say it out loud here: my LIFE goal is ______",
+  "caption": "LIFE X — because a good life is a result too. #thegamex #lifegoals",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 58
+ },
+ {
+  "id": "TGX-018",
+  "title": "MEDIA X",
+  "lines": [
+   {
+    "vo": "You have something to say. Nobody hears it.",
+    "visual": "Hero speaks, sound waves hit a wall",
+    "prop": "hero"
+   },
+   {
+    "vo": "Not because you're boring. Because you're alone.",
+    "visual": "Hero alone in a dark room with a phone",
+    "prop": "phone"
+   },
+   {
+    "vo": "No editor. No strategy. No plan.",
+    "visual": "Three empty chairs",
+    "prop": "hero"
+   },
+   {
+    "vo": "MEDIA X fills those chairs.",
+    "visual": "Producer, Ixia, editor sit down",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Your voice becomes missions: first video, first interview, first show.",
+    "visual": "Mission cards: VIDEO, INTERVIEW, SHOW",
+    "prop": "card"
+   },
+   {
+    "vo": "And then the wall…",
+    "visual": "Sound waves hit the wall again",
+    "prop": "hero"
+   },
+   {
+    "vo": "…turns into an audience.",
+    "visual": "Wall crumbles into a crowd with hearts",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "ambition",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "YOU HAVE SOMETHING TO SAY. NOBODY HEARS IT.",
+  "comment": "If you had a show tomorrow — what would it be about?",
+  "caption": "MEDIA X — your voice, your audience, your show. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 50
+ },
+ {
+  "id": "TGX-019",
+  "title": "BUSINESS X",
+  "lines": [
+   {
+    "vo": "Your business is already a game.",
+    "visual": "Board game with product, sales, deals squares",
+    "prop": "hero"
+   },
+   {
+    "vo": "You're just playing it with no score and no audience.",
+    "visual": "Scoreboard blank, empty stands",
+    "prop": "hero"
+   },
+   {
+    "vo": "BUSINESS X adds both.",
+    "visual": "Scoreboard lights, stands fill",
+    "prop": "hero"
+   },
+   {
+    "vo": "Products, sales, deals, capital — each one a mission.",
+    "visual": "Gold mission cards",
+    "prop": "card"
+   },
+   {
+    "vo": "Your progress becomes a business show people follow.",
+    "visual": "Chart turns into a TV episode thumbnail",
+    "prop": "phone"
+   },
+   {
+    "vo": "And people who follow… become clients.",
+    "visual": "Followers walk into a shop",
+    "prop": "crowd"
+   },
+   {
+    "vo": "You're already playing. Ready for the next level? Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb, gold accent",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "ambition",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "YOUR BUSINESS IS ALREADY A GAME",
+  "comment": "Hot take: \"Every founder should build in public.\" Agree or disagree?",
+  "caption": "BUSINESS X — play your business with a score and an audience. #thegamex #buildinpublic",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 62
+ },
+ {
+  "id": "TGX-020",
+  "title": "All three at once",
+  "lines": [
+   {
+    "vo": "Can you win at life, media and business at the same time?",
+    "visual": "Three trophies on a shelf",
+    "prop": "hero"
+   },
+   {
+    "vo": "Most people say no. You have to sacrifice something.",
+    "visual": "One trophy falls and breaks",
+    "prop": "flag"
+   },
+   {
+    "vo": "In THE GAME X you can play one line… or all three.",
+    "visual": "Three doors light one by one",
+    "prop": "doors"
+   },
+   {
+    "vo": "But here's the trick: you don't do it alone.",
+    "visual": "Team appears behind the hero",
+    "prop": "crowd"
+   },
+   {
+    "vo": "The team carries what you can't.",
+    "visual": "Producer holds a camera, Ixia holds a calendar, partner holds a key",
+    "prop": "ixia"
+   },
+   {
+    "vo": "So you play bigger without burning out.",
+    "visual": "Hero calm, three trophies intact",
+    "prop": "hero"
+   },
+   {
+    "vo": "Which line is your weak one?",
+    "visual": "Three bars, one low",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "aspiration",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "CAN YOU WIN AT EVERYTHING?",
+  "comment": "Can you really win at LIFE, MEDIA and BUSINESS at once? Yes / No — and why?",
+  "caption": "One line or all three. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 67
+ },
+ {
+  "id": "TGX-021",
+  "title": "HAPPINESS",
+  "lines": [
+   {
+    "vo": "There's one game inside THE GAME X with no levels.",
+    "visual": "Ladder of 11 steps; a separate warm circle beside it",
+    "prop": "ladder"
+   },
+   {
+    "vo": "No climbing. No ranking.",
+    "visual": "Ladder fades",
+    "prop": "ladder"
+   },
+   {
+    "vo": "It's called HAPPINESS.",
+    "visual": "Warm glowing word HAPPINESS",
+    "prop": "hero"
+   },
+   {
+    "vo": "A game about a happy life. Not a bigger one.",
+    "visual": "Big house shrinks into a cozy home with people",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Because sometimes the next level… is just feeling good where you are.",
+    "visual": "Hero sits with friends, sunset",
+    "prop": "hero"
+   },
+   {
+    "vo": "Send this to someone who needs to hear it.",
+    "visual": "Phone sends to a friend",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 30,
+  "emotion": "warmth",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "THERE'S A GAME WITH NO LEVELS",
+  "comment": "What's one small thing that made you happy this week?",
+  "caption": "HAPPINESS — a game with no levels. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 54
+ },
+ {
+  "id": "TGX-022",
+  "title": "LIFE vs BUSINESS",
+  "lines": [
+   {
+    "vo": "Your business is growing. Your health isn't.",
+    "visual": "Two bars: gold goes up, green goes down",
+    "prop": "hero"
+   },
+   {
+    "vo": "Sound familiar?",
+    "visual": "Open \"?\" loop",
+    "prop": "loop"
+   },
+   {
+    "vo": "Most founders fix it \"later\".",
+    "visual": "Calendar \"LATER\" stamped repeatedly",
+    "prop": "ring"
+   },
+   {
+    "vo": "In THE GAME X, LIFE is a line just like BUSINESS.",
+    "visual": "Both doors same size",
+    "prop": "doors"
+   },
+   {
+    "vo": "Same missions. Same proof. Same deadlines.",
+    "visual": "Cards side by side",
+    "prop": "card"
+   },
+   {
+    "vo": "So \"later\" gets a date.",
+    "visual": "\"LATER\" turns into \"DAY 12\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "Because a rich founder in a hospital bed didn't win.",
+    "visual": "Trophy next to a hospital bed, grey",
+    "prop": "flag"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "tension",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "YOUR BUSINESS IS GROWING. YOUR HEALTH ISN'T.",
+  "comment": "Founders: what did you sacrifice for your business? Be honest.",
+  "caption": "LIFE is a line, not a leftover. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 52
+ },
+ {
+  "id": "TGX-023",
+  "title": "MEDIA without being a blogger",
+  "lines": [
+   {
+    "vo": "You can play MEDIA X without becoming a blogger.",
+    "visual": "\"BLOGGER\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "You don't film yourself every day.",
+    "visual": "Selfie-stick crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "You don't chase trends.",
+    "visual": "Trend arrow crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "You do your thing. The team turns it into stories.",
+    "visual": "Hero works; producer with camera nearby",
+    "prop": "phone"
+   },
+   {
+    "vo": "Reality series. Short videos. A hero film.",
+    "visual": "Three thumbnails",
+    "prop": "phone"
+   },
+   {
+    "vo": "Your work talks. You don't have to.",
+    "visual": "Speech bubble from the work, not the hero",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "MEDIA ≠ BLOGGER",
+  "comment": "What's your thing that deserves a story? Tell us in 5 words.",
+  "caption": "Media for people who hate being bloggers. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 49
+ },
+ {
+  "id": "TGX-024",
+  "title": "One goal, three lines",
+  "lines": [
+   {
+    "vo": "Let's take one goal: open a café.",
+    "visual": "Café sign",
+    "prop": "hero"
+   },
+   {
+    "vo": "BUSINESS line: menu, suppliers, first hundred customers.",
+    "visual": "Gold cards",
+    "prop": "card"
+   },
+   {
+    "vo": "MEDIA line: the café's story, filmed from day one.",
+    "visual": "Red camera follows building the café",
+    "prop": "phone"
+   },
+   {
+    "vo": "LIFE line: not losing your family while you build it.",
+    "visual": "Green: family dinner at the café",
+    "prop": "hero"
+   },
+   {
+    "vo": "Same goal. Three angles.",
+    "visual": "Three lines merge into the café door",
+    "prop": "doors"
+   },
+   {
+    "vo": "That's how THE GAME X sees a goal.",
+    "visual": "X stamp on the café",
+    "prop": "proof"
+   },
+   {
+    "vo": "What's your goal? Let's see its three lines.",
+    "visual": "Empty sign \"YOUR GOAL\"",
+    "prop": "flag"
+   },
+   {
+    "vo": "Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "clarity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "ONE GOAL. THREE ANGLES.",
+  "comment": "Drop your goal. We'll suggest its LIFE / MEDIA / BUSINESS missions.",
+  "caption": "One goal, three lines. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 59
+ },
+ {
+  "id": "TGX-025",
+  "title": "Adventure is a mission too",
+  "lines": [
+   {
+    "vo": "\"Someday I'll go to Iceland.\"",
+    "visual": "Hero daydreaming of mountains",
+    "prop": "flag"
+   },
+   {
+    "vo": "\"Someday\" is not a date.",
+    "visual": "Calendar with no day called SOMEDAY",
+    "prop": "ring"
+   },
+   {
+    "vo": "In LIFE X, adventure is a mission.",
+    "visual": "Ticket becomes a MISSION card",
+    "prop": "card"
+   },
+   {
+    "vo": "With a deadline. With proof. With people cheering.",
+    "visual": "Timer, ✓ photo, crowd",
+    "prop": "proof"
+   },
+   {
+    "vo": "And suddenly \"someday\"… is day 27.",
+    "visual": "Calendar flips to 27, plane takes off",
+    "prop": "ring"
+   },
+   {
+    "vo": "Send this to your \"someday\" travel buddy.",
+    "visual": "Two figures with backpacks",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 30,
+  "emotion": "excitement",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"SOMEDAY\" IS NOT A DATE",
+  "comment": "What's your \"someday\" adventure? Tag the person you'd take.",
+  "caption": "Someday is not a date. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-026",
+  "title": "The deal you're scared to ask for",
+  "lines": [
+   {
+    "vo": "There's a deal you're scared to ask for.",
+    "visual": "Hero holds a contract, hand shaking",
+    "prop": "hero"
+   },
+   {
+    "vo": "A bigger client. A partner. An investor.",
+    "visual": "Three silhouettes behind glass",
+    "prop": "hero"
+   },
+   {
+    "vo": "You know it'd change everything.",
+    "visual": "Chart jumps on a thought bubble",
+    "prop": "hero"
+   },
+   {
+    "vo": "In BUSINESS X it's a mission. With a producer behind you.",
+    "visual": "Producer steps behind hero",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Prep, intro, the meeting — filmed and planned.",
+    "visual": "Cards: PREP, INTRO, MEETING",
+    "prop": "card"
+   },
+   {
+    "vo": "Fear doesn't disappear. It just gets a plan.",
+    "visual": "\"FEAR\" shrinks into a checklist",
+    "prop": "hero"
+   },
+   {
+    "vo": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+    "visual": "Ixia orb, gold",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 35,
+  "emotion": "courage",
+  "trigger": "want",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "THE DEAL YOU'RE SCARED TO ASK FOR",
+  "comment": "What's the deal you've been too scared to ask for? (no names 😉)",
+  "caption": "Fear doesn't disappear. It gets a plan. #thegamex",
+  "form": "BOXER",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 62
+ },
+ {
+  "id": "TGX-027",
+  "title": "Family is a line",
+  "lines": [
+   {
+    "vo": "You plan meetings. You plan launches.",
+    "visual": "Calendar full of work blocks",
+    "prop": "ring"
+   },
+   {
+    "vo": "When did you last plan time with family?",
+    "visual": "One tiny empty slot, \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "In LIFE X, family can be a mission.",
+    "visual": "Green MISSION card \"Sunday with mom\"",
+    "prop": "card"
+   },
+   {
+    "vo": "Sounds strange to \"gamify\" love?",
+    "visual": "Heart with a game controller, \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "It's not. It's just finally putting it on the calendar.",
+    "visual": "Heart moves into the calendar, gets a big block",
+    "prop": "ring"
+   },
+   {
+    "vo": "Send this to someone you miss.",
+    "visual": "Phone sends a heart",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "B",
+  "len": 30,
+  "emotion": "tenderness",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "WHEN DID YOU LAST PLAN TIME WITH FAMILY?",
+  "comment": "Is it weird to make family time a \"mission\"? Weird / Genius",
+  "caption": "Love deserves a calendar slot. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 49
+ },
+ {
+  "id": "TGX-028",
+  "title": "48 hours and you're out",
+  "lines": [
+   {
+    "vo": "In this game, if you do nothing for 48 hours… you're out.",
+    "visual": "Hourglass \"48h\" drops sand fast",
+    "prop": "gameover"
+   },
+   {
+    "vo": "24 hours with no move — you get a warning.",
+    "visual": "Yellow WARNING sign",
+    "prop": "hero"
+   },
+   {
+    "vo": "Another 24 — last chance.",
+    "visual": "Orange LAST CHANCE sign",
+    "prop": "hero"
+   },
+   {
+    "vo": "48 without a pause — Game Over.",
+    "visual": "Circle bursts, GAME OVER",
+    "prop": "gameover"
+   },
+   {
+    "vo": "Harsh?",
+    "visual": "Open \"?\" loop",
+    "prop": "loop"
+   },
+   {
+    "vo": "That's the point. Real life has no pause button either.",
+    "visual": "Pause button crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "But here's the fair part: everything you proved stays yours.",
+    "visual": "✓ PROOF cards stay glowing after Game Over",
+    "prop": "gameover"
+   },
+   {
+    "vo": "Could you survive 48 hours? Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "fear",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "48 HOURS AND YOU'RE OUT",
+  "comment": "Is \"48 hours and you're out\" too harsh — or exactly what people need?",
+  "caption": "There's a real price for doing nothing. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 66
+ },
+ {
+  "id": "TGX-029",
+  "title": "33 days",
+  "lines": [
+   {
+    "vo": "One game lasts 33 days. Why 33?",
+    "visual": "Ring \"33\"",
+    "prop": "ring"
+   },
+   {
+    "vo": "7 days is too short to change anything.",
+    "visual": "\"7\" ring breaks",
+    "prop": "ring"
+   },
+   {
+    "vo": "90 days is long enough to forget why you started.",
+    "visual": "\"90\" ring fades, hero yawns",
+    "prop": "ring"
+   },
+   {
+    "vo": "33 is the sweet spot: you can see the finish line from the start.",
+    "visual": "Hero at start sees a flag at the end of a short road",
+    "prop": "flag"
+   },
+   {
+    "vo": "Ten missions. One measurable win.",
+    "visual": "Cards ×10 → trophy",
+    "prop": "card"
+   },
+   {
+    "vo": "Then a short pause… and the next game.",
+    "visual": "Bench icon, then ring 2",
+    "prop": "ring"
+   },
+   {
+    "vo": "What could you win in 33 days? Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "urgency",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "WHY 33 DAYS?",
+  "comment": "What could you realistically win in 33 days? Be specific.",
+  "caption": "33 days: close enough to see the finish line. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 65
+ },
+ {
+  "id": "TGX-030",
+  "title": "3 games, 1 season",
+  "lines": [
+   {
+    "vo": "Three times thirty-three… plus pauses… equals one hundred and eleven.",
+    "visual": "Math animates: 3×33 + pauses = 111",
+    "prop": "ring"
+   },
+   {
+    "vo": "That's one season of THE GAME X.",
+    "visual": "Big ring 111",
+    "prop": "ring"
+   },
+   {
+    "vo": "Game one: you start.",
+    "visual": "Ring 1 fills",
+    "prop": "ring"
+   },
+   {
+    "vo": "Game two: you speed up.",
+    "visual": "Ring 2 fills faster",
+    "prop": "ring"
+   },
+   {
+    "vo": "Game three: you finish what you started.",
+    "visual": "Ring 3 closes; flag planted",
+    "prop": "ring"
+   },
+   {
+    "vo": "Thirty missions. One season. One new version of you.",
+    "visual": "30 cards stack into the hero's X badge",
+    "prop": "card"
+   },
+   {
+    "vo": "Save this so you don't forget the math.",
+    "visual": "Bookmark icon",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "clarity",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "3 × 33 = 111",
+  "comment": "Which game would be hardest for you: 1, 2 or 3?",
+  "caption": "Three games. One season. 111 days. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 56
+ },
+ {
+  "id": "TGX-031",
+  "title": "What counts as proof?",
+  "lines": [
+   {
+    "vo": "\"I did it\" is not proof.",
+    "visual": "Speech bubble \"I DID IT\" with a red ✗",
+    "prop": "hero"
+   },
+   {
+    "vo": "A photo of the finish line. A signed contract. A published video.",
+    "visual": "Photo, contract, video thumbnail",
+    "prop": "phone"
+   },
+   {
+    "vo": "That's proof.",
+    "visual": "✓ PROOF stamp",
+    "prop": "proof"
+   },
+   {
+    "vo": "Every mission ends with something you can show.",
+    "visual": "Mission card → proof card",
+    "prop": "proof"
+   },
+   {
+    "vo": "Because the game rewards what happened…",
+    "visual": "Real event icon glows",
+    "prop": "hero"
+   },
+   {
+    "vo": "…not what you said would happen.",
+    "visual": "\"PLANS\" bubble greyed",
+    "prop": "hero"
+   },
+   {
+    "vo": "What's your hardest-to-prove goal? Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "curiosity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"I DID IT\" IS NOT PROOF",
+  "comment": "What goal would be hardest to PROVE? Let's figure it out together.",
+  "caption": "Proof > promises. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 50
+ },
+ {
+  "id": "TGX-032",
+  "title": "11 levels",
+  "lines": [
+   {
+    "vo": "There are eleven levels in THE GAME X.",
+    "visual": "Ladder of 11 steps",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Levels one to seven — you pick yourself.",
+    "visual": "Steps 1–7 light up, hero chooses",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Levels eight to eleven — locked.",
+    "visual": "Gate with a lock at step 8",
+    "prop": "gate"
+   },
+   {
+    "vo": "How do you open them?",
+    "visual": "Key with \"?\" open loop",
+    "prop": "loop"
+   },
+   {
+    "vo": "Not with money.",
+    "visual": "Coins bounce off the lock",
+    "prop": "gate"
+   },
+   {
+    "vo": "With experience, resources and real actions — and the producer's decision.",
+    "visual": "Three keys: EXPERIENCE, RESOURCES, ACTIONS + producer nod; gate opens",
+    "prop": "gate"
+   },
+   {
+    "vo": "Which level do you think you're on right now?",
+    "visual": "Hero on step \"?\"",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "ambition",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "THERE ARE 11 LEVELS",
+  "comment": "Honestly: which level are you on right now, 1 to 11?",
+  "caption": "11 levels. The top ones can't be bought. #thegamex",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 56
+ },
+ {
+  "id": "TGX-033",
+  "title": "Play in private",
+  "lines": [
+   {
+    "vo": "Here's something most people don't know: you can play with the cameras off.",
+    "visual": "Cameras switch off one by one",
+    "prop": "phone"
+   },
+   {
+    "vo": "No audience. No posts.",
+    "visual": "Crowd fades",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Your game becomes a private diary of your progress.",
+    "visual": "Locked diary, pages filling with ✓",
+    "prop": "gate"
+   },
+   {
+    "vo": "Same missions. Same proof. Same team.",
+    "visual": "Cards, stamp, team behind hero",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Just… only for you.",
+    "visual": "Small spotlight on hero alone, calm",
+    "prop": "hero"
+   },
+   {
+    "vo": "And if one day you want to go public — your story is already there.",
+    "visual": "Diary opens into a film reel",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "YOU CAN PLAY WITH THE CAMERAS OFF",
+  "comment": "Would you play in private or in public? 🔒 / 📣",
+  "caption": "You can play with the cameras off. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 57
+ },
+ {
+  "id": "TGX-034",
+  "title": "The rating that can't be bought",
+  "lines": [
+   {
+    "vo": "This leaderboard hates rich people.",
+    "visual": "Leaderboard frowning at a money bag",
+    "prop": "hero"
+   },
+   {
+    "vo": "Just kidding. It just doesn't care about money.",
+    "visual": "Money bag rolls away; board shrugs",
+    "prop": "hero"
+   },
+   {
+    "vo": "The Live Rating counts four things:",
+    "visual": "Board with 4 empty rows",
+    "prop": "hero"
+   },
+   {
+    "vo": "Missions done. Quality of proof. Deadlines. Progress.",
+    "visual": "Rows fill: card, stamp, timer, arrow",
+    "prop": "ring"
+   },
+   {
+    "vo": "Buying a bigger package? Doesn't move you an inch.",
+    "visual": "Package box, hero doesn't move",
+    "prop": "hero"
+   },
+   {
+    "vo": "And the rules are published before the game starts.",
+    "visual": "Rule book opens, date stamp BEFORE START",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "THIS LEADERBOARD HATES RICH PEOPLE",
+  "comment": "Would you trust a game more if money couldn't buy rank? Why?",
+  "caption": "Live Rating: earned, not bought. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 50
+ },
+ {
+  "id": "TGX-035",
+  "title": "Game Over isn't the end",
+  "lines": [
+   {
+    "vo": "You got Game Over. Now what?",
+    "visual": "GAME OVER screen",
+    "prop": "gameover"
+   },
+   {
+    "vo": "You lose your place in the rating.",
+    "visual": "Name falls off the board",
+    "prop": "hero"
+   },
+   {
+    "vo": "But you don't lose what you did.",
+    "visual": "✓ PROOF cards remain on the table",
+    "prop": "proof"
+   },
+   {
+    "vo": "Every confirmed result stays yours.",
+    "visual": "Cards fly into hero's backpack",
+    "prop": "card"
+   },
+   {
+    "vo": "Failing in real life works the same way.",
+    "visual": "Hero stands up, dusts off",
+    "prop": "hero"
+   },
+   {
+    "vo": "What you built doesn't disappear when you stop.",
+    "visual": "Built tower stays standing",
+    "prop": "hero"
+   },
+   {
+    "vo": "Send this to someone who thinks they've \"failed\".",
+    "visual": "Phone sends",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "YOU GOT GAME OVER. NOW WHAT?",
+  "comment": "What's something you \"failed\" at that still made you better?",
+  "caption": "Game Over ≠ zero. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 55
+ },
+ {
+  "id": "TGX-036",
+  "title": "The hero card",
+  "lines": [
+   {
+    "vo": "Every player starts with one card.",
+    "visual": "Blank card spins in",
+    "prop": "card"
+   },
+   {
+    "vo": "Five lines.",
+    "visual": "5 empty lines",
+    "prop": "hero"
+   },
+   {
+    "vo": "Your goal for 111 days.",
+    "visual": "Line 1 fills: GOAL 111",
+    "prop": "ring"
+   },
+   {
+    "vo": "A measurable win in 33 days.",
+    "visual": "Line 2: WIN 33",
+    "prop": "ring"
+   },
+   {
+    "vo": "Where you are now — in numbers.",
+    "visual": "Line 3: POINT A",
+    "prop": "hero"
+   },
+   {
+    "vo": "Your level and how public you want to be.",
+    "visual": "Line 4: LEVEL / 🔒📣",
+    "prop": "ladder"
+   },
+   {
+    "vo": "And your next move — with a deadline and a way to prove it.",
+    "visual": "Line 5: NEXT MOVE + date + ✓",
+    "prop": "proof"
+   },
+   {
+    "vo": "Ixia helps you fill it. Link in bio.",
+    "visual": "Ixia orb, card glows",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "want",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "THIS CARD CHANGES EVERYTHING",
+  "comment": "Fill in line 1 right here: my 111-day goal is ______",
+  "caption": "Your hero card: five lines that start the game. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 57
+ },
+ {
+  "id": "TGX-037",
+  "title": "Point A in numbers",
+  "lines": [
+   {
+    "vo": "\"I'm doing okay.\"",
+    "visual": "Hero shrugs",
+    "prop": "hero"
+   },
+   {
+    "vo": "That's not a starting point.",
+    "visual": "\"OKAY\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Revenue: X. Weight: Y. Followers: Z. That's a starting point.",
+    "visual": "Three numbers on a board",
+    "prop": "hero"
+   },
+   {
+    "vo": "Without point A in numbers, you can't prove you moved.",
+    "visual": "Arrow with no start, \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "That's why every game starts with honest numbers.",
+    "visual": "Ruler measuring the hero",
+    "prop": "hero"
+   },
+   {
+    "vo": "Uncomfortable? Yes. Useful? Very.",
+    "visual": "Two signs: UNCOMFORTABLE / USEFUL ✓",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "honesty",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "\"I'M DOING OKAY\" IS NOT A STARTING POINT",
+  "comment": "Would you share your real numbers publicly? Yes / Only privately / Never",
+  "caption": "Point A in numbers — or it didn't happen. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-038",
+  "title": "Missions aren't toxic dares",
+  "lines": [
+   {
+    "vo": "No, we won't make you eat a bug on camera.",
+    "visual": "Bug on a plate, crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Missions aren't dares.",
+    "visual": "\"DARE\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "They're steps toward YOUR goal.",
+    "visual": "Path of cards toward hero's flag",
+    "prop": "card"
+   },
+   {
+    "vo": "Your goal is a marathon? Mission: run 10 km this week.",
+    "visual": "Shoe + \"10 km\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "Your goal is a product? Mission: get 10 real users.",
+    "visual": "Box + \"10 users\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "No humiliation. Just progress.",
+    "visual": "Stamp PROGRESS",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "NO, WE WON'T MAKE YOU EAT A BUG",
+  "comment": "What's the most toxic \"challenge\" you've seen online? 👇",
+  "caption": "Missions are steps, not dares. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 49
+ },
+ {
+  "id": "TGX-039",
+  "title": "The pause button",
+  "lines": [
+   {
+    "vo": "\"What if I get sick? Or travel?\"",
+    "visual": "Hero with a thermometer, then a suitcase",
+    "prop": "hero"
+   },
+   {
+    "vo": "The rule is \"48 hours without a move… or a pause.\"",
+    "visual": "Text with \"OR A PAUSE\" highlighted",
+    "prop": "hero"
+   },
+   {
+    "vo": "Life happens. The game knows that.",
+    "visual": "Calendar with a pause icon",
+    "prop": "ring"
+   },
+   {
+    "vo": "What it doesn't accept is silence.",
+    "visual": "Phone with no messages, clock ticking",
+    "prop": "ring"
+   },
+   {
+    "vo": "Tell the team. Take the pause. Come back.",
+    "visual": "Message bubble → pause → play",
+    "prop": "hero"
+   },
+   {
+    "vo": "That's not weakness. That's playing smart.",
+    "visual": "Stamp SMART",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "realism",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "WHAT IF I GET SICK?",
+  "comment": "What usually stops you: getting sick, travel, or just… silence?",
+  "caption": "Pausing is allowed. Disappearing isn't. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 50
+ },
+ {
+  "id": "TGX-040",
+  "title": "The next move",
+  "lines": [
+   {
+    "vo": "The most important part of any plan isn't the goal.",
+    "visual": "Flag far away, dimmed",
+    "prop": "flag"
+   },
+   {
+    "vo": "It's the next move.",
+    "visual": "Footprint right in front of the hero glows",
+    "prop": "hero"
+   },
+   {
+    "vo": "Not \"grow the business\". But \"call 3 clients by Friday\".",
+    "visual": "Big vague cloud → small clear card",
+    "prop": "card"
+   },
+   {
+    "vo": "Every player in THE GAME X always knows their next move.",
+    "visual": "Each hero has a glowing card in hand",
+    "prop": "card"
+   },
+   {
+    "vo": "With a deadline. And a way to prove it.",
+    "visual": "Timer + ✓",
+    "prop": "proof"
+   },
+   {
+    "vo": "What's yours? Write it below.",
+    "visual": "Empty card",
+    "prop": "card"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "clarity",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "THE MOST IMPORTANT PART OF ANY PLAN",
+  "comment": "Your next move + deadline. Write it now. We'll check back. 👀",
+  "caption": "Goals are nice. Next moves win. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 55
+ },
+ {
+  "id": "TGX-041",
+  "title": "What happens on day 111",
+  "lines": [
+   {
+    "vo": "On day one, you record a video.",
+    "visual": "Phone recording, DAY 1",
+    "prop": "phone"
+   },
+   {
+    "vo": "Where you are. What you dream about. Honest.",
+    "visual": "Hero talking, slightly nervous",
+    "prop": "hero"
+   },
+   {
+    "vo": "Then you play. 111 days.",
+    "visual": "Ring 111 spins fast, cards fly",
+    "prop": "ring"
+   },
+   {
+    "vo": "On day 111, the team puts that video next to your result.",
+    "visual": "Split screen DAY 1 | DAY 111",
+    "prop": "ring"
+   },
+   {
+    "vo": "Same person. Different person.",
+    "visual": "Two heroes, one taller with X glowing",
+    "prop": "hero"
+   },
+   {
+    "vo": "That moment is the reason to start.",
+    "visual": "Spotlight on split screen",
+    "prop": "phone"
+   },
+   {
+    "vo": "Want your \"day one\" video? Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "anticipation",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "DAY 1 YOU VS DAY 111 YOU",
+  "comment": "What would you say to your future self in your Day 1 video?",
+  "caption": "Day 1 vs Day 111. #thegamex",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 54
+ },
+ {
+  "id": "TGX-042",
+  "title": "Missions are custom-made",
+  "lines": [
+   {
+    "vo": "No two players get the same missions.",
+    "visual": "Two heroes, different card stacks",
+    "prop": "card"
+   },
+   {
+    "vo": "Because no two goals are the same.",
+    "visual": "Different flags",
+    "prop": "flag"
+   },
+   {
+    "vo": "Your producer builds them from your hero card.",
+    "visual": "Producer reads a card, prints missions",
+    "prop": "card"
+   },
+   {
+    "vo": "Not a template. Not a course module.",
+    "visual": "Template sheet crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "A game designed around one person: you.",
+    "visual": "Spotlight on hero",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "curiosity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "NO TWO PLAYERS GET THE SAME MISSIONS",
+  "comment": "Drop your goal — we'll reply with a possible Mission 01.",
+  "caption": "Missions made for one player: you. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 42
+ },
+ {
+  "id": "TGX-043",
+  "title": "10 missions",
+  "lines": [
+   {
+    "vo": "One game. Ten missions. That's it.",
+    "visual": "10 cards fanned out",
+    "prop": "card"
+   },
+   {
+    "vo": "Not a hundred tasks. Not a to-do list from hell.",
+    "visual": "Endless list scroll crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ten real steps toward one real win.",
+    "visual": "Cards become stairs to a trophy",
+    "prop": "card"
+   },
+   {
+    "vo": "Small enough to finish.",
+    "visual": "Hero climbs easily",
+    "prop": "hero"
+   },
+   {
+    "vo": "Big enough to matter.",
+    "visual": "Trophy shines",
+    "prop": "flag"
+   },
+   {
+    "vo": "Save this if your to-do list has 87 items.",
+    "visual": "Bookmark",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "clarity",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "10 MISSIONS. THAT'S IT.",
+  "comment": "How many items are on your to-do list right now? Be honest 😅",
+  "caption": "10 missions beat 87 to-dos. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-044",
+  "title": "The rules are public before the game",
+  "lines": [
+   {
+    "vo": "In a lot of \"challenges\", rules change halfway.",
+    "visual": "Rule book pages rewritten mid-air",
+    "prop": "hero"
+   },
+   {
+    "vo": "Here, the rating rules are published before the game starts.",
+    "visual": "Book sealed with a date BEFORE START",
+    "prop": "hero"
+   },
+   {
+    "vo": "And your participation terms are fixed before you pay anything.",
+    "visual": "Contract signed, then a wallet icon",
+    "prop": "hero"
+   },
+   {
+    "vo": "No surprises in the middle.",
+    "visual": "Road with no hidden holes",
+    "prop": "hero"
+   },
+   {
+    "vo": "Fair rules. Real game.",
+    "visual": "Scales balanced",
+    "prop": "scales"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 30,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "YOU KNOW THE RULES BEFORE YOU PLAY",
+  "comment": "Have you ever joined something where the rules changed halfway? What happened?",
+  "caption": "Rules first. Then the game. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 43
+ },
+ {
+  "id": "TGX-045",
+  "title": "Why there's a penalty for silence",
+  "lines": [
+   {
+    "vo": "Most goals don't die from failure.",
+    "visual": "Flag with no damage",
+    "prop": "flag"
+   },
+   {
+    "vo": "They die in silence.",
+    "visual": "Flag slowly fades while hero scrolls a phone",
+    "prop": "flag"
+   },
+   {
+    "vo": "One day off. Then three. Then \"I'll start again in January\".",
+    "visual": "Calendar pages: 1, 3, JANUARY",
+    "prop": "ring"
+   },
+   {
+    "vo": "That's why THE GAME X has a 48-hour rule.",
+    "visual": "Hourglass 48h",
+    "prop": "gameover"
+   },
+   {
+    "vo": "Not to punish you.",
+    "visual": "Hammer crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "To make silence louder than the excuse.",
+    "visual": "Alarm bell rings over \"EXCUSE\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "C",
+  "len": 35,
+  "emotion": "insight",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "MOST GOALS DIE IN SILENCE",
+  "comment": "When did your last goal \"die in silence\"? We've all been there.",
+  "caption": "Goals die in silence. We made silence loud. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 47
+ },
+ {
+  "id": "TGX-046",
+  "title": "Meet Ixia",
+  "lines": [
+   {
+    "vo": "She's not a chatbot.",
+    "visual": "Generic chatbot bubble crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "She's an AI producer. Her name is Ixia.",
+    "visual": "Ixia orb lights up, name label",
+    "prop": "ixia"
+   },
+   {
+    "vo": "She lives in Telegram.",
+    "visual": "Telegram-like plane icon (generic paper plane)",
+    "prop": "hero"
+   },
+   {
+    "vo": "She doesn't sell you anything first.",
+    "visual": "Price tag crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "She gets to know you. Your goal, your story, your point A.",
+    "visual": "Ixia orb listening; hero card drawing itself",
+    "prop": "ixia"
+   },
+   {
+    "vo": "And then she decides where you fit in the game.",
+    "visual": "Three paths light up from Ixia",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Want to meet her? Link in bio.",
+    "visual": "Ixia orb pulses",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 35,
+  "emotion": "curiosity",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "SHE'S NOT A CHATBOT",
+  "comment": "What would you want an AI producer to know about you first?",
+  "caption": "Ixia — the AI producer who meets you before anything else. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 51
+ },
+ {
+  "id": "TGX-047",
+  "title": "Not a form",
+  "lines": [
+   {
+    "vo": "I hate forms.",
+    "visual": "Long form with 40 fields",
+    "prop": "hero"
+   },
+   {
+    "vo": "\"Name, email, budget, upload your passport…\"",
+    "visual": "Fields scroll endlessly",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ixia doesn't do forms.",
+    "visual": "Form torn up",
+    "prop": "hero"
+   },
+   {
+    "vo": "She asks six simple questions. By voice or by text.",
+    "visual": "6 dots, mic icon and keyboard icon",
+    "prop": "hero"
+   },
+   {
+    "vo": "Like a conversation. Not an interrogation.",
+    "visual": "Two figures chatting, cozy",
+    "prop": "hero"
+   },
+   {
+    "vo": "And at the end, you get your first hero card.",
+    "visual": "Card prints",
+    "prop": "card"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "I HATE FORMS. SO DOES IXIA.",
+  "comment": "What's the most annoying form you've ever filled in? 😤",
+  "caption": "Six questions. No forms. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 45
+ },
+ {
+  "id": "TGX-048",
+  "title": "\"This is a meeting, not a purchase\"",
+  "lines": [
+   {
+    "vo": "The first thing Ixia tells you is unusual.",
+    "visual": "Ixia orb, speech bubble forming",
+    "prop": "ixia"
+   },
+   {
+    "vo": "\"This is a meeting. Not a commitment to buy.\"",
+    "visual": "Bubble text appears",
+    "prop": "hero"
+   },
+   {
+    "vo": "No pressure. No countdown timer on a sales page.",
+    "visual": "Fake countdown \"00:09:59\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "First she understands you.",
+    "visual": "Ixia listening",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Then she suggests a path — or tells you honestly it's not your time yet.",
+    "visual": "Two signs: PATH / NOT YET",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 30,
+  "emotion": "trust",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "SHE SAYS IT RIGHT AWAY",
+  "comment": "Would you trust an AI that tells you \"not yet\"? Why or why not?",
+  "caption": "A meeting, not a purchase. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 51
+ },
+ {
+  "id": "TGX-049",
+  "title": "The 4 doors after Ixia",
+  "lines": [
+   {
+    "vo": "After you meet Ixia, she sends you to one of four places.",
+    "visual": "Ixia orb, four arrows",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Have a clear goal and a budget? To a producer — for a closed game.",
+    "visual": "Arrow 1: producer, door marked CLOSED GAME",
+    "prop": "doors"
+   },
+   {
+    "vo": "Have outstanding talent but no money? A personal review — maybe as an invited hero or partner.",
+    "visual": "Arrow 2: star icon, magnifying glass",
+    "prop": "hero"
+   },
+   {
+    "vo": "No clear goal yet? The waitlist for open games.",
+    "visual": "Arrow 3: list with hero's name",
+    "prop": "hero"
+   },
+   {
+    "vo": "Representing a brand? A separate business line.",
+    "visual": "Arrow 4: briefcase",
+    "prop": "hero"
+   },
+   {
+    "vo": "Which door do you think is yours? Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 35,
+  "emotion": "clarity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "WHERE DOES IXIA SEND YOU?",
+  "comment": "Which door would Ixia send you to: 1, 2, 3 or 4?",
+  "caption": "Ixia routes every player. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 73
+ },
+ {
+  "id": "TGX-050",
+  "title": "Mission 000: The Real Me",
+  "lines": [
+   {
+    "vo": "The hardest mission in THE GAME X is number zero.",
+    "visual": "Card MISSION 000 glowing",
+    "prop": "card"
+   },
+   {
+    "vo": "It's called \"The Real Me\".",
+    "visual": "Title appears",
+    "prop": "hero"
+   },
+   {
+    "vo": "A two-to-four-minute vertical video.",
+    "visual": "Phone vertical, timer 2–4 min",
+    "prop": "ring"
+   },
+   {
+    "vo": "Where you are right now. What you really dream about.",
+    "visual": "Hero talking, honest face",
+    "prop": "hero"
+   },
+   {
+    "vo": "No filters. No script.",
+    "visual": "Filter icon and script crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "It's published only if you agree. Or kept private.",
+    "visual": "Toggle 🔒 / 📣",
+    "prop": "hero"
+   },
+   {
+    "vo": "And on day 111, it's the \"before\" in your story.",
+    "visual": "DAY 1 video slides next to DAY 111",
+    "prop": "ring"
+   },
+   {
+    "vo": "Ready to record yours? Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 35,
+  "emotion": "vulnerability",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "THE HARDEST MISSION IS NUMBER ZERO",
+  "comment": "Could you film a 2-minute \"Real Me\" video today? Yes / Not yet",
+  "caption": "Mission 000 — The Real Me. #thegamex",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 62
+ },
+ {
+  "id": "TGX-051",
+  "title": "Discover → Deep Dive → Activate",
+  "lines": [
+   {
+    "vo": "How do you actually get into THE GAME X? Four steps.",
+    "visual": "Path with 4 stones",
+    "prop": "hero"
+   },
+   {
+    "vo": "DISCOVER: six questions, your first hero card.",
+    "visual": "Stone 1: card",
+    "prop": "card"
+   },
+   {
+    "vo": "DEEP DIVE: your experience, your cases, your point A.",
+    "visual": "Stone 2: magnifying glass",
+    "prop": "hero"
+   },
+   {
+    "vo": "ACTIVATE: your level, your format, your first actions.",
+    "visual": "Stone 3: switch flips ON",
+    "prop": "hero"
+   },
+   {
+    "vo": "And Mission 000: The Real Me.",
+    "visual": "Stone 4: phone recording",
+    "prop": "phone"
+   },
+   {
+    "vo": "Terms are fixed before anything is paid.",
+    "visual": "Contract before wallet",
+    "prop": "hero"
+   },
+   {
+    "vo": "Step one starts here: Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 35,
+  "emotion": "clarity",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "HOW YOU ACTUALLY GET IN",
+  "comment": "Which step would scare you most: Deep Dive or The Real Me?",
+  "caption": "Discover → Deep Dive → Activate → The Real Me. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 57
+ },
+ {
+  "id": "TGX-052",
+  "title": "Ixia asks about money last",
+  "lines": [
+   {
+    "vo": "Most programs ask about your budget first.",
+    "visual": "Wallet icon at the start of a path",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ixia asks about it last.",
+    "visual": "Wallet moves to the end of the path",
+    "prop": "hero"
+   },
+   {
+    "vo": "First: your goal. Your experience. Your story.",
+    "visual": "Icons: flag, briefcase, book",
+    "prop": "flag"
+   },
+   {
+    "vo": "Only after she explains WHY the money question matters…",
+    "visual": "Ixia explains, lightbulb",
+    "prop": "ixia"
+   },
+   {
+    "vo": "…does she ask.",
+    "visual": "Wallet with a small \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "That's the difference between selling and producing.",
+    "visual": "Two words: SELLING vs PRODUCING (second glows)",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 30,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "SHE ASKS ABOUT MONEY LAST",
+  "comment": "Do you trust people who ask about your budget first? 🤔",
+  "caption": "Goal first. Money last. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-053",
+  "title": "The skip button",
+  "lines": [
+   {
+    "vo": "We built a five-minute premiere about the game…",
+    "visual": "Film strip, 5:00",
+    "prop": "phone"
+   },
+   {
+    "vo": "…and then we added a skip button.",
+    "visual": "Button \"I ALREADY KNOW THE GAME\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "Because if you already know — you shouldn't have to sit through it.",
+    "visual": "Hero taps; film fast-forwards",
+    "prop": "phone"
+   },
+   {
+    "vo": "Respecting your time is rule number zero.",
+    "visual": "Clock with a heart",
+    "prop": "ring"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 25,
+  "emotion": "respect",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "WE BUILT A SKIP BUTTON",
+  "comment": "Do you ever skip intros? Always / Never / Depends 😄",
+  "caption": "Your time matters. So we built a skip button. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 41
+ },
+ {
+  "id": "TGX-054",
+  "title": "What Ixia remembers",
+  "lines": [
+   {
+    "vo": "Ixia remembers your day one.",
+    "visual": "Ixia orb with a small photo of DAY 1",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Your first answers. Your first card. Your first video.",
+    "visual": "Three items orbit Ixia",
+    "prop": "ixia"
+   },
+   {
+    "vo": "So when you're on day 80 and want to quit…",
+    "visual": "Calendar 80, hero tired",
+    "prop": "ring"
+   },
+   {
+    "vo": "…she can show you how far you've come.",
+    "visual": "Ixia projects DAY 1 next to DAY 80",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Sometimes the best motivation is your own past.",
+    "visual": "Two heroes, one smiles at the other",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 30,
+  "emotion": "curiosity",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "SHE REMEMBERS YOUR DAY ONE",
+  "comment": "What would your \"day one\" self think of you right now?",
+  "caption": "Your past self is your best motivator. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-055",
+  "title": "Talk to her by voice",
+  "lines": [
+   {
+    "vo": "Don't like typing? Just talk.",
+    "visual": "Mic icon pulses",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ixia listens to voice messages.",
+    "visual": "Voice wave flows into Ixia",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Walk, drive, cook — and tell her about your goal.",
+    "visual": "Hero walking with phone",
+    "prop": "phone"
+   },
+   {
+    "vo": "She turns your voice into your first hero card.",
+    "visual": "Voice wave → hero card",
+    "prop": "card"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 25,
+  "emotion": "ease",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "YOU CAN JUST TALK",
+  "comment": "Voice or text — how do you prefer to talk to AI? 🎙 / ⌨️",
+  "caption": "Just talk. She'll take notes. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 35
+ },
+ {
+  "id": "TGX-056",
+  "title": "First you want, then we learn",
+  "lines": [
+   {
+    "vo": "Most programs study you first, then try to make you want it.",
+    "visual": "Clipboard → sales pitch",
+    "prop": "hero"
+   },
+   {
+    "vo": "We do it backwards.",
+    "visual": "Arrows flip",
+    "prop": "hero"
+   },
+   {
+    "vo": "First you should WANT to play.",
+    "visual": "Hero's eyes light up at the game",
+    "prop": "hero"
+   },
+   {
+    "vo": "Only then does Ixia start learning about you.",
+    "visual": "Ixia orb starts drawing the hero card",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Because nobody wins a game they didn't want to play.",
+    "visual": "Bored hero drops the controller",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 30,
+  "emotion": "insight",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "WE DO IT BACKWARDS",
+  "comment": "Have you ever been \"sold\" something you didn't really want? What was it?",
+  "caption": "Want first. Then we learn. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-057",
+  "title": "Ixia isn't the boss",
+  "lines": [
+   {
+    "vo": "AI doesn't run this game.",
+    "visual": "Robot on a throne crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "People do.",
+    "visual": "Producer figure takes the center",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ixia speeds things up: questions, cards, plans.",
+    "visual": "Ixia orb flying around quickly with cards",
+    "prop": "ixia"
+   },
+   {
+    "vo": "But the idea and the responsibility stay human.",
+    "visual": "Producer holds a heart and a compass",
+    "prop": "hero"
+   },
+   {
+    "vo": "AI is the engine. The producer is the driver.",
+    "visual": "Car: engine glows AI, driver is producer",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "D",
+  "len": 30,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "AI DOESN'T RUN THIS GAME",
+  "comment": "Would you trust AI to plan your goals? Fully / Partly / Never",
+  "caption": "AI is the engine. Humans drive. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 37
+ },
+ {
+  "id": "TGX-058",
+  "title": "1 + 1 = 11",
+  "lines": [
+   {
+    "vo": "One plus one equals eleven.",
+    "visual": "Big \"1 + 1 = 11\" on a chalkboard",
+    "prop": "hero"
+   },
+   {
+    "vo": "Bad math?",
+    "visual": "Teacher figure frowns, red ✗",
+    "prop": "hero"
+   },
+   {
+    "vo": "Watch.",
+    "visual": "Open \"?\" loop",
+    "prop": "loop"
+   },
+   {
+    "vo": "One person alone: one result.",
+    "visual": "Hero pushes a rock, it moves a little",
+    "prop": "hero"
+   },
+   {
+    "vo": "Two right people together: not two results. Eleven.",
+    "visual": "Two figures; rock rolls; 11 rocks follow",
+    "prop": "hero"
+   },
+   {
+    "vo": "That's what a good collaboration does.",
+    "visual": "Handshake glows",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X is built to find your other \"one\".",
+    "visual": "Matchmaking lines between figures",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "curiosity",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "1 + 1 = 11",
+  "comment": "Who's your \"1\" that made you an 11? Tag them.",
+  "caption": "1 + 1 = 11. The math of collaboration. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 43
+ },
+ {
+  "id": "TGX-059",
+  "title": "Time compression",
+  "lines": [
+   {
+    "vo": "You can spend a year looking for the right person…",
+    "visual": "Calendar pages flying, hero searching with a flashlight",
+    "prop": "ring"
+   },
+   {
+    "vo": "…or get one introduction.",
+    "visual": "Phone rings once; door opens",
+    "prop": "doors"
+   },
+   {
+    "vo": "Same result. Eleven months saved.",
+    "visual": "Calendar shrinks to one page",
+    "prop": "ring"
+   },
+   {
+    "vo": "That's time compression.",
+    "visual": "Clock squeezed in a press",
+    "prop": "ring"
+   },
+   {
+    "vo": "A producer knows who to call. AI does the boring prep. You show up and act.",
+    "visual": "Producer with phone, Ixia with docs, hero runs",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Your life is finite. Your shortcuts shouldn't be.",
+    "visual": "Hourglass",
+    "prop": "gameover"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 35,
+  "emotion": "urgency",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "A YEAR VS ONE PHONE CALL",
+  "comment": "What's the one introduction that would save you a year?",
+  "caption": "Time compression: one intro can save a year. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 52
+ },
+ {
+  "id": "TGX-060",
+  "title": "Hollywood in your pocket",
+  "lines": [
+   {
+    "vo": "You have a film studio in your pocket.",
+    "visual": "Phone turns into a tiny studio with lights",
+    "prop": "phone"
+   },
+   {
+    "vo": "Camera. Editing. AI voices. AI graphics.",
+    "visual": "Icons pop out of the phone",
+    "prop": "phone"
+   },
+   {
+    "vo": "What you don't have is a director.",
+    "visual": "Empty director's chair",
+    "prop": "hero"
+   },
+   {
+    "vo": "In THE GAME X, the producer is the director…",
+    "visual": "Producer sits in the chair with a megaphone",
+    "prop": "hero"
+   },
+   {
+    "vo": "…and your real life is the script.",
+    "visual": "Script titled \"MY 111 DAYS\"",
+    "prop": "ring"
+   },
+   {
+    "vo": "Hollywood in your pocket — with a team behind it.",
+    "visual": "Phone with a mini crew",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 35,
+  "emotion": "wonder",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "YOU HAVE A FILM STUDIO IN YOUR POCKET",
+  "comment": "If your life was a movie, what genre would this year be? 🎬",
+  "caption": "Hollywood in your pocket. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 53
+ },
+ {
+  "id": "TGX-061",
+  "title": "What a producer actually does",
+  "lines": [
+   {
+    "vo": "\"What does a producer even do?\"",
+    "visual": "Hero with a \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "Picks the direction.",
+    "visual": "Producer points at a compass",
+    "prop": "hero"
+   },
+   {
+    "vo": "Cuts the unnecessary circles.",
+    "visual": "Maze; producer erases dead ends",
+    "prop": "hero"
+   },
+   {
+    "vo": "Finds the right people.",
+    "visual": "Producer connects dots between figures",
+    "prop": "hero"
+   },
+   {
+    "vo": "Turns your actions into a story people want to follow.",
+    "visual": "Actions → film reel → crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "You do the work. The producer makes it count.",
+    "visual": "Hero works, producer adds a ✓ multiplier",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 35,
+  "emotion": "clarity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "WHAT DOES A PRODUCER EVEN DO?",
+  "comment": "Which do you need most: direction, shortcuts, people, or story?",
+  "caption": "You do the work. The producer makes it count. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 42
+ },
+ {
+  "id": "TGX-062",
+  "title": "AI does the boring part",
+  "lines": [
+   {
+    "vo": "What if the boring part of your goal just… disappeared?",
+    "visual": "Pile of papers vanishes",
+    "prop": "hero"
+   },
+   {
+    "vo": "Plans. Schedules. Reminders. Scripts. First drafts.",
+    "visual": "Icons fly into Ixia",
+    "prop": "ixia"
+   },
+   {
+    "vo": "AI handles it.",
+    "visual": "Ixia orb processes, sparkles",
+    "prop": "ixia"
+   },
+   {
+    "vo": "You keep the part only you can do.",
+    "visual": "Hero holding a glowing heart/idea",
+    "prop": "hero"
+   },
+   {
+    "vo": "Showing up. Deciding. Acting.",
+    "visual": "Three verbs stamp",
+    "prop": "proof"
+   },
+   {
+    "vo": "Send this to someone drowning in admin.",
+    "visual": "Phone sends",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "WHAT IF THE BORING PART JUST… DISAPPEARED?",
+  "comment": "What's the most boring part of your goal? Let's see who has it worst 😅",
+  "caption": "AI does the boring part. You do the real part. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-063",
+  "title": "You don't need to know the right people",
+  "lines": [
+   {
+    "vo": "\"It's all about who you know.\"",
+    "visual": "Closed circle of figures, hero outside",
+    "prop": "hero"
+   },
+   {
+    "vo": "True.",
+    "visual": "Stamp TRUE",
+    "prop": "proof"
+   },
+   {
+    "vo": "So the game brings the people to you.",
+    "visual": "Circle opens, a figure walks out to the hero",
+    "prop": "hero"
+   },
+   {
+    "vo": "Partners, experts, collaborators — matched to your missions.",
+    "visual": "Puzzle pieces fit next to mission cards",
+    "prop": "card"
+   },
+   {
+    "vo": "Not random networking. Targeted introductions.",
+    "visual": "Business cards rain crossed out; one arrow hits target",
+    "prop": "card"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "hope",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "\"IT'S ALL ABOUT WHO YOU KNOW\"",
+  "comment": "Is success really \"all about who you know\"? Agree / Disagree",
+  "caption": "If it's who you know — let's change who you know. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 34
+ },
+ {
+  "id": "TGX-064",
+  "title": "The team behind one player",
+  "lines": [
+   {
+    "vo": "One player.",
+    "visual": "Single hero on an empty stage",
+    "prop": "hero"
+   },
+   {
+    "vo": "Behind him: a producer, an AI, a camera crew, an editor and partners.",
+    "visual": "Team appears behind, one by one",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Like a Formula 1 driver with a pit crew.",
+    "visual": "Hero in a race car, pit crew swaps tyres in 2 seconds",
+    "prop": "hero"
+   },
+   {
+    "vo": "You drive. They make you faster.",
+    "visual": "Car zooms forward",
+    "prop": "hero"
+   },
+   {
+    "vo": "Ever had a pit crew for your goal?",
+    "visual": "\"?\" over the hero",
+    "prop": "loop"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "awe",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "ONE PLAYER. A WHOLE TEAM.",
+  "comment": "If you had a \"pit crew\" for your goal, who's the first person on it?",
+  "caption": "You drive. The team makes you faster. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-065",
+  "title": "Attention is a currency",
+  "lines": [
+   {
+    "vo": "Attention is the new money.",
+    "visual": "Coins turn into eyes",
+    "prop": "hero"
+   },
+   {
+    "vo": "Brands pay for it. Startups beg for it.",
+    "visual": "Brand buying eyes; startup holding a sign",
+    "prop": "hero"
+   },
+   {
+    "vo": "In THE GAME X, your real progress earns it.",
+    "visual": "Hero climbs; eyes follow",
+    "prop": "hero"
+   },
+   {
+    "vo": "Not by shouting. By doing something worth watching.",
+    "visual": "Shouting figure crossed out; hero building",
+    "prop": "hero"
+   },
+   {
+    "vo": "And attention brings clients, partners, doors.",
+    "visual": "Eyes turn into handshakes and doors",
+    "prop": "doors"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 35,
+  "emotion": "insight",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "ATTENTION IS THE NEW MONEY",
+  "comment": "Would you rather have 1,000 true fans or 1,000,000 followers? Why?",
+  "caption": "Attention earned by real progress. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 42
+ },
+ {
+  "id": "TGX-066",
+  "title": "Your diary becomes a series",
+  "lines": [
+   {
+    "vo": "Remember keeping a diary?",
+    "visual": "Paper diary",
+    "prop": "hero"
+   },
+   {
+    "vo": "Now imagine the team turns it into a reality series.",
+    "visual": "Diary pages turn into episode thumbnails",
+    "prop": "phone"
+   },
+   {
+    "vo": "Episode one: the decision. Episode two: the first fail.",
+    "visual": "Thumbnails with titles",
+    "prop": "phone"
+   },
+   {
+    "vo": "Episode ten: the win.",
+    "visual": "Thumbnail with a trophy",
+    "prop": "flag"
+   },
+   {
+    "vo": "Your real life — edited like a show.",
+    "visual": "Remote control, \"PLAY\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "wonder",
+  "trigger": "want",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "YOUR DIARY, BUT WATCHABLE",
+  "comment": "What would episode 1 of your series be called?",
+  "caption": "Your diary, but watchable. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 41
+ },
+ {
+  "id": "TGX-067",
+  "title": "Hero Hunter X",
+  "lines": [
+   {
+    "vo": "At events, we do something unusual.",
+    "visual": "Event stage, crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "We hunt for heroes.",
+    "visual": "Spotlight scanning the crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Not celebrities. People with a real goal and a real story.",
+    "visual": "Spotlight stops on an ordinary person",
+    "prop": "hero"
+   },
+   {
+    "vo": "A quick interview — and maybe the start of their game.",
+    "visual": "Mic, then a MISSION 000 card",
+    "prop": "card"
+   },
+   {
+    "vo": "It's called Hero Hunter X.",
+    "visual": "Logo text HERO HUNTER X",
+    "prop": "hero"
+   },
+   {
+    "vo": "Know a hidden hero? Send them this.",
+    "visual": "Phone sends",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "curiosity",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "WE HUNT FOR HEROES AT EVENTS",
+  "comment": "Tag someone whose story deserves a camera 🎥",
+  "caption": "Hero Hunter X — we find the heroes no one films. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 50
+ },
+ {
+  "id": "TGX-068",
+  "title": "Formats of the show",
+  "lines": [
+   {
+    "vo": "Your story can be told six ways.",
+    "visual": "Six empty screens",
+    "prop": "phone"
+   },
+   {
+    "vo": "A reality series.",
+    "visual": "Screen 1: episodes",
+    "prop": "phone"
+   },
+   {
+    "vo": "A Hero Film.",
+    "visual": "Screen 2: cinema poster",
+    "prop": "phone"
+   },
+   {
+    "vo": "Short videos.",
+    "visual": "Screen 3: vertical clip",
+    "prop": "phone"
+   },
+   {
+    "vo": "Interviews at events.",
+    "visual": "Screen 4: mic on stage",
+    "prop": "phone"
+   },
+   {
+    "vo": "A Creative Lab and a Business Show.",
+    "visual": "Screens 5–6: paint palette, business podium",
+    "prop": "phone"
+   },
+   {
+    "vo": "Which one fits your story? Ask Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 35,
+  "emotion": "curiosity",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "YOUR STORY, 6 WAYS",
+  "comment": "Pick your format: series, film, shorts, interview, lab, or business show?",
+  "caption": "One real story. Six formats. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 36
+ },
+ {
+  "id": "TGX-069",
+  "title": "People + AI + collabs = proof",
+  "lines": [
+   {
+    "vo": "We're trying to prove one thing.",
+    "visual": "Big \"1\" on a board",
+    "prop": "hero"
+   },
+   {
+    "vo": "That producer, AI and collaborations together…",
+    "visual": "Three circles overlap (Venn)",
+    "prop": "hero"
+   },
+   {
+    "vo": "…repeatedly get people to results.",
+    "visual": "Many heroes reach flags one after another",
+    "prop": "flag"
+   },
+   {
+    "vo": "Not once. Not by luck. Again and again.",
+    "visual": "Repeat icon spins",
+    "prop": "hero"
+   },
+   {
+    "vo": "Every player's season is part of that proof.",
+    "visual": "Each flag adds to a big ✓",
+    "prop": "proof"
+   },
+   {
+    "vo": "Want to be part of it? Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 35,
+  "emotion": "conviction",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "WE'RE TRYING TO PROVE ONE THING",
+  "comment": "Do you believe success can be \"repeatable\"? Or is it always luck?",
+  "caption": "Can results be repeatable? We're proving it. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 45
+ },
+ {
+  "id": "TGX-070",
+  "title": "You're not too late",
+  "lines": [
+   {
+    "vo": "\"I'm too old to start.\"",
+    "visual": "Hero with a birthday cake full of candles",
+    "prop": "hero"
+   },
+   {
+    "vo": "Players in THE GAME X are mostly 28 to 45. Some up to 55.",
+    "visual": "Age bar 25–55 highlighted",
+    "prop": "hero"
+   },
+   {
+    "vo": "Because the game isn't about starting from zero.",
+    "visual": "\"ZERO\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "It's about your next level — with everything you already know.",
+    "visual": "Hero carries a backpack labeled EXPERIENCE up the ladder",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Experience isn't baggage. It's a power-up.",
+    "visual": "Backpack glows POWER-UP",
+    "prop": "hero"
+   },
+   {
+    "vo": "Send this to someone who thinks it's too late.",
+    "visual": "Phone sends",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "E",
+  "len": 30,
+  "emotion": "hope",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "\"I'M TOO OLD TO START\"",
+  "comment": "What age did you start the thing you're proudest of?",
+  "caption": "Experience isn't baggage. It's a power-up. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 59
+ },
+ {
+  "id": "TGX-071",
+  "title": "You're already playing",
+  "lines": [
+   {
+    "vo": "You launched something in the last 90 days.",
+    "visual": "Rocket launch icon, \"90 DAYS\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "You've paid for ads, tools, or help.",
+    "visual": "Receipts flying",
+    "prop": "hero"
+   },
+   {
+    "vo": "Congratulations. You're already playing.",
+    "visual": "Hero gets an X badge",
+    "prop": "hero"
+   },
+   {
+    "vo": "The question isn't \"should I start?\"",
+    "visual": "\"START?\" crossed out",
+    "prop": "loop"
+   },
+   {
+    "vo": "It's: which level do you want next?",
+    "visual": "Ladder; the next step glows",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Closed games for people who already move. Talk to Ixia — link in bio.",
+    "visual": "Ixia orb, gold accent",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "recognition",
+  "trigger": "want",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "YOU'RE ALREADY PLAYING",
+  "comment": "What did you launch in the last 90 days? Show off 👇",
+  "caption": "You're already playing. Pick your next level. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-072",
+  "title": "The founder's invisible problem",
+  "lines": [
+   {
+    "vo": "Your product is good. Nobody knows.",
+    "visual": "Great product box in an empty room",
+    "prop": "hero"
+   },
+   {
+    "vo": "You've tried ads. They're getting more expensive.",
+    "visual": "Ad cost meter rising",
+    "prop": "hero"
+   },
+   {
+    "vo": "You've tried posting. You're too busy to keep it up.",
+    "visual": "Posting calendar with gaps",
+    "prop": "ring"
+   },
+   {
+    "vo": "What's missing isn't marketing. It's a story.",
+    "visual": "\"MARKETING\" swaps to \"STORY\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "In BUSINESS X, your growth itself becomes the story — filmed by a team.",
+    "visual": "Camera crew filming the hero's actual work",
+    "prop": "phone"
+   },
+   {
+    "vo": "People trust what they watched grow.",
+    "visual": "Seedling grows into a tree; crowd watches",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "recognition",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "YOUR PRODUCT IS GOOD. NOBODY KNOWS.",
+  "comment": "Founders: ads or story — which brought you more clients?",
+  "caption": "People trust what they watched grow. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 63
+ },
+ {
+  "id": "TGX-073",
+  "title": "Experts sell trust",
+  "lines": [
+   {
+    "vo": "Experts don't sell services.",
+    "visual": "Price list crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "They sell trust.",
+    "visual": "Handshake glows TRUST",
+    "prop": "hero"
+   },
+   {
+    "vo": "And trust is built by watching someone work.",
+    "visual": "Audience watching an expert solve a problem",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Not by a perfect bio.",
+    "visual": "Shiny bio card fades",
+    "prop": "card"
+   },
+   {
+    "vo": "THE GAME X turns your real work into a story people can watch.",
+    "visual": "Expert's sessions become episodes",
+    "prop": "phone"
+   },
+   {
+    "vo": "So clients come already trusting you.",
+    "visual": "Clients walk in smiling",
+    "prop": "hero"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "insight",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "EXPERTS DON'T SELL SERVICES",
+  "comment": "Experts: where do most of your clients come from? Referral / Content / Ads",
+  "caption": "Experts sell trust. Trust is watched, not claimed. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 52
+ },
+ {
+  "id": "TGX-074",
+  "title": "Real estate is a story",
+  "lines": [
+   {
+    "vo": "Every real estate deal is a thriller.",
+    "visual": "House with suspense music notes",
+    "prop": "hero"
+   },
+   {
+    "vo": "A buyer. A deadline. A twist at the last minute.",
+    "visual": "Figure, timer, lightning bolt",
+    "prop": "ring"
+   },
+   {
+    "vo": "And nobody films it.",
+    "visual": "Camera icon crossed out",
+    "prop": "phone"
+   },
+   {
+    "vo": "In BUSINESS X, your deals become missions — and episodes.",
+    "visual": "Deals turn into episode thumbnails",
+    "prop": "phone"
+   },
+   {
+    "vo": "Your next clients watch how you close.",
+    "visual": "Crowd watching, then signing",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "curiosity",
+  "trigger": "want",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "EVERY DEAL IS A THRILLER",
+  "comment": "Realtors: what's the craziest last-minute twist you've had in a deal?",
+  "caption": "Every deal is a thriller. Film it. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 51
+ },
+ {
+  "id": "TGX-075",
+  "title": "Creators with income",
+  "lines": [
+   {
+    "vo": "You have an audience. You have income.",
+    "visual": "Creator with followers and coins",
+    "prop": "crowd"
+   },
+   {
+    "vo": "But you're stuck making the same content.",
+    "visual": "Same video on repeat",
+    "prop": "phone"
+   },
+   {
+    "vo": "Your audience wants a story — not another tip.",
+    "visual": "Crowd yawning at \"TIP #47\"",
+    "prop": "crowd"
+   },
+   {
+    "vo": "A real goal, 111 days, a real result.",
+    "visual": "Flag, ring 111, trophy",
+    "prop": "ring"
+   },
+   {
+    "vo": "That's a season your audience will binge.",
+    "visual": "Crowd glued to the screen, popcorn",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "ambition",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "YOU HAVE AN AUDIENCE. NOW WHAT?",
+  "comment": "Creators: are your followers tired of tips? Be honest.",
+  "caption": "Your audience wants a story, not tip #47. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 51
+ },
+ {
+  "id": "TGX-076",
+  "title": "Athletes and artists",
+  "lines": [
+   {
+    "vo": "Talent isn't the problem.",
+    "visual": "Athlete and artist shining",
+    "prop": "hero"
+   },
+   {
+    "vo": "Visibility is.",
+    "visual": "Spotlight is off",
+    "prop": "hero"
+   },
+   {
+    "vo": "Sponsors, managers and fans can't support what they can't see.",
+    "visual": "Sponsor with binoculars, nothing visible",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X turns your project into a season people follow.",
+    "visual": "Spotlight on; crowd and sponsor appear",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Some join as players. Some as partners.",
+    "visual": "Two badges: PLAYER / PARTNER",
+    "prop": "hero"
+   },
+   {
+    "vo": "Talk to Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "aspiration",
+  "trigger": "share",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "TALENT ISN'T THE PROBLEM",
+  "comment": "Tag an athlete or artist who deserves way more attention.",
+  "caption": "Talent needs a spotlight. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 41
+ },
+ {
+  "id": "TGX-077",
+  "title": "The CEO's new chapter",
+  "lines": [
+   {
+    "vo": "You built someone else's dream for fifteen years.",
+    "visual": "Office tower, hero in a suit, calendar 15 YEARS",
+    "prop": "ring"
+   },
+   {
+    "vo": "Now you want your own.",
+    "visual": "Hero looks at a small seedling with his name",
+    "prop": "hero"
+   },
+   {
+    "vo": "You have the experience. And a budget for it.",
+    "visual": "Backpack EXPERIENCE + wallet",
+    "prop": "hero"
+   },
+   {
+    "vo": "What you don't have is a team outside the office.",
+    "visual": "Empty chairs outside",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X gives you one — for your next chapter.",
+    "visual": "Team sits down around the seedling",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "reflection",
+  "trigger": "want",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "YOU BUILT SOMEONE ELSE'S DREAM FOR 15 YEARS",
+  "comment": "If you left your job tomorrow, what would you build?",
+  "caption": "Your next chapter deserves a team. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 54
+ },
+ {
+  "id": "TGX-078",
+  "title": "Why closed games first",
+  "lines": [
+   {
+    "vo": "\"Why can't everyone play yet?\"",
+    "visual": "Gate with a small sign CLOSED GAMES",
+    "prop": "gate"
+   },
+   {
+    "vo": "Because every closed game has a real team behind one player.",
+    "visual": "One hero, whole team behind",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Producer hours. Camera days. Real introductions.",
+    "visual": "Clocks, cameras, handshakes",
+    "prop": "ring"
+   },
+   {
+    "vo": "That doesn't scale overnight. And we don't fake it.",
+    "visual": "\"SCALE\" with a stop sign",
+    "prop": "hero"
+   },
+   {
+    "vo": "So for now: closed games for people ready to move.",
+    "visual": "Gate opens for one hero",
+    "prop": "gate"
+   },
+   {
+    "vo": "Everyone else: follow the heroes' stories and join the waitlist.",
+    "visual": "Crowd watching screens, list with names",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Talk to Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "WHY CAN'T EVERYONE PLAY YET?",
+  "comment": "Would you rather have a real team for a few, or a fake \"team\" for everyone?",
+  "caption": "Closed games first. Real teams don't scale overnight. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 58
+ },
+ {
+  "id": "TGX-079",
+  "title": "Not starting from zero",
+  "lines": [
+   {
+    "vo": "We're not asking you to start your life from scratch.",
+    "visual": "\"NEW LIFE\" banner crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "You already have a business, clients, skills.",
+    "visual": "Shop, people, toolbox",
+    "prop": "crowd"
+   },
+   {
+    "vo": "THE GAME X starts from where you are.",
+    "visual": "Hero card POINT A filled with real numbers",
+    "prop": "card"
+   },
+   {
+    "vo": "And asks one question: what's the next level?",
+    "visual": "Ladder, next step glows",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "relief",
+  "trigger": "share",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "WE'RE NOT ASKING YOU TO START OVER",
+  "comment": "What's one thing you already have that most people don't see?",
+  "caption": "Start from where you are. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 42
+ },
+ {
+  "id": "TGX-080",
+  "title": "How we choose players",
+  "lines": [
+   {
+    "vo": "We say no a lot.",
+    "visual": "Big \"NO\" stamp, many times",
+    "prop": "proof"
+   },
+   {
+    "vo": "Not because we're snobs.",
+    "visual": "Snob with a monocle crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Because a closed game only works if it fits.",
+    "visual": "Puzzle piece fits",
+    "prop": "hero"
+   },
+   {
+    "vo": "We look at six things: your goal, your budget, your past actions, your time, your openness, and the fit with the team.",
+    "visual": "Six icons light up one by one",
+    "prop": "hero"
+   },
+   {
+    "vo": "If it fits — a personal offer. If not — honestly, a different role or later.",
+    "visual": "Two paths: OFFER / LATER",
+    "prop": "hero"
+   },
+   {
+    "vo": "Talk to Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "trust",
+  "trigger": "comment",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "WE SAY NO A LOT",
+  "comment": "Which of the six would be your strongest? Goal / Budget / Actions / Time / Openness / Fit",
+  "caption": "We say no a lot. That's why yes means something. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 63
+ },
+ {
+  "id": "TGX-081",
+  "title": "Faster, not easier",
+  "lines": [
+   {
+    "vo": "THE GAME X won't make your goal easier.",
+    "visual": "\"EASY\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "It'll make it faster.",
+    "visual": "Speed lines, FASTER",
+    "prop": "hero"
+   },
+   {
+    "vo": "Fewer wrong turns. Fewer wasted months.",
+    "visual": "Maze with dead ends erased",
+    "prop": "hero"
+   },
+   {
+    "vo": "But you still do the work. Every mission. Every proof.",
+    "visual": "Hero sweating, ✓ stamps",
+    "prop": "proof"
+   },
+   {
+    "vo": "If you want easy — this isn't for you.",
+    "visual": "Sofa icon, door closes",
+    "prop": "doors"
+   },
+   {
+    "vo": "If you want fast — talk to Ixia. Link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "realism",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "IT WON'T BE EASIER",
+  "comment": "Faster or easier — if you could only have one?",
+  "caption": "Not easier. Faster. #thegamex",
+  "form": "KARATE",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 48
+ },
+ {
+  "id": "TGX-082",
+  "title": "The hidden cost of going alone",
+  "lines": [
+   {
+    "vo": "Doing it alone looks cheap.",
+    "visual": "Price tag $0 on a lone hero",
+    "prop": "hero"
+   },
+   {
+    "vo": "Until you count the time.",
+    "visual": "Calendar pages pile up",
+    "prop": "ring"
+   },
+   {
+    "vo": "The wrong hires. The wrong ads. The year of figuring it out.",
+    "visual": "Three money bags burning",
+    "prop": "hero"
+   },
+   {
+    "vo": "Going alone is the expensive option.",
+    "visual": "Price tag flips to a huge number",
+    "prop": "hero"
+   },
+   {
+    "vo": "A team that's done it before is the shortcut.",
+    "visual": "Shortcut path through the mountain",
+    "prop": "flag"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "tension",
+  "trigger": "share",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "DOING IT ALONE IS THE EXPENSIVE OPTION",
+  "comment": "What's the most expensive mistake you made going alone?",
+  "caption": "Alone looks cheap. It isn't. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 50
+ },
+ {
+  "id": "TGX-083",
+  "title": "What you get in a closed game",
+  "lines": [
+   {
+    "vo": "What's actually inside a closed game?",
+    "visual": "Gift box with an X, lid shaking",
+    "prop": "hero"
+   },
+   {
+    "vo": "A producer for your goal.",
+    "visual": "Producer pops out",
+    "prop": "hero"
+   },
+   {
+    "vo": "An AI producer that never sleeps.",
+    "visual": "Ixia pops out",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Missions built around you.",
+    "visual": "Cards fan out",
+    "prop": "crowd"
+   },
+   {
+    "vo": "A media team that turns your progress into content.",
+    "visual": "Camera crew",
+    "prop": "phone"
+   },
+   {
+    "vo": "And introductions to the people you need.",
+    "visual": "Handshakes",
+    "prop": "hero"
+   },
+   {
+    "vo": "Terms agreed before you pay. Talk to Ixia — link in bio.",
+    "visual": "Contract, Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "want",
+  "trigger": "want",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "WHAT'S ACTUALLY INSIDE?",
+  "comment": "Which part would you value most? Producer / AI / Missions / Media / Intros",
+  "caption": "What's inside a closed game. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 49
+ },
+ {
+  "id": "TGX-084",
+  "title": "The level after \"successful\"",
+  "lines": [
+   {
+    "vo": "You're successful. Now what?",
+    "visual": "Hero on a podium, looks around, bored",
+    "prop": "hero"
+   },
+   {
+    "vo": "More of the same?",
+    "visual": "Copy-paste icon",
+    "prop": "hero"
+   },
+   {
+    "vo": "Or a level you haven't unlocked yet?",
+    "visual": "Locked gate at level 8",
+    "prop": "gate"
+   },
+   {
+    "vo": "Levels eight to eleven in THE GAME X open only after review.",
+    "visual": "Producer checks hero's experience",
+    "prop": "hero"
+   },
+   {
+    "vo": "Not for money. For what you've actually done.",
+    "visual": "Coins bounce; ✓ PROOF cards open the gate",
+    "prop": "gate"
+   },
+   {
+    "vo": "Talk to Ixia about a closed game — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 30,
+  "emotion": "ambition",
+  "trigger": "debate",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "WHAT COMES AFTER \"SUCCESSFUL\"?",
+  "comment": "What would \"level 11\" look like in your life?",
+  "caption": "There's a level after \"successful\". #thegamex",
+  "form": "GOD",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-085",
+  "title": "Your business, as a show",
+  "lines": [
+   {
+    "vo": "What if your company had its own show?",
+    "visual": "TV with the hero's logo",
+    "prop": "phone"
+   },
+   {
+    "vo": "Not ads. A show.",
+    "visual": "\"AD\" crossed out, \"SHOW\" lights",
+    "prop": "hero"
+   },
+   {
+    "vo": "Your team, your launches, your wins and your fails.",
+    "visual": "Episode thumbnails",
+    "prop": "phone"
+   },
+   {
+    "vo": "People binge it. Then they buy from you.",
+    "visual": "Crowd binge-watching, then a line at the shop",
+    "prop": "crowd"
+   },
+   {
+    "vo": "That's the Business Show format in THE GAME X.",
+    "visual": "Text BUSINESS SHOW",
+    "prop": "hero"
+   },
+   {
+    "vo": "Already playing? Talk to Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "F",
+  "len": 35,
+  "emotion": "excitement",
+  "trigger": "want",
+  "cta": "CLOSED",
+  "accent": "#E9B949",
+  "hook": "WHAT IF YOUR COMPANY HAD A SHOW?",
+  "comment": "Would you watch a show about a real company's daily life? Which company?",
+  "caption": "Don't run ads. Run a show. #thegamex",
+  "form": "BUSINESS",
+  "cta_text": "You're already playing. Ready for the next level? Talk to Ixia — link in bio.",
+  "words": 47
+ },
+ {
+  "id": "TGX-086",
+  "title": "Motivation is a myth",
+  "lines": [
+   {
+    "vo": "Motivation is a myth.",
+    "visual": "Word MOTIVATION shatters",
+    "prop": "hero"
+   },
+   {
+    "vo": "Nobody runs a marathon because they \"feel motivated\" every morning.",
+    "visual": "Hero groggy at 6am",
+    "prop": "hero"
+   },
+   {
+    "vo": "They run because there's a date, a plan, and people waiting at the finish.",
+    "visual": "Calendar date, plan card, crowd at a finish line",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Structure beats motivation. Every time.",
+    "visual": "STRUCTURE punches MOTIVATION (boxer form)",
+    "prop": "hero"
+   },
+   {
+    "vo": "That's why THE GAME X gives you missions, deadlines and an audience.",
+    "visual": "Cards, timer, crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "provocation",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "MOTIVATION IS A MYTH",
+  "comment": "Motivation or discipline — which one actually got you results?",
+  "caption": "Structure beats motivation. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 51
+ },
+ {
+  "id": "TGX-087",
+  "title": "Your goals are boring because nobody's watching",
+  "lines": [
+   {
+    "vo": "Your goal isn't hard. It's boring.",
+    "visual": "Hero yawning at a flag",
+    "prop": "flag"
+   },
+   {
+    "vo": "No stakes. No audience. No story.",
+    "visual": "Three empty slots",
+    "prop": "hero"
+   },
+   {
+    "vo": "Put the same goal on a timer, in front of people, with a twist…",
+    "visual": "Timer, crowd, lightning bolt added",
+    "prop": "crowd"
+   },
+   {
+    "vo": "…and suddenly you can't wait to see what happens.",
+    "visual": "Hero leaning forward, eyes glowing",
+    "prop": "hero"
+   },
+   {
+    "vo": "Boring goals die. Stories don't.",
+    "visual": "Flag fades; film reel glows",
+    "prop": "flag"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "provocation",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "YOUR GOAL ISN'T HARD. IT'S BORING.",
+  "comment": "Hot take: most people quit because their goal is boring, not hard. Agree?",
+  "caption": "Boring goals die. Stories don't. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-088",
+  "title": "Privacy is overrated (or is it?)",
+  "lines": [
+   {
+    "vo": "\"Never share your goals. It kills motivation.\"",
+    "visual": "Book quote, finger on lips",
+    "prop": "hero"
+   },
+   {
+    "vo": "\"Always share your goals. It creates accountability.\"",
+    "visual": "Megaphone",
+    "prop": "hero"
+   },
+   {
+    "vo": "Both sides swear they're right.",
+    "visual": "Two heroes arguing",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X lets you pick: play public, or play private.",
+    "visual": "Toggle 📣 / 🔒",
+    "prop": "hero"
+   },
+   {
+    "vo": "Same game. Your rules.",
+    "visual": "Both heroes shake hands",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "tension",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "SHOULD YOU SHARE YOUR GOALS?",
+  "comment": "Team \"share your goals\" or team \"keep them secret\"? Choose your side ⚔️",
+  "caption": "Public or private — the eternal debate. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 40
+ },
+ {
+  "id": "TGX-089",
+  "title": "Money can't buy rank",
+  "lines": [
+   {
+    "vo": "A billionaire couldn't buy first place here.",
+    "visual": "Hero in business form with stacks of gold; podium refuses",
+    "prop": "hero"
+   },
+   {
+    "vo": "Not in the rating. Not in the top levels.",
+    "visual": "Rating board and locked gate both say NO",
+    "prop": "gate"
+   },
+   {
+    "vo": "Only missions, proof and deadlines count.",
+    "visual": "Cards, stamp, timer push a regular hero up",
+    "prop": "ring"
+   },
+   {
+    "vo": "Fair? Or naive?",
+    "visual": "Scales wobbling, \"?\"",
+    "prop": "scales"
+   },
+   {
+    "vo": "We think it's the only way a real-life game can work.",
+    "visual": "Scales settle, FAIR",
+    "prop": "scales"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "provocation",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#E9B949",
+  "hook": "A BILLIONAIRE COULDN'T BUY FIRST PLACE HERE",
+  "comment": "Should money be able to buy an advantage in a real-life game? Fair / Naive",
+  "caption": "Rank can't be bought. Fair or naive? #thegamex",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 42
+ },
+ {
+  "id": "TGX-090",
+  "title": "Social media is fake. So we made it real.",
+  "lines": [
+   {
+    "vo": "Most of what you see online is staged.",
+    "visual": "Feed full of masks",
+    "prop": "hero"
+   },
+   {
+    "vo": "Rented cars. Borrowed offices. Bought followers.",
+    "visual": "Car with a rental tag, office with a price tag",
+    "prop": "hero"
+   },
+   {
+    "vo": "We asked: what if the content was the opposite?",
+    "visual": "Masks flip",
+    "prop": "hero"
+   },
+   {
+    "vo": "Real goal. Real deadline. Real proof. Even the fails.",
+    "visual": "Hero falls, gets up, ✓ PROOF",
+    "prop": "proof"
+   },
+   {
+    "vo": "Turns out… real is more interesting.",
+    "visual": "Crowd leans in",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "provocation",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "90% OF WHAT YOU SEE ONLINE IS STAGED",
+  "comment": "What's the most obviously fake thing you've seen online this week? 😂",
+  "caption": "Real is more interesting. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-091",
+  "title": "You don't need more information",
+  "lines": [
+   {
+    "vo": "Stop watching videos like this one.",
+    "visual": "Hero buried in phones",
+    "prop": "phone"
+   },
+   {
+    "vo": "You don't need more information.",
+    "visual": "Bookshelf overflowing",
+    "prop": "hero"
+   },
+   {
+    "vo": "You need your next move.",
+    "visual": "Single card glows",
+    "prop": "card"
+   },
+   {
+    "vo": "And someone who checks you did it.",
+    "visual": "Producer with a clipboard ✓",
+    "prop": "proof"
+   },
+   {
+    "vo": "That's the whole idea behind THE GAME X.",
+    "visual": "X glows",
+    "prop": "hero"
+   },
+   {
+    "vo": "Okay — you can finish this video. Then go do something.",
+    "visual": "Hero puts the phone down, runs",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "provocation",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "STOP WATCHING THIS VIDEO",
+  "comment": "What's one thing you'll DO today instead of watching? Write it, then go.",
+  "caption": "Less info. More moves. #thegamex",
+  "form": "KARATE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 48
+ },
+ {
+  "id": "TGX-092",
+  "title": "Is gamifying life healthy?",
+  "lines": [
+   {
+    "vo": "Is turning life into a game dangerous?",
+    "visual": "Hero inside a giant controller, \"?\"",
+    "prop": "loop"
+   },
+   {
+    "vo": "Critics say: \"Life isn't a game. You'll burn out.\"",
+    "visual": "Critic figure, burnt match",
+    "prop": "hero"
+   },
+   {
+    "vo": "Fair point. That's why there's a separate game about a happy life.",
+    "visual": "HAPPINESS circle glows",
+    "prop": "hero"
+   },
+   {
+    "vo": "And why you can pause. And play in private.",
+    "visual": "Pause icon, lock icon",
+    "prop": "gate"
+   },
+   {
+    "vo": "A game isn't the opposite of a serious life.",
+    "visual": "\"GAME vs LIFE\" → \"GAME = LIFE WITH RULES\"",
+    "prop": "hero"
+   },
+   {
+    "vo": "It's a way to take it seriously… and still enjoy it.",
+    "visual": "Hero smiling while climbing",
+    "prop": "hero"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 35,
+  "emotion": "reflection",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "IS TURNING LIFE INTO A GAME DANGEROUS?",
+  "comment": "Is gamifying your life healthy or dangerous? Explain your vote.",
+  "caption": "A game is a way to take life seriously — and enjoy it. #thegamex",
+  "form": "ATHLETE",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 63
+ },
+ {
+  "id": "TGX-093",
+  "title": "Accountability or pressure?",
+  "lines": [
+   {
+    "vo": "Forty-eight hours without a move and you're out.",
+    "visual": "Hourglass 48h",
+    "prop": "gameover"
+   },
+   {
+    "vo": "Some people say: genius. That's how you finally finish things.",
+    "visual": "Thumbs up crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Some say: cruel. Life is messy.",
+    "visual": "Thumbs down crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Here's the detail they miss: you can pause.",
+    "visual": "Pause icon glows",
+    "prop": "hero"
+   },
+   {
+    "vo": "The rule doesn't punish life. It punishes disappearing.",
+    "visual": "\"LIFE ✓\" / \"DISAPPEARING ✗\"",
+    "prop": "proof"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "tension",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#3EE6FF",
+  "hook": "48 HOURS: GENIUS OR CRUEL?",
+  "comment": "48-hour rule: genius 🧠 or cruel 😈?",
+  "caption": "Genius or cruel? You decide. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 46
+ },
+ {
+  "id": "TGX-094",
+  "title": "Success is a team sport",
+  "lines": [
+   {
+    "vo": "\"Self-made\" doesn't exist.",
+    "visual": "Word SELF-MADE cracks",
+    "prop": "hero"
+   },
+   {
+    "vo": "Every success story has a hidden team.",
+    "visual": "Curtain lifts: people behind a hero",
+    "prop": "crowd"
+   },
+   {
+    "vo": "A mentor. An investor. A friend who made one call.",
+    "visual": "Three figures light up",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X just makes the team visible — and gives it to you from day one.",
+    "visual": "Team steps forward next to the hero",
+    "prop": "ladder"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "provocation",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "SELF-MADE DOESN'T EXIST",
+  "comment": "Agree or disagree: \"There's no such thing as self-made.\"",
+  "caption": "Success is a team sport. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 43
+ },
+ {
+  "id": "TGX-095",
+  "title": "Would you let millions watch your goal?",
+  "lines": [
+   {
+    "vo": "Would you let strangers watch you try?",
+    "visual": "Hero in a spotlight, crowd silhouettes",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Not the highlight reel. The trying.",
+    "visual": "Hero falls, gets up",
+    "prop": "hero"
+   },
+   {
+    "vo": "Some people would rather die.",
+    "visual": "Hero hiding under a blanket",
+    "prop": "hero"
+   },
+   {
+    "vo": "Some people say: that's exactly what I need.",
+    "visual": "Hero stepping into the light",
+    "prop": "hero"
+   },
+   {
+    "vo": "In THE GAME X you choose. Which one are you?",
+    "visual": "Split screen: blanket / spotlight",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "G",
+  "len": 30,
+  "emotion": "thrill",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "WOULD YOU LET STRANGERS WATCH YOU TRY?",
+  "comment": "Would you let strangers watch you try? Yes 🔥 / Absolutely not 🫣",
+  "caption": "Would you play in the spotlight? #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 42
+ },
+ {
+  "id": "TGX-096",
+  "title": "\"It's just another cheap reality show\"",
+  "lines": [
+   {
+    "vo": "\"So it's a cheap reality show?\"",
+    "visual": "TV with drama, cheap tag",
+    "prop": "phone"
+   },
+   {
+    "vo": "Cheap reality shows need drama. Fake fights. Staged tears.",
+    "visual": "Fake fight, fake tears",
+    "prop": "hero"
+   },
+   {
+    "vo": "THE GAME X needs one thing: your real progress.",
+    "visual": "Hero working, bar rising",
+    "prop": "hero"
+   },
+   {
+    "vo": "No scripts against you. No humiliating tasks.",
+    "visual": "Script and bug-on-plate crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "And you can play with the cameras off.",
+    "visual": "Camera off, lock icon",
+    "prop": "gate"
+   },
+   {
+    "vo": "Judge for yourself — meet Ixia, link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "H",
+  "len": 35,
+  "emotion": "trust",
+  "trigger": "debate",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"SO IT'S A CHEAP REALITY SHOW?\"",
+  "comment": "What's the one thing that would make you trust a \"reality\" format?",
+  "caption": "Not a reality show. A real-life game. #thegamex",
+  "form": "BOXER",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 48
+ },
+ {
+  "id": "TGX-097",
+  "title": "\"I don't have time\"",
+  "lines": [
+   {
+    "vo": "\"I don't have time for this.\"",
+    "visual": "Hero buried under clocks",
+    "prop": "ring"
+   },
+   {
+    "vo": "That's exactly who it's for.",
+    "visual": "Stamp: EXACTLY",
+    "prop": "proof"
+   },
+   {
+    "vo": "The game doesn't add work. It cuts wasted work.",
+    "visual": "Pile of tasks; half of it vanishes",
+    "prop": "hero"
+   },
+   {
+    "vo": "The producer cuts the wrong turns. AI does the admin.",
+    "visual": "Producer erases a maze; Ixia takes papers",
+    "prop": "ixia"
+   },
+   {
+    "vo": "You keep only the moves that matter.",
+    "visual": "Hero with three cards",
+    "prop": "card"
+   },
+   {
+    "vo": "Send this to the busiest person you know.",
+    "visual": "Phone sends",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "H",
+  "len": 30,
+  "emotion": "recognition",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"I DON'T HAVE TIME FOR THIS\"",
+  "comment": "Tag the busiest person you know 👇",
+  "caption": "No time? That's exactly who it's for. #thegamex",
+  "form": "AI",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 51
+ },
+ {
+  "id": "TGX-098",
+  "title": "\"They won't actually do anything\"",
+  "lines": [
+   {
+    "vo": "\"They'll take the money and disappear.\"",
+    "visual": "Money bag running away",
+    "prop": "hero"
+   },
+   {
+    "vo": "We've heard it. So here's what we do instead of promises.",
+    "visual": "Promise bubble crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "We show the process. The team. The amount of work.",
+    "visual": "Behind-the-scenes: team at desks",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Real cases as they happen. And clear limits of what we do and don't.",
+    "visual": "Episode thumbnails + a boundary line",
+    "prop": "phone"
+   },
+   {
+    "vo": "Terms are fixed before any payment.",
+    "visual": "Contract before wallet",
+    "prop": "hero"
+   },
+   {
+    "vo": "Don't trust us. Watch us. Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "H",
+  "len": 35,
+  "emotion": "trust",
+  "trigger": "comment",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"THEY'LL TAKE THE MONEY AND DISAPPEAR\"",
+  "comment": "What would YOU need to see to trust a program like this?",
+  "caption": "Don't trust us. Watch us. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 58
+ },
+ {
+  "id": "TGX-099",
+  "title": "\"I'm not ready yet\"",
+  "lines": [
+   {
+    "vo": "\"I'll join when I'm ready.\"",
+    "visual": "Hero waiting on a bench",
+    "prop": "hero"
+   },
+   {
+    "vo": "Nobody's ready.",
+    "visual": "Bench full of waiting people, cobwebs",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Ready isn't a feeling. It's a decision with a date.",
+    "visual": "Calendar with a circled day",
+    "prop": "ring"
+   },
+   {
+    "vo": "And if you're truly not ready — Ixia will tell you honestly.",
+    "visual": "Ixia: \"NOT YET\" sign",
+    "prop": "ixia"
+   },
+   {
+    "vo": "Then you'll follow the heroes and join the waitlist.",
+    "visual": "Hero watching episodes, name on a list",
+    "prop": "phone"
+   },
+   {
+    "vo": "Meet Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "H",
+  "len": 30,
+  "emotion": "recognition",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"I'LL JOIN WHEN I'M READY\"",
+  "comment": "What are you \"waiting to be ready\" for? Be honest.",
+  "caption": "Ready is a decision, not a feeling. #thegamex",
+  "form": "ORIGINAL",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 44
+ },
+ {
+  "id": "TGX-100",
+  "title": "\"I'll look stupid\"",
+  "lines": [
+   {
+    "vo": "\"What if I start… and look stupid?\"",
+    "visual": "Hero imagines a laughing crowd",
+    "prop": "crowd"
+   },
+   {
+    "vo": "Here's a secret: everyone looks stupid on day one.",
+    "visual": "Many heroes falling on day 1",
+    "prop": "hero"
+   },
+   {
+    "vo": "That's why day one is the best part of the story.",
+    "visual": "DAY 1 video glows",
+    "prop": "phone"
+   },
+   {
+    "vo": "On day 111, that \"stupid\" video becomes the proof of how far you came.",
+    "visual": "DAY 1 next to DAY 111 — the crowd applauds",
+    "prop": "crowd"
+   },
+   {
+    "vo": "The only truly stupid thing is never starting.",
+    "visual": "\"NEVER STARTED\" crossed out",
+    "prop": "hero"
+   },
+   {
+    "vo": "Your day one starts with Ixia — link in bio.",
+    "visual": "Ixia orb",
+    "prop": "ixia"
+   }
+  ],
+  "pillar": "H",
+  "len": 35,
+  "emotion": "courage",
+  "trigger": "share",
+  "cta": "IXIA",
+  "accent": "#C8FF2E",
+  "hook": "\"WHAT IF I LOOK STUPID?\"",
+  "comment": "What did you look stupid doing at first, but now you're great at?",
+  "caption": "Day one always looks stupid. That's the point. #thegamex",
+  "form": "GOD",
+  "cta_text": "Meet Ixia — our AI producer. Link in bio.",
+  "words": 59
+ }
+]
