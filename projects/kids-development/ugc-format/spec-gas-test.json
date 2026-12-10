@@ -1,0 +1,28 @@
+{"out":"ugc-gas-test.mp4",
+ "takes":[
+  {"src":"A.mp4","start":0,"end":26.7,"lines":[
+   {"t0":0.0,"t1":4.8,"text":"If your baby *screams* every single evening and pulls their knees up to their tummy,"},
+   {"t0":5.1,"t1":7.0,"text":"nobody's going to explain this part to you."},
+   {"t0":7.2,"t1":8.0,"text":"It's not bad parenting,"},
+   {"t0":8.3,"t1":10.0,"text":"and it's not just a *fussy* baby."},
+   {"t0":10.3,"t1":12.3,"text":"Most of the time, it's *swallowed* *air,*"},
+   {"t0":12.8,"t1":16.4,"text":"stuck in a gut that's still learning how to move."},
+   {"t0":17.8,"t1":19.4,"text":"See these *loops?*"},
+   {"t0":20.1,"t1":22.9,"text":"In a newborn, they're *soft* and *slow,*"},
+   {"t0":23.2,"t1":26.5,"text":"so the bubbles just sit there."}]},
+  {"src":"Bt.mp4","start":0,"end":29.0,"lines":[
+   {"t0":0.0,"t1":1.8,"text":"So here's what *actually* helps."},
+   {"t0":1.9,"t1":3.9,"text":"Lay baby on their back,"},
+   {"t0":4.0,"t1":4.9,"text":"hold the feet,"},
+   {"t0":5.0,"t1":7.7,"text":"and do slow *bicycle* *legs*"},
+   {"t0":7.8,"t1":9.1,"text":"like this."},
+   {"t0":9.6,"t1":12.7,"text":"Then gently bring both knees to the tummy,"},
+   {"t0":12.8,"t1":15.3,"text":"and hold for *3* *seconds.*"},
+   {"t0":15.8,"t1":18.1,"text":"And *burp* halfway through every feed."},
+   {"t0":18.6,"t1":24.4,"text":"If the crying goes over 3 hours a day, or there's fever or vomiting, call your *pediatrician.*"},
+   {"t0":25.0,"t1":28.9,"text":"Comment *GAS,* and I'll send you our 0 to 6-month guide."}]}
+ ],
+ "cutins":[{"take":0,"at":20.0,"dur":3.4,"src":"/tmp/claude-0/s/625730526899/scratchpad/v3/v4.mp4","start":2.5}],
+ "cta":{"t_from_end":4.2,"text":"Comment GAS → free 0–6 month guide"},
+ "label":"AI-generated"
+}

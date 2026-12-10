@@ -1,0 +1,212 @@
+{
+ "out_dir": "day-01",
+ "hook_dur": 3.0,
+ "ctas": {
+  "C1": "The 0–6 month guide → link in bio",
+  "C2": "Save this · full guide in bio",
+  "C3": "Follow for more · guide in bio"
+ },
+ "meats": {
+  "sleep": {
+   "spec": "/tmp/claude-0/s/625730526899/scratchpad/w2/spec9.json",
+   "src_dir": "/tmp/claude-0/s/625730526899/scratchpad/w2"
+  },
+  "gas": {
+   "spec": "/tmp/claude-0/s/625730526899/scratchpad/v3/spec.json",
+   "src_dir": "/tmp/claude-0/s/625730526899/scratchpad/v3"
+  },
+  "spitup": {
+   "spec": "/tmp/claude-0/s/625730526899/scratchpad/w2/spec8.json",
+   "src_dir": "/tmp/claude-0/s/625730526899/scratchpad/w2"
+  }
+ },
+ "variants": [
+  {
+   "meat": "sleep",
+   "hook_id": "H01",
+   "type": "pain",
+   "text": "Your 4-month-old\nwakes up *every hour*?",
+   "visual": {
+    "src": "c91.mp4",
+    "start": 0
+   },
+   "cta": "C1"
+  },
+  {
+   "meat": "sleep",
+   "hook_id": "H02",
+   "type": "myth-bust",
+   "text": "Your baby didn't *forget*\nhow to sleep",
+   "visual": {
+    "src": "c92.mp4",
+    "start": 2.0,
+    "layout": "box",
+    "y": 240
+   },
+   "cta": "C2"
+  },
+  {
+   "meat": "sleep",
+   "hook_id": "H03",
+   "type": "result-first",
+   "text": "From hourly wake-ups\nto *this*",
+   "visual": {
+    "src": "c95.mp4",
+    "start": 0
+   },
+   "cta": "C3"
+  },
+  {
+   "meat": "sleep",
+   "hook_id": "H04",
+   "type": "curiosity",
+   "text": "Inside your baby's\n*brain* at 4 months",
+   "visual": {
+    "src": "c92.mp4",
+    "start": 0.5,
+    "layout": "box",
+    "y": 240
+   },
+   "cta": "C1"
+  },
+  {
+   "meat": "sleep",
+   "hook_id": "H05",
+   "type": "pov",
+   "text": "POV: it's 3am and you're\n*googling* this",
+   "visual": {
+    "src": "i91.png",
+    "zoom": {
+     "to": 1.15,
+     "x": 0.5,
+     "y": 0.6
+    }
+   },
+   "cta": "C2"
+  },
+  {
+   "meat": "gas",
+   "hook_id": "H01",
+   "type": "pain",
+   "text": "Evening screaming\nthat *nothing* fixes?",
+   "visual": {
+    "src": "v1.mp4",
+    "start": 0
+   },
+   "cta": "C1"
+  },
+  {
+   "meat": "gas",
+   "hook_id": "H02",
+   "type": "myth-bust",
+   "text": "It's not 'just fussy'.\nIt's *trapped air*",
+   "visual": {
+    "src": "v4.mp4",
+    "start": 3.0,
+    "layout": "box",
+    "y": 240
+   },
+   "cta": "C2"
+  },
+  {
+   "meat": "gas",
+   "hook_id": "H03",
+   "type": "result-first",
+   "text": "Screaming baby → *this*.\nHere's how",
+   "visual": {
+    "src": "v7.mp4",
+    "start": 0
+   },
+   "cta": "C3"
+  },
+  {
+   "meat": "gas",
+   "hook_id": "H04",
+   "type": "curiosity",
+   "text": "Watch where the *gas*\ngets stuck",
+   "visual": {
+    "src": "v4.mp4",
+    "start": 0.5,
+    "layout": "box",
+    "y": 240
+   },
+   "cta": "C1"
+  },
+  {
+   "meat": "gas",
+   "hook_id": "H05",
+   "type": "pov",
+   "text": "POV: it's 7pm and\nthe *crying* starts",
+   "visual": {
+    "src": "g1.png",
+    "zoom": {
+     "to": 1.15,
+     "x": 0.5,
+     "y": 0.55
+    }
+   },
+   "cta": "C2"
+  },
+  {
+   "meat": "spitup",
+   "hook_id": "H01",
+   "type": "pain",
+   "text": "Is this much\nspit-up *normal*?",
+   "visual": {
+    "src": "c81.mp4",
+    "start": 0
+   },
+   "cta": "C1"
+  },
+  {
+   "meat": "spitup",
+   "hook_id": "H02",
+   "type": "curiosity",
+   "text": "Why milk comes back up:\na tiny *loose door*",
+   "visual": {
+    "src": "c82.mp4",
+    "start": 2.0,
+    "layout": "box",
+    "y": 240
+   },
+   "cta": "C2"
+  },
+  {
+   "meat": "spitup",
+   "hook_id": "H03",
+   "type": "result-first",
+   "text": "Happy baby,\n*soaked* shirt?",
+   "visual": {
+    "src": "c85.mp4",
+    "start": 0
+   },
+   "cta": "C3"
+  },
+  {
+   "meat": "spitup",
+   "hook_id": "H04",
+   "type": "contrarian",
+   "text": "Stop changing outfits\n5x a day. *Try this*",
+   "visual": {
+    "src": "i81.png",
+    "zoom": {
+     "to": 1.15,
+     "x": 0.5,
+     "y": 0.45
+    }
+   },
+   "cta": "C1"
+  },
+  {
+   "meat": "spitup",
+   "hook_id": "H05",
+   "type": "pov",
+   "text": "POV: 3rd outfit change\n*before noon*",
+   "visual": {
+    "src": "c81.mp4",
+    "start": 1.8
+   },
+   "cta": "C2"
+  }
+ ]
+}

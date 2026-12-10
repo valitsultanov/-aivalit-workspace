@@ -1,0 +1,22 @@
+{"out":"startle.mp4","music":"music.mp3","music_vol":0.5,
+ "segments":[
+  {"src":"v1.mp4","dur":4.6,"audio":0.7},
+  {"src":"v2.mp4","start":0,"dur":5.1,"layout":"box","y":240,"flash":true},
+  {"src":"v3.mp4","dur":4.0},
+  {"src":"v4.mp4","dur":4.0},
+  {"src":"v5.mp4","dur":4.2}
+ ],
+ "captions":[
+  {"t0":0.15,"t1":4.5,"style":"Big","text":"Finally asleep…\nand *BOOM*, wide awake?"},
+  {"t0":4.8,"t1":7.3,"style":"Bot","text":"A built-in *startle reflex*:\nany jolt = arms fly out"},
+  {"t0":7.4,"t1":9.6,"style":"Bot","text":"Totally normal. Usually\nfades by *4–6 months*"},
+  {"t0":9.8,"t1":13.6,"style":"Top","text":"Swaddle: arms *snug*,\nhips *loose*"},
+  {"t0":13.8,"t1":17.6,"style":"Top","text":"Lay down drowsy,\nhand on the chest a moment"},
+  {"t0":17.8,"t1":21.9,"style":"Top","text":"Always on the back,\nin an *empty* crib"},
+  {"t0":19.0,"t1":21.9,"style":"CTA","text":"The 0–6 month guide → link in bio"},
+  {"t0":17.8,"t1":21.9,"style":"Note","text":"Stop swaddling as soon as your baby shows signs of rolling."}
+ ],
+ "hud":[{"t0":4.7,"t1":9.7,"kicker":"01 · MORO REFLEX","title":"A built-in alarm","x":60,"y":70}],
+ "callouts":[{"t0":5.1,"t1":9.7,"x":540,"y":640,"lx":820,"ly":520,"label":"BRAINSTEM"},
+             {"t0":5.9,"t1":9.7,"x":860,"y":1140,"lx":820,"ly":1560,"label":"NERVES → ARMS"}]
+}

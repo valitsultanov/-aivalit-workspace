@@ -21,3 +21,4 @@ archive/tmp/
 # Local state
 .pi/
 models/*.bin
+projects/kids-development/ugc-format/_ugc_tmp/
