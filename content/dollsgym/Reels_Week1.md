@@ -214,3 +214,38 @@ Full plan in bio.
 3. Let me guess: 400 saved workouts, zero done 📲
 4. Let me guess: you're starting again on Monday 📆
 5. Let me guess: your knees and your neighbors hate jumping workouts 🧹
+
+---
+
+## Рилс 6 — «Зал → видео → пицца → решение» (30 с, MAGI-2, 75 кр)
+
+Job: c046f9a5-d128-49bd-bb3e-df8d6f7ec71c
+
+| Время | Кадр | Текст на экране | Голос |
+|---|---|---|---|
+| 0–4 | Блондинка входит в зал, все оборачиваются, она сжимается | POV: first day at the gym | She walked into the gym and everyone was watching. |
+| 4–9 | Жмёт ногами руками, запутывается в тросе; вокруг хихикают | I have no idea what I'm doing | She had no idea how these machines work. |
+| 9–12 | Убегает, захлопывает дверь дома | | So she ran home. |
+| 12–17 | Видео на ноутбуке, падает на бёрпи, второе видео — теряет равновесие | Video #1… video #2… | Tried one video. Then another. Nothing worked. |
+| 17–21 | Диван, телефон, пицца, грустное лицо, часы крутятся | So… pizza 🍕 | So… pizza. Sound familiar? |
+| 21–27 | Таймер 20 мин, мост у стены, календарь в галочках, уверенная у зеркала | 20 min · your wall · 21 days | Twenty minutes a day, at her bedroom wall. In 7 days you'll feel it. In 21 days you'll see it. |
+| 27–30 | Улыбается, показывает вниз | Comment HOME → 3 days free | Stop scaring yourself. Start today. First 3 days free. Comment HOME. |
+
+Обещание смягчено: «через 7 дней почувствуешь, через 21 — увидишь» вместо «тело изменится за 20 дней». Программа 21 день, не 20.
+
+Описание:
+```
+POV: first day at the gym 🫣 → YouTube → pizza 🍕
+
+Sound familiar? It's not you. You just never had a plan that fits your life.
+
+✨ 20 minutes a day
+🧱 just your bedroom wall
+🤫 no jumping, no gym stares
+📅 in 7 days you'll feel it, in 21 you'll see it
+
+Stop scaring yourself. Start today.
+Comment HOME and I'll DM you the first 3 days free 💗
+
+#homeworkout #wallpilates #gymanxiety #workoutforwomen #beginnerworkout #athomeworkout
+```
