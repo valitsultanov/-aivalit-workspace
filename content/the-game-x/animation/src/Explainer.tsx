@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {C, Explainer as E, T, timeline} from './theme';
+import {C, Explainer as E, T, timeline, vo} from './theme';
 import {XHero} from './components/XHero';
 import {Prop, Ixia} from './components/Props';
 import {Scene} from './components/Scenes';
@@ -23,12 +23,15 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
   const tl = timeline(e);
   const progress = Math.min(1, f / tl.endFrom);
   const ticks = tl.lines.map((l) => l.from / tl.endFrom);
+  const voice = !!vo(e.id);
+  const bedVol = voice ? 0.13 : 0.32;
   return (
     <AbsoluteFill style={{backgroundColor: C.black}}>
       <style>{fontCss}</style>
       <Background accent={e.accent} />
-      <Audio src={sfx('bed')} loop volume={(fr) => 0.32 * interpolate(fr, [0, 20, tl.total - 40, tl.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Audio src={sfx('bed')} loop volume={(fr) => bedVol * interpolate(fr, [0, 20, tl.total - 40, tl.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
       <Sfx name="riser" vol={0.35} />
+      {voice && <Sequence from={T.hook} layout="none"><Audio src={staticFile(`vo/${e.id}.mp3`)} volume={1} /></Sequence>}
       <Sfx name="stamp" at={T.hook - 2} vol={0.7} />
       <Sequence durationInFrames={T.hook}>
         <Hook text={e.hook} />
@@ -47,7 +50,7 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
         const solo = isSolo(i) && !slam;
         return (
           <Sequence key={i} from={from} durationInFrames={dur}>
-            <Sfx name="whoosh" vol={0.35} />
+            <Sfx name="whoosh" vol={voice ? 0.18 : 0.35} />
             {i > 0 && /\?\s*["”]?$/.test(e.lines[i - 1].vo.trim()) && <Sfx name="ding" at={6} vol={0.45} />}
             {l.scene?.type === 'cross' && <Sfx name="stamp" at={16} vol={0.7} />}
             {l.scene && ['stat', 'steps', 'button'].includes(l.scene.type) && <Sfx name="pop" at={4} vol={0.5} />}

@@ -27,7 +27,17 @@ export type Explainer = {
 };
 export const lineFrames = (l: Line) =>
   Math.max(T.minLine, Math.round((l.vo.split(/\s+/).length / T.wps) * FPS) + T.pad);
+// Voiceover line timings (seconds) from tools/align.py; videos without VO fall back to word-rate timing.
+import VO from './vo-timing.json';
+export const vo = (id: string) => (VO as Record<string, {starts: number[]; end: number; dur: number}>)[id];
 export const timeline = (e: Explainer) => {
+  const v = vo(e.id);
+  if (v && v.starts.length === e.lines.length) {
+    const fr = v.starts.map((s) => T.hook + Math.round(s * FPS));
+    const endFrom = T.hook + Math.round((v.end + 0.7) * FPS);
+    const lines = fr.map((from, i) => ({from, dur: (i + 1 < fr.length ? fr[i + 1] : endFrom) - from}));
+    return {lines, endFrom, total: endFrom + T.end};
+  }
   let at = T.hook;
   const lines = e.lines.map((l) => {
     const d = lineFrames(l);
