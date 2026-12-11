@@ -1,0 +1,49 @@
+{
+ "whoosh": {
+  "apex_s": 0.12,
+  "len_s": 0.9
+ },
+ "whoosh2": {
+  "apex_s": 0.111,
+  "len_s": 0.574
+ },
+ "whoosh3": {
+  "apex_s": 0.12,
+  "len_s": 0.373
+ },
+ "riser": {
+  "apex_s": 1.157,
+  "len_s": 1.27
+ },
+ "impact": {
+  "apex_s": 0.074,
+  "len_s": 3.0
+ },
+ "hit_end": {
+  "apex_s": 0.022,
+  "len_s": 1.6
+ },
+ "stamp": {
+  "apex_s": 0.034,
+  "len_s": 0.393
+ },
+ "pop": {
+  "apex_s": 0.115,
+  "len_s": 0.287
+ },
+ "ding": {
+  "apex_s": 0.014,
+  "len_s": 1.588
+ },
+ "tick": {
+  "apex_s": 0.095,
+  "len_s": 0.25
+ },
+ "logo": {
+  "apex_s": 1.063,
+  "len_s": 2.6
+ },
+ "bed": {
+  "stop_s": 97.13
+ }
+}

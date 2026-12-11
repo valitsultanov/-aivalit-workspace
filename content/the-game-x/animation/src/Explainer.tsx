@@ -1,15 +1,20 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {C, Explainer as E, T, timeline, vo} from './theme';
+import {C, Explainer as E, FPS, T, timeline, vo} from './theme';
+import SYNC from './sfx-sync.json';
 import {XHero} from './components/XHero';
 import {Prop, Ixia} from './components/Props';
 import {Scene} from './components/Scenes';
 import {Background, BigWord, SlamWord, Caption, EndCard, Hook, LoopMark, TopBar, fontCss, pickWord} from './components/Chrome';
 
 const sfx = (n: string) => staticFile(`sfx/${n}.wav`);
-const Sfx: React.FC<{name: string; at?: number; vol?: number}> = ({name, at = 0, vol = 0.6}) => (
-  <Sequence from={at} durationInFrames={60} layout="none"><Audio src={sfx(name)} volume={vol} /></Sequence>
+const Sfx: React.FC<{name: string; at?: number; vol?: number; len?: number}> = ({name, at = 0, vol = 0.6, len = 60}) => (
+  <Sequence from={Math.max(0, at)} durationInFrames={len} layout="none"><Audio src={sfx(name)} volume={vol} /></Sequence>
 );
+// sync points measured in the real recordings by tools/sound_kit_real.py
+const apex = (n: keyof typeof SYNC) => Math.round(((SYNC[n] as {apex_s?: number}).apex_s ?? 0) * FPS);
+const MUSIC_STOP = Math.round(SYNC.bed.stop_s * FPS);
+const WHOOSH = ['whoosh', 'whoosh2', 'whoosh3'];
 
 const Stage: React.FC<{children: React.ReactNode; dur: number}> = ({children, dur}) => {
   const f = useCurrentFrame();
@@ -24,15 +29,17 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
   const progress = Math.min(1, f / tl.endFrom);
   const ticks = tl.lines.map((l) => l.from / tl.endFrom);
   const voice = !!vo(e.id);
-  const bedVol = voice ? 0.13 : 0.32;
+  // music sits ~13 dB under the voice, a little fuller in the hook; the track's own hard stop lands on the end card
+  const bedVol = (fr: number) => (voice ? interpolate(fr, [0, 8, T.hook - 2, T.hook + 10], [0, 0.3, 0.3, 0.16], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0.32);
+  const HIT = T.hook - 4;
   return (
     <AbsoluteFill style={{backgroundColor: C.black}}>
       <style>{fontCss}</style>
       <Background accent={e.accent} />
-      <Audio src={sfx('bed')} loop volume={(fr) => bedVol * interpolate(fr, [0, 20, tl.total - 40, tl.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
-      <Sfx name="riser" at={5} vol={1} />
+      <Audio src={sfx('bed')} trimBefore={Math.max(0, MUSIC_STOP - tl.endFrom)} volume={(fr) => bedVol(fr) * interpolate(fr, [tl.endFrom + 6, tl.endFrom + 20], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Sfx name="riser" at={Math.max(0, HIT - 3 - apex('riser'))} vol={0.8} />
       {voice && <Sequence from={T.hook} layout="none"><Audio src={staticFile(`vo/${e.id}.mp3`)} volume={1} /></Sequence>}
-      <Sfx name="impact" at={T.hook - 4} vol={1} />
+      <Sfx name="impact" at={HIT - apex('impact')} vol={1} len={100} />
       <Sequence durationInFrames={T.hook}>
         <Hook text={e.hook} />
         <div style={{position: 'absolute', left: 0, right: 0, top: 1180, display: 'flex', justifyContent: 'center'}}>
@@ -50,12 +57,12 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
         const solo = isSolo(i) && !slam;
         return (
           <Sequence key={i} from={from} durationInFrames={dur}>
-            <Sfx name="whoosh" vol={voice ? 0.18 : 0.35} />
-            {i > 0 && /\?\s*["”]?$/.test(e.lines[i - 1].vo.trim()) && <Sfx name="ding" at={6} vol={0.45} />}
-            {l.scene?.type === 'cross' && <Sfx name="stamp" at={16} vol={0.7} />}
-            {l.scene && ['stat', 'steps', 'button'].includes(l.scene.type) && <Sfx name="pop" at={4} vol={0.5} />}
-            {l.scene?.type === 'viewer' && <Sfx name="pop" at={0} vol={0.4} />}
-            {l.scene?.type === 'list' && l.scene.items?.map((_, k) => <Sfx key={k} name="tick" at={k * Math.max(8, Math.min(20, (dur - 20) / (l.scene?.items?.length ?? 1)))} vol={0.6} />)}
+            <Sfx name={WHOOSH[i % 3]} vol={voice ? 0.22 : 0.35} />
+            {i > 0 && /\?\s*["”]?$/.test(e.lines[i - 1].vo.trim()) && <Sfx name="ding" at={6 - apex('ding')} vol={0.4} />}
+            {l.scene?.type === 'cross' && <Sfx name="stamp" at={16 - apex('stamp')} vol={0.75} />}
+            {l.scene && ['stat', 'steps', 'button'].includes(l.scene.type) && <Sfx name="pop" at={4 - apex('pop')} vol={0.5} />}
+            {l.scene?.type === 'viewer' && <Sfx name="pop" at={2 - apex('pop')} vol={0.4} />}
+            {l.scene?.type === 'list' && l.scene.items?.map((_, k) => <Sfx key={k} name="tick" at={Math.round(k * Math.max(8, Math.min(20, (dur - 20) / (l.scene?.items?.length ?? 1)))) + 3 - apex('tick')} vol={0.55} />)}
             <Stage dur={dur}>
               {solo ? (
                 <>
@@ -81,9 +88,9 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
           </Sequence>
         );
       })}
+      <Sfx name="hit_end" at={tl.endFrom - apex('hit_end')} vol={0.6} len={95} />
       <Sequence from={tl.endFrom} durationInFrames={T.end}>
-        <Sfx name="impact" vol={0.7} />
-        <Sfx name="logo" at={6} vol={0.55} />
+        <Sfx name="logo" at={8} vol={0.5} len={85} />
         <EndCard cta={e.cta_text} comment={e.comment} />
       </Sequence>
       {f >= T.hook && f < tl.endFrom && <TopBar id={e.id} title={e.title} progress={progress} ticks={ticks} />}

@@ -9,7 +9,10 @@ for id in $ids; do [ -f "out/$id.mp4" ] && [ -z "${FORCE:-}" ] || todo="$todo $i
 if [ -n "$todo" ]; then
   node render.mjs $todo
   for id in $todo; do  # loudness for social feeds
-    ffmpeg -v error -y -i "out/$id.mp4" -c:v copy -af loudnorm=I=-16:TP=-1.5:LRA=11 -c:a aac -b:a 192k "out/$id.norm.mp4" && mv "out/$id.norm.mp4" "out/$id.mp4"
+    # two-pass linear loudnorm: measure, then apply one gain (keeps the mix's dynamics, hits the target)
+    m=$(ffmpeg -hide_banner -nostats -i "out/$id.mp4" -af loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
+    g() { echo "$m" | grep "\"$1\"" | sed 's/.*: "\(.*\)".*/\1/'; }
+    ffmpeg -v error -y -i "out/$id.mp4" -c:v copy -af "loudnorm=I=-15:TP=-1.5:LRA=11:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset):linear=true,aresample=48000" -c:a aac -b:a 192k "out/$id.norm.mp4" && mv "out/$id.norm.mp4" "out/$id.mp4"
   done
 fi
 mkdir -p out/sheets
