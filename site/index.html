@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Валит Султанов</title>
+<meta name="claude:search" content="Личный сайт эксперта: предприниматель и создатель цифровых продуктов, AI- и SaaS-сервисов и систем органического трафика. Страница рассказывает о подходе, четырёх направлениях работы, методе из девяти этапов, кейсах и способах связаться. Тёмные и тёплые светлые полосы, огромное узкое заглавное имя, оранжевый акцент и анимация пикселей, собирающихся в форму. Похоже на сайт-визитку креативного директора или портфолио консультанта.">
+<meta name="description" content="Валит Султанов — материализация потенциала. Создание AI- и SaaS-продуктов, систем органического трафика и новых направлений бизнеса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE    occasion: personal expert site, confident, intellectual, a little playful
+   IDEA     a creative director's studio sheet: raw scattered pixels condense into one finished form ("первый пиксель")
+   PICTURE  hero canvas where a cloud of loose pixels assembles into a solid block with one orange pixel; the Possibility Gap chart below
+   COLOUR   graphite #181716 and warm paper #F0EEE9 in alternating full bands, signal orange #FF5A1F as the only accent
+   TYPE     Fira Sans Extra Condensed 800 uppercase for the name and section heads + Golos Text for reading
+   LAYOUT   laptop: huge name across the top, text left + pixel canvas right, facts row under; phone: name, canvas, text, buttons */
+:root{color-scheme:light dark;--paper:light-dark(#F0EEE9,#1f1d1b);--ink:light-dark(#1B1A19,#EFECE6);--soft:light-dark(#5f5b56,#aaa49c);--line:light-dark(#d8d4cc,#3a3734);--card:light-dark(#E6E2DA,#272522);--dark:#181716;--dink:#F0EEE9;--dsoft:#a9a39a;--dline:#34312e;--acc:#FF5A1F;--acc2:light-dark(#d84310,#ff7a45)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.dk{background:var(--dark);color:var(--dink);--ink:var(--dink);--soft:var(--dsoft);--line:var(--dline);--card:#23211f}
+.hd{font-family:"Fira Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2.hd{font-size:clamp(40px,6.2vw,84px);margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:22px;line-height:1.2;margin:0 0 10px;font-weight:600}
+p{margin:0 0 14px;max-width:68ch}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.45}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 "Golos Text",sans-serif;text-decoration:none;border:1.5px solid currentColor;cursor:pointer;background:transparent;color:inherit;transition:background .2s,color .2s}
+.btn.pr{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.pr:hover{background:#e9470c;border-color:#e9470c}
+.btn:not(.pr):hover{background:var(--ink);color:var(--paper)}
+.dk .btn:not(.pr):hover{background:var(--dink);color:var(--dark)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;padding:0 max(5vw,16px);background:color-mix(in srgb,var(--dark) 92%,transparent);backdrop-filter:blur(10px);color:var(--dink)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font:800 24px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--acc)}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;padding:10px 12px;text-decoration:none;font-size:15px;color:var(--dsoft);border-radius:8px}
+.links a:hover{color:var(--dink)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
+@media(max-width:860px){.links{display:none}nav .btn{margin-left:auto}}
+/* hero */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.name{font-size:clamp(64px,15.5vw,236px);line-height:.82;letter-spacing:-.02em;white-space:nowrap}
+.name span{display:block}
+.name span:last-child{color:var(--acc)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(28px,3.5vw,48px);align-items:stretch}
+.hgrid .txt{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.tag{font:600 clamp(26px,2.8vw,40px)/1.05 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin:0 0 16px}
+.fig{position:relative;min-height:360px;border-radius:20px;overflow:hidden;background:#100f0e}
+.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+.figcap{position:absolute;left:18px;bottom:16px;right:18px;font-size:14px;color:var(--dsoft);display:flex;gap:10px;align-items:center}
+.figcap i{width:12px;height:12px;background:var(--acc);flex:none}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:1px;background:var(--dline);margin-top:clamp(32px,4vw,56px);border-top:1px solid var(--dline);border-bottom:1px solid var(--dline)}
+.facts div{background:var(--dark);padding:20px 20px 20px 0}
+.facts div+div{padding-left:20px}
+.facts b{display:block;font:800 clamp(34px,3.6vw,52px)/1 "Fira Sans Extra Condensed",sans-serif;white-space:nowrap}
+.facts span{font-size:15px;color:var(--dsoft)}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.hgrid .fig{order:-1;min-height:300px}.facts div,.facts div+div{padding:16px 0}}
+/* clients */
+.where{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:baseline}
+.where b{font:800 clamp(26px,3vw,40px)/1.1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.where small{font-size:15px;color:var(--soft)}
+/* pains / matcher */
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start}
+.reqs{display:flex;flex-direction:column;gap:8px}
+.reqs button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 18px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;font-size:17px;font-weight:500;transition:border-color .2s,background .2s}
+.reqs button::after{content:"→";color:var(--soft);flex:none}
+.reqs button:hover{border-color:var(--ink)}
+.reqs button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.reqs button[aria-pressed=true]::after{color:var(--acc)}
+.ans{position:sticky;top:88px;background:var(--dark);color:var(--dink);border-radius:20px;padding:clamp(24px,3vw,40px)}
+.ans .k{font-size:14px;color:var(--dsoft);margin:0 0 4px}
+.ans .v{font-size:19px;margin:0 0 22px}
+.ans .dir{font:800 clamp(34px,3.4vw,48px)/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;color:var(--acc);margin:0 0 22px}
+@media(max-width:760px){.mgrid{grid-template-columns:minmax(0,1fr)}.ans{position:static}}
+/* gap */
+.ggrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+#gap{min-height:380px;background:transparent;border-radius:0}
+#gap text{font:500 14px "Golos Text",sans-serif;paint-order:stroke;stroke:var(--dark);stroke-width:4px}
+.gaps{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.gaps li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.gaps b{font-weight:600}
+.gaps span{color:var(--soft)}
+.quote{font:800 clamp(36px,5vw,72px)/.95 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin:clamp(40px,5vw,72px) 0 0;max-width:22ch}
+.quote em{font-style:normal;color:var(--acc)}
+@media(max-width:860px){.ggrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.gaps li{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* about */
+.agrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.venn{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}
+.venn text{font:600 17px "Golos Text",sans-serif;fill:var(--ink)}
+.natures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.natures div{border-top:3px solid var(--ink);padding-top:12px}
+.natures div:first-child{border-color:var(--acc)}
+.natures p{font-size:15px;color:var(--soft);margin:0}
+.talents{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px);padding-top:24px;border-top:1px solid var(--line)}
+.talents b{display:block;font-size:17px;margin-bottom:6px}
+.talents p{font-size:15px;color:var(--soft);margin:0}
+@media(max-width:960px){.agrid{grid-template-columns:minmax(0,1fr)}.talents{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.natures,.talents{grid-template-columns:minmax(0,1fr)}}
+/* directions */
+.dirs{display:flex;flex-direction:column;gap:clamp(16px,2vw,24px)}
+.dir-c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,48px);background:var(--card);border-radius:24px;padding:clamp(22px,3.4vw,48px)}
+.dir-c .hd{font-size:clamp(40px,5vw,68px);margin-bottom:8px}
+.dir-c .sub{font-size:19px;font-weight:600;margin-bottom:14px}
+.dir-c.kit{background:var(--acc);color:#1a0d07;--soft:#4a2414;--line:#f08a5e}
+.dir-c.kit .btn.pr{background:#1a0d07;border-color:#1a0d07}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.cols h4{font-size:15px;color:var(--soft);font-weight:500;margin:0 0 8px}
+.cols ul,.cols ol{margin:0;padding-left:1.1em;font-size:16px}
+.cols li{margin-bottom:6px}
+.res{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:16px}
+.res b{font-weight:600}
+@media(max-width:900px){.dir-c{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.cols{grid-template-columns:minmax(0,1fr)}}
+/* method */
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px;counter-reset:s}
+.route li{position:relative;padding-top:34px;counter-increment:s}
+.route li::before{content:"";position:absolute;top:9px;left:0;right:-28px;height:4px;background:var(--dline)}
+.route li:nth-child(3n)::before{right:0}
+.route li::after{content:counter(s);position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:var(--dink);color:var(--dark);font:700 12px/22px "Golos Text",sans-serif;text-align:center}
+.route li.hot::after{background:var(--acc);color:#fff}
+.route h3{font-size:20px}
+.route p{font-size:15px;color:var(--dsoft);margin:0}
+.inv{margin-top:clamp(36px,4vw,56px);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font:600 clamp(22px,2.6vw,34px)/1.1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.inv i{font-style:normal;color:var(--acc)}
+@media(max-width:860px){.route{grid-template-columns:minmax(0,1fr);gap:0}.route li{padding:0 0 26px 40px}.route li::before{top:22px;bottom:0;left:9px;right:auto;width:4px;height:auto}.route li:nth-child(3n)::before{right:auto}.route li:last-child::before{display:none}}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.case{border:1.5px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.case.big{grid-column:span 2;background:var(--dark);color:var(--dink);--soft:var(--dsoft);border-color:var(--dark)}
+.case .who{font:800 34px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.case .role{font-size:15px;color:var(--acc2);font-weight:600}
+.case.big .role{color:var(--acc)}
+.case p{font-size:16px;margin:0}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:16px;margin:8px 0}
+.nums b{display:block;font:800 clamp(44px,5vw,72px)/1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc);white-space:nowrap}
+.nums span{font-size:14px;color:var(--dsoft)}
+.note{font-size:13px;color:var(--soft);margin-top:auto}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.mini div{background:var(--card);border-radius:16px;padding:20px}
+.mini b{display:block;font:800 30px/1.05 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin-bottom:6px}
+.mini p{font-size:15px;color:var(--soft);margin:0}
+@media(max-width:900px){.cases,.mini{grid-template-columns:minmax(0,1fr)}.case.big{grid-column:auto}}
+/* skills + principles */
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{padding:10px 18px;border:1.5px solid var(--line);border-radius:999px;font-size:16px;white-space:nowrap}
+.tags span.h{background:var(--acc);border-color:var(--acc);color:#fff}
+.prin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:clamp(40px,5vw,64px)}
+.prin div{padding:16px 0;border-top:1px solid var(--line)}
+.prin b{display:block;font-size:17px;margin-bottom:4px}
+.prin p{font-size:15px;color:var(--soft);margin:0}
+@media(max-width:860px){.prin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.prin{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-direction:column;gap:16px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps li i{font:800 30px/1 "Fira Sans Extra Condensed",sans-serif;font-style:normal;color:var(--acc)}
+.steps p{font-size:16px;color:var(--dsoft);margin:0}
+form{background:#23211f;border-radius:24px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:14px}
+label{font-size:14px;color:var(--dsoft);display:flex;flex-direction:column;gap:6px}
+input,textarea,select{font:16px "Golos Text",sans-serif;color:var(--dink);background:#181716;border:1.5px solid #46423e;border-radius:12px;padding:13px 14px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.ok{display:none;background:#181716;border:1.5px solid var(--acc);border-radius:12px;padding:14px;font-size:15px}
+.ok.on{display:block}
+.contacts{margin-top:28px;display:flex;flex-direction:column;gap:6px;font-size:17px}
+.contacts a{color:var(--acc);text-decoration:none;font-weight:600}
+@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--dline)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--dsoft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Основная навигация"><div class="in">
+  <a class="logo" href="#top">Валит <b>Султанов</b></a>
+  <div class="links">
+    <a href="#zapros">Запросы</a><a href="#podhod">Подход</a><a href="#napravleniya">Направления</a><a href="#metod">Метод</a><a href="#keisy">Кейсы</a><a href="#kontakty">Контакты</a>
+  </div>
+  <a class="btn pr" href="#kontakty">Обсудить проект</a>
+</div></nav>
+
+<header class="band dk hero" id="top"><div class="in">
+  <h1 class="hd name" aria-label="Валит Султанов"><span>Валит</span><span>Султанов</span></h1>
+  <div class="hgrid">
+    <div class="txt">
+      <div>
+        <p class="tag">Материализация потенциала</p>
+        <p class="lead">Предприниматель и создатель цифровых продуктов, медийных и технологических систем. Создаю AI- и SaaS-продукты, системы органического трафика и новые направления бизнеса — с нуля до первого работающего результата.</p>
+        <p class="soft">Видеть возможное. Создавать несуществующее. Превращать созданное в капитал.</p>
+      </div>
+      <div class="row">
+        <a class="btn pr" href="#kontakty">Обсудить проект</a>
+        <a class="btn" href="#zapros">Подобрать формат</a>
+      </div>
+    </div>
+    <div class="fig" id="pix" role="img" aria-label="Рассыпанные пиксели собираются в цельную форму с одним оранжевым пикселем">
+      <canvas></canvas>
+      <div class="figcap"><i></i>Первый пиксель — минимальный осязаемый фрагмент будущего продукта</div>
+    </div>
+  </div>
+  <div class="facts">
+    <div><b>40 млн</b><span>просмотров за 30 дней — BeautyDolls</span></div>
+    <div><b>78 тыс.</b><span>подписчиков Instagram — BeautyDolls</span></div>
+    <div><b>CEO</b><span>основатель Mobile.School</span></div>
+    <div><b>Skillbox</b><span>креативный директор, продакшен с нуля</span></div>
+  </div>
+</div></header>
+
+<section class="band" aria-label="Где представлен"><div class="in where">
+  <small>Опыт и представленность:</small>
+  <b>Skillbox</b><b>Mobile.School</b><b>Bang Bang Education</b><b>Phygital+</b><b>TIME CODE</b><b>BeautyDolls</b>
+  <small>Экспертный совет Национальной молодёжной кинопремии</small>
+</div></section>
+
+<section class="band" id="zapros" style="padding-top:0"><div class="in">
+  <h2 class="hd">Узнаёте свой запрос?</h2>
+  <div class="mgrid">
+    <div class="reqs" id="reqs"></div>
+    <div class="ans" aria-live="polite">
+      <p class="k">За запросом обычно стоит</p>
+      <p class="v" id="aNeed"></p>
+      <p class="k">С чего начать</p>
+      <p class="dir" id="aDir"></p>
+      <p class="k">Первый шаг</p>
+      <p class="v" id="aStep"></p>
+      <a class="btn pr" href="#kontakty" id="aBtn">Обсудить этот запрос</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band dk" id="gap-s"><div class="in">
+  <h2 class="hd">Possibility Gap — разрыв возможностей</h2>
+  <div class="ggrid">
+    <div class="fig" id="gap" role="img" aria-label="График: граница возможного растёт быстрее, чем бизнес её осваивает; между линиями — разрыв возможностей"><svg></svg></div>
+    <div>
+      <p class="lead">Технологии меняют границы возможного быстрее, чем люди меняют свои представления о них. То, что требовало больших команд и инвестиций, сегодня бывает доступно при совсем другой конфигурации ресурсов.</p>
+      <p class="soft">Внутри этого разрыва — новые продукты, способы монетизации экспертности, модели привлечения внимания и идеи, которые раньше упирались в технологии. Я помогаю находить их и осваивать на практике. Разрывы бывают семи видов:</p>
+      <ul class="gaps" id="gaps"></ul>
+    </div>
+  </div>
+  <p class="quote">Вчерашнее невозможное <em>имеет срок годности.</em></p>
+</div></section>
+
+<section class="band" id="podhod"><div class="in">
+  <h2 class="hd">Художник, технолог, предприниматель</h2>
+  <div class="agrid">
+    <svg class="venn" viewBox="0 0 520 470" aria-label="Три пересекающиеся природы экспертности">
+      <circle cx="185" cy="170" r="150" fill="#FF5A1F" fill-opacity=".85" style="mix-blend-mode:multiply"/>
+      <circle cx="335" cy="170" r="150" fill="var(--ink)" fill-opacity=".14"/>
+      <circle cx="260" cy="300" r="150" fill="var(--ink)" fill-opacity=".26"/>
+      <text x="120" y="130" text-anchor="middle">Художник</text>
+      <text x="400" y="130" text-anchor="middle">Технолог</text>
+      <text x="260" y="400" text-anchor="middle">Предприниматель</text>
+      <rect x="244" y="196" width="32" height="32" fill="#FF5A1F" stroke="var(--paper)" stroke-width="3"/>
+    </svg>
+    <div>
+      <p class="lead">Я работаю с задачами, где решение ещё предстоит найти или изобрести: есть замысел, но нет пути; есть ресурсы, но не видно всех способов их применить; появилась технология, но её ценность для бизнеса не определена.</p>
+      <p class="soft">Воображение позволяет увидеть возможность, технологии — придать ей форму, предпринимательство — проверить её ценность. Моя специализация — создание с нуля: от идеи к концепции, от концепции к первому пикселю, от первого пикселя к продукту.</p>
+      <div class="natures">
+        <div><h3>Художник</h3><p>Видит возможную реальность раньше, чем она обретает форму: образы, смыслы, эмоциональный опыт.</p></div>
+        <div><h3>Технолог</h3><p>Соединяет инструменты и находит осуществимый способ воплотить замысел.</p></div>
+        <div><h3>Предприниматель</h3><p>Ищет экономическую ценность и превращает созданное в активы.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="talents" id="talents"></div>
+</div></section>
+
+<section class="band" id="napravleniya" style="padding-top:0"><div class="in">
+  <h2 class="hd">Как со мной можно работать</h2>
+  <div class="dirs" id="dirs"></div>
+</div></section>
+
+<section class="band dk" id="metod"><div class="in">
+  <h2 class="hd">Метод материализации потенциала</h2>
+  <p class="lead" style="margin-bottom:clamp(32px,4vw,56px)">Девять этапов, через которые проходит любой проект — от первого разговора до нового горизонта. Глубина взаимодействия растёт по мере доверия и готовности.</p>
+  <ol class="route" id="route"></ol>
+  <div class="inv"><span>Обнаружить</span><i>→</i><span>Спроектировать</span><i>→</i><span>Материализовать</span><i>→</i><span>Проверить</span><i>→</i><span>Освоить</span><i>→</i><span>Развить</span></div>
+</div></section>
+
+<section class="band" id="keisy"><div class="in">
+  <h2 class="hd">Кейсы и опыт</h2>
+  <div class="cases">
+    <article class="case big">
+      <div class="who">BeautyDolls</div>
+      <div class="role">Собственный проект на пересечении AI, медиа и цифровых продуктов</div>
+      <p>Кейс соединения ДНК контента, генеративных технологий, накопления внимания и продуктового развития: медийная система, которая сама формирует аудиторию для следующих продуктов.</p>
+      <div class="nums">
+        <div><b>40 млн</b><span>просмотров за 30 дней</span></div>
+        <div><b>1 млн</b><span>лайков за 30 дней</span></div>
+        <div><b>78 тыс.</b><span>подписчиков Instagram</span></div>
+      </div>
+      <p class="note">Публично заявленные показатели проекта.</p>
+    </article>
+    <article class="case">
+      <div class="who">Skillbox</div>
+      <div class="role">Креативный директор</div>
+      <p>Построение продакшена с нуля: производственные системы, творческие процессы и команды для комплексных задач.</p>
+    </article>
+    <article class="case">
+      <div class="who">Mobile.School</div>
+      <div class="role">Основатель и CEO</div>
+      <p>Образовательный проект, где соединились профессиональная экспертность, технологические изменения, образование и предпринимательство.</p>
+    </article>
+    <article class="case">
+      <div class="who">Кино и искусство</div>
+      <div class="role">Фотография, кино, креативное руководство</div>
+      <p>Опыт создания образов, эстетики и эмоционального опыта. Эксперт Национальной молодёжной кинопремии, преподавание в Bang Bang Education, Phygital+, TIME CODE.</p>
+    </article>
+    <article class="case">
+      <div class="who">AI-внедрение</div>
+      <div class="role">Личное ведение команд и экспертов</div>
+      <p>Настройка AI-систем под задачи бизнеса, обучение команд и оптимизация процессов продакшена.</p>
+    </article>
+  </div>
+  <div class="mini">
+    <div><b>3 дня</b><p>до продающих визуалов с нуля — у участников интенсива, через обучение и шаблонный AI-пайплайн.</p></div>
+    <div><b>2 сессии</b><p>до готового мультфильма с нуля — для креативных специалистов без технической базы.</p></div>
+    <div><b>1 млн+ ₽</b><p>экономии на процессах продакшена после внедрения AI и пересборки пайплайна.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+  <h2 class="hd">В чём я разбираюсь</h2>
+  <div class="tags" id="tags"></div>
+  <div class="prin" id="prin"></div>
+</div></section>
+
+<section class="band dk" id="kontakty"><div class="in">
+  <div class="cgrid">
+    <div>
+      <h2 class="hd" style="font-size:clamp(38px,4.6vw,64px)">Какую часть потенциала вы ещё не материализовали?</h2>
+      <p class="lead">Вы уже многое создали. Давайте посмотрим, что ещё может стать возможным на основе того, чем вы обладаете сегодня.</p>
+      <ol class="steps">
+        <li><i>1</i><div><h3>Резонанс</h3><p>Короткий разговор: ваш запрос, амбиции и готовность к новому. Понимаем, есть ли общий интерес.</p></div></li>
+        <li><i>2</i><div><h3>Погружение</h3><p>Изучаю ресурсы, экспертность, аудиторию и ранее нереализованные идеи.</p></div></li>
+        <li><i>3</i><div><h3>Меню возможностей</h3><p>Несколько перспективных сценариев — выбираете тот, что совпадает с интересами и ресурсами.</p></div></li>
+      </ol>
+      <div class="contacts">
+        <span class="soft">Написать напрямую:</span>
+        <a href="https://t.me/aivalit_assistent" target="_blank" rel="noopener">Telegram: @aivalit_assistent</a>
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <h3 style="font-size:24px">Расскажите о задаче</h3>
+      <label for="fn">Имя<input id="fn" name="name" autocomplete="name" required></label>
+      <label for="fc">Как с вами связаться<input id="fc" name="contact" placeholder="Telegram или телефон" required></label>
+      <label for="fd">Направление<select id="fd" name="dir"></select></label>
+      <label for="fm">Коротко о задаче или замысле<textarea id="fm" name="msg"></textarea></label>
+      <button class="btn pr" type="submit">Подготовить заявку</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</div></section>
+
+<footer class="band dk" style="padding-block:28px"><div class="in">
+  <span>© Валит Султанов. Материализация потенциала</span>
+  <span>Создание AI- и SaaS-продуктов, систем органического трафика и новых направлений бизнеса</span>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const DIRS=[
+ {id:"dna",name:"ДНК контента",sub:"Системы органического трафика",
+  text:"В каждом бизнесе есть потенциал внимания: уникальность продукта, знания, особенности аудитории, эмоциональные триггеры. Исследую эти элементы, нахожу сильные сочетания и превращаю их в воспроизводимые контентные форматы.",
+  fit:["Нужен собственный источник внимания","Хотите снизить зависимость от платного трафика","Ищете масштабируемые форматы","Нужен рост узнаваемости и аудитории"],
+  steps:["Исследование продукта и аудитории","Обнаружение ДНК: смыслы, мотивы, триггеры","Первые форматы","Тестирование реакции","Систематизация модели"],
+  res:"индивидуальная контентная архитектура, проверенные гипотезы, креативные форматы, первые материалы и система дальнейшего производства."},
+ {id:"saas",name:"AI & SaaS",sub:"Создание цифровых продуктов",
+  text:"Экспертность может работать внутри технологии. Переношу профессиональные компетенции и опыт бизнеса в цифровые инструменты, которые дают пользователю конкретный результат.",
+  fit:["Хотите новый технологический продукт","Нужно масштабировать экспертность","Есть аудитория, которой нужен сервис","Ищете новое направление и модель монетизации"],
+  steps:["Исследование компетенций и рынка","Продуктовая гипотеза","Пользовательский сценарий","Первый работающий прототип","Проверка спроса и разработка"],
+  res:"цифровой продукт, который воспроизводит часть профессиональной компетенции или решает конкретную задачу рынка."},
+ {id:"cons",name:"Стратегический консалтинг",sub:"Исследование новых возможностей бизнеса",
+  text:"Когда ресурсов много, а ясности, как создать новое, мало. Исследую контекст, компетенции, технологии, рынок и ваши амбиции — и нахожу перспективные направления с условиями их реализации.",
+  fit:["Хотите применить AI, но не понимаете где","Есть капитал и идеи — что создавать дальше?","Хотите вернуться к отложенным замыслам","Нужно монетизировать накопленную экспертность"],
+  steps:["Погружение в контекст","Карта возможностей","Продуктовые гипотезы","Оценка перспектив и ограничений","Концепция и дорожная карта"],
+  res:"карта возможностей, структурированные гипотезы, концепция решения и дорожная карта реализации."},
+ {id:"kit",name:"KIT — большая игра",sub:"Индивидуальное созидательное партнёрство",
+  text:"Для замыслов, которые выходят за рамки стандартных услуг. Здесь я выступаю соавтором, изобретателем, креативным архитектором, технологическим или предпринимательским партнёром.",
+  fit:["Масштабный проект без готового решения","Нужен партнёр со взаимодополняющими компетенциями","Предпринимательство для вас — большая игра"],
+  steps:["Знакомство и общий интерес","Совместное исследование","Роли, формат и экономическая модель — индивидуально"],
+  res:"новый проект, для которого ещё не существовало готового решения."}
+];
+const REQ=[
+ ["Хочу использовать AI в бизнесе","Понять, какие возможности открылись именно для вашей компании","cons","Диагностика: где AI даст эффект, а где не стоит тратить время и деньги"],
+ ["Хочу создать новый продукт","Найти перспективную конфигурацию ресурсов и спроса","saas","Продуктовая гипотеза и первый прототип, который можно потрогать"],
+ ["Хочу монетизировать экспертность","Превратить накопленные знания в масштабируемый актив","saas","Разбор компетенций: что из них может стать цифровым сервисом"],
+ ["Хочу системный органический трафик","Создать собственный источник внимания рынка","dna","Исследование продукта и аудитории, поиск ДНК контента"],
+ ["У меня есть капитал и идеи","Определить, что имеет смысл создавать дальше","cons","Меню возможностей: несколько сценариев под ваши ресурсы"],
+ ["Хочу реализовать сложный замысел","Найти способ сделать его практически осуществимым","kit","Разговор о замысле и пороге осуществимости"],
+ ["Ищу партнёра для нового проекта","Соединить взаимодополняющие компетенции и ресурсы","kit","Знакомство и поиск общего созидательного интереса"]
+];
+const GAPS=[["Cognitive","Ещё не знаете о существовании возможности"],["Imagination","Знаете о технологии, но не видите, как её применить"],["Economic","Оцениваете решение по устаревшей экономике"],["Competence","Не хватает нужных компетенций"],["Execution","Понимаете возможность, но не можете реализовать"],["Organizational","Структура мешает осваивать новое"],["Generative","Результаты не превращаются в следующие возможности"]];
+const TAL=[["Системное видение","Целое за разрозненными элементами и скрытые связи"],["Созидательное воображение","Решение, которого ещё не существует"],["Режиссура опыта","Вовлечь в новую реальность и провести через неё"],["Технологическое воплощение","Из замысла — в прототип, продукт, систему"],["Запуск развития","Импульс и структура для самостоятельного роста"]];
+const STEPS=[["Резонанс","Ваш запрос, амбиции и готовность к новому. Доверие и общий интерес."],["Проявление потенциала","Ресурсы, экспертность, аудитория, ограничения и нереализованные идеи."],["Меню возможностей","Несколько сценариев на выбор — под ваши интересы и ресурсы."],["Архитектура решения","Концепция, опыт пользователя, инструменты и последовательность."],["Первый пиксель","Минимальный осязаемый фрагмент будущего продукта."],["Углубление и интеграция","Развитие решения по обратной связи и освоение новой реальности."],["Рыночное зеркало","Проверка на реальных пользователях: внимание, использование, готовность платить."],["Автономизация","Система работает без постоянного участия создателя."],["Новый горизонт","Возможности, которые открыл результат, и следующий цикл."]];
+const TAGS=[["AI-продукты",1],["SaaS",1],["Органический трафик",1],["Нейросети",0],["Креативное руководство",0],["Продакшен с нуля",0],["Контент и медиа",0],["Продуктовые гипотезы",0],["Прототипирование",0],["Монетизация экспертности",0],["Образование",0],["Кино и фотография",0],["Визуальный язык",0],["Предпринимательство",0],["Стратегия",0]];
+const PRIN=[["Глубина внутри, простота снаружи","Сложность исследования ведёт к ясному решению."],["Контекст прежде технологии","Инструмент выбирается под задачу, а не наоборот."],["Ранняя материализация","Первый осязаемый результат быстрее проверяет направление."],["Компрессия пути","Опыт и инструменты сокращают лишние действия."],["Рыночная проверка","Ценность гипотезы — в реальном поведении аудитории."],["Автономность","Созданное работает без зависимости от создателя."]];
+
+$("#gaps").innerHTML=GAPS.map(g=>`<li><b>${g[0]} Gap</b><span>${g[1]}</span></li>`).join("");
+$("#talents").innerHTML=TAL.map(t=>`<div><b>${t[0]}</b><p>${t[1]}</p></div>`).join("");
+$("#route").innerHTML=STEPS.map((s,i)=>`<li${i===4?' class="hot"':''}><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join("");
+$("#tags").innerHTML=TAGS.map(t=>`<span${t[1]?' class="h"':''}>${t[0]}</span>`).join("");
+$("#prin").innerHTML=PRIN.map(p=>`<div><b>${p[0]}</b><p>${p[1]}</p></div>`).join("");
+$("#dirs").innerHTML=DIRS.map(d=>`<article class="dir-c${d.id==="kit"?" kit":""}" id="d-${d.id}">
+ <div><h3 class="hd">${d.name}</h3><p class="sub">${d.sub}</p><p>${d.text}</p><a class="btn pr" href="#kontakty" data-dir="${d.id}">Обсудить проект</a></div>
+ <div><div class="cols"><div><h4>Подходит, если</h4><ul>${d.fit.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>Как всё устроено</h4><ol>${d.steps.map(x=>`<li>${x}</li>`).join("")}</ol></div></div>
+ <p class="res"><b>Результат:</b> ${d.res}</p></div></article>`).join("");
+$("#fd").innerHTML=DIRS.map(d=>`<option value="${d.id}">${d.name}</option>`).join("")+`<option value="x">Пока не знаю — нужна консультация</option>`;
+
+let cur=0;
+const reqs=$("#reqs");
+reqs.innerHTML=REQ.map((r,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}">${r[0]}</button>`).join("");
+const show=i=>{cur=i;const r=REQ[i],d=DIRS.find(x=>x.id===r[2]);
+ reqs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
+ $("#aNeed").textContent=r[1];$("#aDir").textContent=d.name;$("#aStep").textContent=r[3];};
+reqs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});
+show(0);
+document.addEventListener("click",e=>{const a=e.target.closest("[data-dir]");if(a)$("#fd").value=a.dataset.dir});
+$("#aBtn").addEventListener("click",()=>{$("#fd").value=REQ[cur][2];if(!$("#fm").value)$("#fm").value=REQ[cur][0]+". "});
+
+$("#f").addEventListener("submit",async e=>{e.preventDefault();
+ const n=$("#fn").value.trim(),c=$("#fc").value.trim(),ok=$("#ok");
+ if(!n||!c){ok.textContent="Укажите имя и контакт — так я смогу ответить.";ok.classList.add("on");return}
+ const txt=`Здравствуйте, Валит! Меня зовут ${n}.\nНаправление: ${$("#fd").selectedOptions[0].text}\nЗадача: ${$("#fm").value.trim()||"—"}\nКонтакт: ${c}`;
+ let copied=false;try{await navigator.clipboard.writeText(txt);copied=true}catch(_){}
+ ok.innerHTML=(copied?"Текст заявки скопирован. ":"Скопируйте текст заявки ниже. ")+`Отправьте его в <a href="https://t.me/aivalit_assistent" target="_blank" rel="noopener" style="color:var(--acc)">Telegram</a>.<pre style="white-space:pre-wrap;margin:10px 0 0;font:14px/1.5 'Golos Text',sans-serif">${esc(txt)}</pre>`;
+ ok.classList.add("on");});
+
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* hero: pixels assembling */
+const box=$("#pix"),cv=box.querySelector("canvas"),cx=cv.getContext("2d");
+let P=[],W=0,H=0,t0=performance.now();
+const rnd=(()=>{let s=7;return()=>(s=s*16807%2147483647)/2147483647})();
+const build=()=>{const r=window.devicePixelRatio||1;W=box.clientWidth;H=box.clientHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);
+ const n=9,cs=Math.min(W,H)*.075,g=cs*1.12,ox=W/2-n*g/2,oy=H*.44-n*g/2;P=[];
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){const skip=(x+y>14)||(x===8&&y<2)||(y===0&&x>6);if(skip)continue;
+  P.push({tx:ox+x*g,ty:oy+y*g,sx:rnd()*W,sy:rnd()*(H-40),s:cs,d:rnd()*.35,hot:x===6&&y===2})}};
+const ease=t=>t<.5?4*t*t*t:1-((-2*t+2)**3)/2;
+const draw=now=>{cx.clearRect(0,0,W,H);
+ cx.fillStyle="rgba(240,238,233,.07)";for(let x=12;x<W;x+=24)for(let y=12;y<H;y+=24)cx.fillRect(x,y,2,2);
+ const T=8000,ph=still?.5:((now-t0)%T)/T;
+ let k=ph<.45?ph/.45:ph<.8?1:1-(ph-.8)/.2;
+ for(const p of P){const q=ease(Math.max(0,Math.min(1,(k-p.d*(1-k))/(1-p.d*.5))));
+  const x=p.sx+(p.tx-p.sx)*q,y=p.sy+(p.ty-p.sy)*q,s=p.s*(.35+.65*q);
+  cx.fillStyle=p.hot?"#FF5A1F":`rgba(240,238,233,${.35+.65*q})`;cx.fillRect(x,y,s,s)}
+ if(!still)requestAnimationFrame(draw)};
+const roP=new ResizeObserver(()=>{build();if(still)draw(0)});roP.observe(box);
+if(!still)requestAnimationFrame(draw);
+
+/* gap chart */
+const gb=$("#gap"),gs=gb.querySelector("svg");
+const gapDraw=()=>{const w=gb.clientWidth,h=gb.clientHeight,m={l:8,r:8,t:28,b:34},iw=w-m.l-m.r,ih=h-m.t-m.b,N=40;
+ const X=i=>m.l+iw*i/N,Y=v=>m.t+ih*(1-v);
+ const top=[],bot=[];for(let i=0;i<=N;i++){const t=i/N;top.push([X(i),Y(.06+.88*t**1.9)]);bot.push([X(i),Y(.05+.36*t**1.25)])}
+ const L=a=>a.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("");
+ const area=L(top)+bot.slice().reverse().map(p=>"L"+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("")+"Z";
+ const mx=Math.round(N*.8),gy=(top[mx][1]+bot[mx][1])/2,sm=w<520;
+ gs.innerHTML=`<path d="${area}" fill="#FF5A1F" fill-opacity=".22"/>
+ <line x1="${m.l}" x2="${w-m.r}" y1="${h-m.b}" y2="${h-m.b}" stroke="#4a4642"/>
+ <path d="${L(top)}" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linecap="round"/>
+ <path d="${L(bot)}" fill="none" stroke="#F0EEE9" stroke-width="4" stroke-linecap="round"/>
+ <text x="${top[N][0]-4}" y="${top[N][1]-12}" text-anchor="end" fill="#FF5A1F">Что уже возможно</text>
+ <text x="${bot[N][0]-4}" y="${bot[N][1]+34}" text-anchor="end" fill="#F0EEE9">Что освоил бизнес</text>
+ <text x="${top[mx][0]-(sm?60:90)}" y="${gy+5}" text-anchor="middle" fill="#F0EEE9" style="font-weight:700;font-size:${sm?15:18}px">Разрыв возможностей</text>
+ <text x="${m.l}" y="${h-10}" fill="#a9a39a">${sm?"вчера":"несколько лет назад"}</text>
+ <text x="${w-m.r}" y="${h-10}" text-anchor="end" fill="#a9a39a">сегодня</text>`};
+const roG=new ResizeObserver(gapDraw);roG.observe(gb);
+}
+</script>
+</body>
+</html>
