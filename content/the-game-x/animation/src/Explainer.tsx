@@ -30,9 +30,9 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
       <style>{fontCss}</style>
       <Background accent={e.accent} />
       <Audio src={sfx('bed')} loop volume={(fr) => bedVol * interpolate(fr, [0, 20, tl.total - 40, tl.total], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
-      <Sfx name="riser" vol={0.35} />
+      <Sfx name="riser" at={5} vol={1} />
       {voice && <Sequence from={T.hook} layout="none"><Audio src={staticFile(`vo/${e.id}.mp3`)} volume={1} /></Sequence>}
-      <Sfx name="stamp" at={T.hook - 2} vol={0.7} />
+      <Sfx name="impact" at={T.hook - 4} vol={1} />
       <Sequence durationInFrames={T.hook}>
         <Hook text={e.hook} />
         <div style={{position: 'absolute', left: 0, right: 0, top: 1180, display: 'flex', justifyContent: 'center'}}>
@@ -82,8 +82,8 @@ export const Explainer: React.FC<{e: E}> = ({e}) => {
         );
       })}
       <Sequence from={tl.endFrom} durationInFrames={T.end}>
-        <Sfx name="stamp" vol={0.8} />
-        <Sfx name="ding" at={18} vol={0.5} />
+        <Sfx name="impact" vol={0.7} />
+        <Sfx name="logo" at={6} vol={0.55} />
         <EndCard cta={e.cta_text} comment={e.comment} />
       </Sequence>
       {f >= T.hook && f < tl.endFrom && <TopBar id={e.id} title={e.title} progress={progress} ticks={ticks} />}

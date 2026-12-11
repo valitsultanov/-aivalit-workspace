@@ -39,3 +39,12 @@ github.com/AgriciDaniel/claude-shorts и github.com/browser-use/video-use (MIT).
 - [ ] кодовое слово написано как Claude;
 - [ ] все ссылки открываются;
 - [ ] перед публикацией человек руками проверяет текст, визуал и смысл.
+
+## Sound: earshot + real-sound + foley (installed 2026-12-11)
+- `.claude/skills/earshot` — earshot's own skill: make 922 sounds from words (no network), measure, listen (listen extra).
+- `.claude/skills/real-sound` — "Real SFX": real licensed recordings for code-made films, cue list → mix → QA → credits.
+- `.claude/skills/foley` (ekcheungAI/foley-skill) — CC0 sounds from Openverse, placed on the frame, checked with earshot.
+- earshot is installed in a venv: `~/.venvs/earshot/bin/earshot` (`pip install -e "<clone>[measure,images,mcp]"` from github.com/Leonxlnx/earshot).
+  The listening commands (timeline, sheet, critique, rank) need the `listen` extra: torch + models from huggingface.co (host not allowed in this environment yet).
+- Network hosts added for this: `api.openverse.org`, `cdn.freesound.org` (Openverse anonymous limit ≈ 20 req/min).
+- THE GAME X kit: `content/the-game-x/animation/tools/sound_kit.py` builds `public/sfx/*.wav` from `audio_src/earshot/*.wav`.
