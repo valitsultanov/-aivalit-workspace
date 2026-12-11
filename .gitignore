@@ -21,3 +21,7 @@ archive/tmp/
 # Local state
 .pi/
 models/*.bin
+
+# API keys for skills (video-use, resemble, etc.)
+**/.env
+**/.env.*
