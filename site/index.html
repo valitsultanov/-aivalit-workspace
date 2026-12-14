@@ -17,7 +17,7 @@
    COLOUR   graphite #181716 and warm paper #F0EEE9 in full bands, signal orange #FF5A1F as the only accent
    TYPE     Fira Sans Extra Condensed 800 uppercase for heads and numbers + Golos Text for reading
    LAYOUT   laptop: huge name, text left + canvas right, facts row; phone: name, canvas, text, buttons */
-:root{color-scheme:light;--paper:light-dark(#F0EEE9,#1f1d1b);--ink:light-dark(#1B1A19,#EFECE6);--soft:light-dark(#5f5b56,#aaa49c);--line:light-dark(#d8d4cc,#3a3734);--card:light-dark(#E6E2DA,#272522);--dark:#181716;--dink:#F0EEE9;--dsoft:#a9a39a;--dline:#34312e;--acc:#FF5A1F;--acc2:light-dark(#d84310,#ff7a45)}
+:root{color-scheme:light;--paper:#F0EEE9;--ink:#1B1A19;--soft:#5f5b56;--line:#d8d4cc;--card:#E6E2DA;--dark:#181716;--dink:#F0EEE9;--dsoft:#a9a39a;--dline:#34312e;--acc:#FF5A1F;--acc2:#d84310}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -309,7 +309,12 @@ nav{background:rgba(24,23,22,.55)!important;-webkit-backdrop-filter:blur(24px) s
 #zapros::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(34% 50% at 88% 30%,rgba(255,90,31,.22),transparent 70%),radial-gradient(30% 40% at 10% 100%,rgba(255,90,31,.10),transparent 70%)}
 #kontakty::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(36% 50% at 85% 40%,rgba(255,90,31,.16),transparent 70%),radial-gradient(26% 36% at 55% 100%,rgba(255,150,90,.14),transparent 70%)}
 form.glass{background:linear-gradient(135deg,rgba(255,255,255,.74),rgba(255,255,255,.46))}
-form.glass input,form.glass textarea,form.glass select{background:rgba(255,255,255,.7);border-color:rgba(27,26,25,.12)}
+form.glass input,form.glass textarea,form.glass select{background:#fff;border-color:rgba(27,26,25,.14);color:#1B1A19;-webkit-text-fill-color:#1B1A19;caret-color:#FF5A1F;opacity:1;-webkit-appearance:none;appearance:none}
+form.glass select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231B1A19' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:38px}
+form.glass ::placeholder{color:#8a857e;-webkit-text-fill-color:#8a857e;opacity:1}
+form.glass label{color:#5f5b56}
+form.glass input:-webkit-autofill{-webkit-box-shadow:0 0 0 40px #fff inset;-webkit-text-fill-color:#1B1A19}
+#f button[disabled]{opacity:.7}
 form.glass input:focus,form.glass textarea:focus,form.glass select:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
 .hp-f{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 .ok.err{border-color:#c23d0c}
@@ -687,15 +692,16 @@ $("#f").addEventListener("submit",async e=>{e.preventDefault();
  btn.disabled=true;const bt=btn.textContent;btn.textContent="Отправляю…";
  const body=`Имя: ${n}\nКонтакт: ${c}\nИнтересует: ${dir}\nЗадача: ${m||"—"}`;
  try{
-  const r=await fetch(`https://formsubmit.co/ajax/${MAIL}`,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+  const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),12000);
+  const r=await fetch(`https://formsubmit.co/ajax/${MAIL}`,{method:"POST",signal:ctl.signal,headers:{"Content-Type":"application/json","Accept":"application/json"},
    body:JSON.stringify({name:n,contact:c,direction:dir,message:m||"—",_subject:`Заявка с сайта: ${dir}`,_template:"table",_captcha:"false"})});
-  const d=await r.json().catch(()=>({}));
+  clearTimeout(tm);const d=await r.json().catch(()=>({}));
   if(!r.ok||String(d.success)!=="true")throw new Error(d.message||r.status);
   ok.innerHTML="Спасибо! Заявка отправлена — отвечу в течение дня.";ok.classList.add("on");f.reset();
  }catch(_){
   const mt=`mailto:${MAIL}?subject=${encodeURIComponent("Заявка с сайта: "+dir)}&body=${encodeURIComponent(body)}`;
   ok.innerHTML=`Не получилось отправить автоматически. Напишите мне в <a href="${TG}" target="_blank" rel="noopener" style="color:var(--acc2)">Telegram</a> или <a href="${mt}" style="color:var(--acc2)">на почту</a> — текст заявки уже подставлен.`;ok.classList.add("on","err");
- }finally{btn.disabled=false;btn.textContent=bt}});
+ }finally{btn.disabled=false;btn.textContent=bt;ok.scrollIntoView({block:"nearest",behavior:"smooth"})}});
 
 /* ---------- hero: cinematic entrance + living portrait ---------- */
 {
