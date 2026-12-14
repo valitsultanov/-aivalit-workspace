@@ -1,5 +1,6 @@
 # "One second before" safety reel builder.
 # Usage: python3 danger_build.py spec.json
+# segs may carry "vid" (one clip: plays, then freezes + flash + boom) or "vids" (fast montage).
 # spec: {"out":..., "word":"SAFE", "bed":drone.mp3, "riser":..., "boom":...,
 #        "segs":[{"img":..., "voice":..., "kind":"hook|mistake|end", "label":..., "title":..., "fix":...}]}
 import json, subprocess, sys, os
@@ -65,7 +66,7 @@ for i, sg in enumerate(S["segs"]):
     elif kind == "mistake":
         ev.append(f"Dialogue: 1,{ts(0)},{ts(d)},Label,,0,0,0,,{esc(sg['label'])}")
         ev.append(f"Dialogue: 1,{ts(0.15)},{ts(d)},Title,,0,0,0,,{{\\fad(120,0)}}{esc(sg['title'])}")
-        ev.append(f"Dialogue: 1,{ts(max(0.8, d-2.3))},{ts(d)},Fix,,0,0,0,,{{\\fad(150,0)}}{esc(sg['fix'])}")
+        ev.append(f"Dialogue: 1,{ts(max(0.8, d-sg.get('fix_len',2.3)))},{ts(d)},Fix,,0,0,0,,{{\\fad(150,0)}}{esc(sg['fix'])}")
     else:
         ev.append(f"Dialogue: 1,{ts(0)},{ts(max(0.5,d-3.2))},Title,,0,0,0,,{{\\fad(150,150)}}{esc(sg['title'])}")
         t0 = max(0.5, d - 3.2)
@@ -77,19 +78,47 @@ for i, sg in enumerate(S["segs"]):
     ass = os.path.join(TMP, f"s{i}.ass"); open(ass, "w").write(HEAD + "\n".join(ev) + "\n")
     out = os.path.join(TMP, f"s{i}.mp4")
     flash = ",fade=t=in:st=0:d=0.12:color=white" if kind == "mistake" else ""
-    vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},{zp}{grade}{flash},"
-          f"ass={ass}:fontsdir={FONTS},format=yuv420p")
+    vids = sg.get("vids") or ([sg["vid"]] if sg.get("vid") else [])
+    tf = None
+    if vids:
+        # real motion: play the clip(s), then freeze on the tense frame with a flash + boom
+        flash = ""
+        if len(vids) > 1:  # montage: fast cuts, last part of each clip
+            cut = d / len(vids)
+            chain = "".join(f"[{k}:v]trim=start={max(0,dur(x)/2-cut/2):.3f}:duration={cut:.3f},setpts=PTS-STARTPTS,"
+                            f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1[m{k}];"
+                            for k, x in enumerate(vids))
+            src = chain + "".join(f"[m{k}]" for k in range(len(vids))) + f"concat=n={len(vids)}:v=1:a=0[raw];[raw]"
+        else:
+            tf = min(dur(vids[0]) - 0.1, max(1.5, d - sg.get("fix_len", 2.3)))
+            if kind == "end": tf = min(dur(vids[0]) - 0.1, d)
+            src = (f"[0:v]trim=0:{tf:.3f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=increase,"
+                   f"crop={W}:{H},fps={FPS},setsar=1,tpad=stop_mode=clone:stop_duration={d:.3f}[raw];[raw]")
+            if kind == "mistake":
+                # punch-in zoom on freeze + white flash
+                flash = (f",scale=w='{W}*(1+0.08*gte(t,{tf:.3f}))':h='{H}*(1+0.08*gte(t,{tf:.3f}))':eval=frame,crop={W}:{H},"
+                         f"drawbox=x=0:y=0:w={W}:h={H}:color=white@0.85:t=fill:enable='between(t,{tf:.3f},{tf+0.1:.3f})'")
+        vf = f"{grade.lstrip(',') or 'null'}{flash},ass={ass}:fontsdir={FONTS},format=yuv420p"
+        vf_full = src + vf
+    else:
+        vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},{zp}{grade}{flash},"
+              f"ass={ass}:fontsdir={FONTS},format=yuv420p")
+        vf_full = f"[0:v]{vf}"
     # audio: voice (delayed a bit on mistakes so the boom lands first) + boom on mistakes + riser on hook
-    vdelay = 250 if kind == "mistake" else 0
-    inputs = ["-loop","1","-framerate",str(FPS),"-t",f"{d:.3f}","-i",sg["img"],"-i",v]
-    af = f"[1:a]aresample=48000,adelay={vdelay}|{vdelay},apad,atrim=0:{d:.3f}[va]"
+    vdelay = 250 if (kind == "mistake" and not vids) else 0
+    if vids: inputs = sum((["-i", x] for x in vids), [])
+    else: inputs = ["-loop","1","-framerate",str(FPS),"-t",f"{d:.3f}","-i",sg["img"]]
+    nv = len(vids) or 1
+    inputs += ["-i", v]
+    af = f"[{nv}:a]aresample=48000,adelay={vdelay}|{vdelay},apad,atrim=0:{d:.3f}[va]"
     mix = ["[va]"]
     if kind == "mistake":
-        inputs += ["-i", S["boom"]]; af += f";[2:a]aresample=48000,volume=0.9,atrim=0:{d:.3f}[bm]"; mix.append("[bm]")
+        bd = int((tf or 0) * 1000)
+        inputs += ["-i", S["boom"]]; af += f";[{nv+1}:a]aresample=48000,volume=0.9,adelay={bd}|{bd},apad,atrim=0:{d:.3f}[bm]"; mix.append("[bm]")
     if kind == "hook":
-        inputs += ["-i", S["riser"]]; af += f";[2:a]aresample=48000,volume=0.8,apad,atrim=0:{d:.3f}[rs]"; mix.append("[rs]")
+        inputs += ["-i", S["riser"]]; af += f";[{nv+1}:a]aresample=48000,volume=0.8,apad,atrim=0:{d:.3f}[rs]"; mix.append("[rs]")
     af += f";{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first[a]"
-    run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",f"[0:v]{vf}[v];{af}","-map","[v]","-map","[a]",
+    run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",f"{vf_full}[v];{af}","-map","[v]","-map","[a]",
          "-t",f"{d:.3f}","-c:v","libx264","-crf","18","-preset","fast","-r",str(FPS),"-c:a","aac","-ar","48000","-ac","2",out])
     parts.append(out)
 
