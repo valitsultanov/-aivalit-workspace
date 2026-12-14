@@ -102,23 +102,68 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
 .filters button:hover{border-color:var(--ink)}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filters button[aria-pressed=true] i{color:var(--acc)}
-.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.case{border:1.5px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--paper)}
-.case.big{grid-column:span 2;background:var(--dark);color:var(--dink);--soft:var(--dsoft);border-color:var(--dark)}
-.case .cat{font-size:14px;color:var(--acc2);font-weight:600}
-.case.big .cat{color:var(--acc)}
-.case .who{font:800 32px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
-.case dl{margin:0;display:grid;gap:8px;font-size:16px}
-.case dt{font-size:14px;color:var(--soft)}
-.case dd{margin:0}
-.case .num{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
-.case.big .num{border-color:var(--dline)}
-.case .num b{font:800 clamp(38px,4vw,56px)/1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc);white-space:nowrap}
-.case .num span{font-size:14px;color:var(--soft)}
-.case[hidden]{display:none}
-.note{font-size:13px;color:var(--soft);margin-top:18px}
-@media(max-width:960px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.cases{grid-template-columns:minmax(0,1fr)}.case.big{grid-column:auto}}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 24px;margin-bottom:8px}
+.shead h2.hd{margin-bottom:0}
+.arrows{display:flex;gap:10px;align-items:center}
+.arrows .pos{font-size:15px;color:var(--soft);min-width:4.5em;text-align:right;font-variant-numeric:tabular-nums}
+.rb{all:unset;box-sizing:border-box;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;cursor:pointer;font-size:22px;line-height:1}
+.rb:hover:not(:disabled){background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rb:disabled{opacity:.35;cursor:default}
+.rb:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;margin:0 -2px;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline:3px solid var(--acc);outline-offset:4px;border-radius:12px}
+.cc{all:unset;box-sizing:border-box;flex:0 0 clamp(260px,30.5%,380px);scroll-snap-align:start;cursor:pointer;display:flex;flex-direction:column;gap:12px}
+.cc:focus-visible .cv{outline:3px solid var(--acc);outline-offset:3px}
+.cv{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;padding:22px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s ease}
+.cc:hover .cv{transform:translateY(-4px)}
+.cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cv.has-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 35%,rgba(0,0,0,0) 50%,rgba(0,0,0,.75))}
+.cv>*{position:relative;z-index:1}
+.cv .ct{font-size:14px;font-weight:600;display:flex;justify-content:space-between;gap:10px;align-items:start}
+.cv .ct i{width:16px;height:16px;background:var(--acc);flex:none}
+.cv .bn{font:800 clamp(52px,6vw,84px)/.9 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.cv .bs{font-size:15px;margin-top:6px;opacity:.8}
+.k-content{background:#FF5A1F;color:#1a0d07}.k-content .ct i{background:#1a0d07}
+.k-ai{background:#181716;color:#F0EEE9}.k-ai .bn{color:#FF5A1F}
+.k-edu{background:#E3DED4;color:#1B1A19}.k-edu .bn{color:#d84310}
+.k-prod{background:#2E2A27;color:#F0EEE9}
+.cv.has-img{color:#fff}.cv.has-img .bn{color:#fff}
+.cc .t{font:800 28px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.cc .sh{font-size:16px;color:var(--soft);margin:0}
+.cc .more{font-size:15px;font-weight:600;color:var(--acc2)}
+.bar{height:3px;background:var(--line);border-radius:3px;margin-top:18px;overflow:hidden}
+.bar i{display:block;height:100%;width:20%;background:var(--acc);border-radius:3px;transition:margin-left .2s,width .2s}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+dialog{border:0;padding:0;width:min(1040px,calc(100% - 24px));height:min(720px,calc(100dvh - 24px));max-height:calc(100dvh - 24px);border-radius:24px;background:var(--paper);color:var(--ink);overflow:hidden}
+dialog::backdrop{background:rgba(10,9,8,.72);backdrop-filter:blur(4px)}
+.dl{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);height:100%}
+.dl .gal{position:relative;background:#100f0e;min-height:320px;overflow:hidden}
+.gal .ct i{display:none}
+.gal .bn{font-size:clamp(48px,6vw,88px)}
+.gal .gt{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal .gt::-webkit-scrollbar{display:none}
+.gal .gt>*{flex:0 0 100%;scroll-snap-align:start}
+.gal .gt img{width:100%;height:100%;object-fit:cover;display:block}
+.gal .cv{border-radius:0;aspect-ratio:auto;height:100%;min-height:320px}
+.gal .gb{position:absolute;bottom:14px;right:14px;display:flex;gap:8px}
+.gal .gb .rb{width:44px;height:44px;background:rgba(0,0,0,.55);color:#fff;border-color:transparent}
+.dl .tx{overflow-y:auto;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:16px}
+.tx .ttl{font-size:clamp(40px,4.6vw,64px)}
+.tx .cat{font-size:14px;font-weight:600;color:var(--acc2)}
+.tx .res{display:flex;flex-wrap:wrap;gap:10px 28px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tx .res b{display:block;font:800 clamp(36px,4vw,52px)/1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc2);white-space:nowrap}
+.tx .res span{font-size:14px;color:var(--soft)}
+.tx h4{font-size:14px;color:var(--soft);font-weight:500;margin:0 0 4px}
+.tx p{margin:0;font-size:16px}
+.tx .row{margin-top:4px}
+.tx .nav{display:flex;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.tx .nav button{all:unset;cursor:pointer;color:var(--soft);padding:8px 0}
+.tx .nav button:hover{color:var(--ink)}
+.tx .nav button:focus-visible{outline:3px solid var(--acc)}
+.x{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px;background:rgba(0,0,0,.55);color:#fff;border-color:transparent}
+@media(max-width:760px){.cc{flex-basis:78%}.dl{grid-template-columns:minmax(0,1fr);overflow-y:auto}.dl .gal{height:min(56vh,440px)}.dl .tx{overflow:visible}dialog{width:100%;max-height:100dvh;height:100dvh;max-width:none;border-radius:0;margin:0}.dl{height:100%;display:block;overflow-y:auto}}
+@media(prefers-reduced-motion:reduce){.cv{transition:none}.cc:hover .cv{transform:none}}
 .steps4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
 .steps4 li{counter-increment:s;border-top:4px solid var(--dline);padding-top:16px}
 .steps4 li:first-child{border-color:var(--acc)}
@@ -218,11 +263,20 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
 </div></section>
 
 <section class="band" id="keisy"><div class="in">
-  <h2 class="hd">Кейсы</h2>
+  <div class="shead"><h2 class="hd">Кейсы</h2>
+    <div class="arrows"><span class="pos" id="pos"></span><button class="rb" type="button" id="prev" aria-label="Предыдущие кейсы">←</button><button class="rb" type="button" id="next" aria-label="Следующие кейсы">→</button></div>
+  </div>
+  <p class="soft" style="margin-bottom:20px">Листайте и нажмите на кейс, чтобы открыть подробности.</p>
   <div class="filters" id="filters" role="group" aria-label="Категории кейсов"></div>
-  <div class="cases" id="cases"></div>
-  <p class="note">Цифры — из моих проектов и публичных показателей. Подробности, скриншоты и ссылки по каждому кейсу покажу на созвоне.</p>
+  <div class="track" id="track" tabindex="0" aria-label="Кейсы, листаются по горизонтали"></div>
+  <div class="bar" aria-hidden="true"><i id="barI"></i></div>
+  <p class="note">Цифры — из моих проектов и публичных показателей. Больше материалов по каждому кейсу покажу на созвоне.</p>
 </div></section>
+
+<dialog id="dlg" aria-labelledby="dTitle"><div class="dl">
+  <div class="gal" id="dGal"></div>
+  <div class="tx" id="dTx"></div>
+</div><button class="rb x" type="button" id="dClose" aria-label="Закрыть">✕</button></dialog>
 
 <section class="band dk" id="kak"><div class="in">
   <h2 class="hd">Как работаем</h2>
@@ -265,6 +319,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const TG="https://t.me/aivalitgolovanebolit";
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SVC=[
  {id:"content",name:"Контент, который набирает охваты",for:"Для бизнеса и экспертов, которым нужны просмотры, подписчики и клиенты без постоянной оплаты рекламы.",
@@ -290,19 +345,54 @@ const REQ=[
 ];
 const CATS=[["all","Все"],["content","Контент и охваты"],["ai","AI и продукты"],["edu","Обучение команд"],["prod","Продакшен"]];
 const CASES=[
- {c:"content",big:1,who:"BeautyDolls",task:"Проверить, может ли AI-контент без съёмок и актёров собрать большую аудиторию.",did:"Придумал формат коротких комедийных роликов с куклами-героинями, полностью сделанных нейросетями: сценарий, раскадровка, анимация.",num:[["40 млн","просмотров за 30 дней"],["1 млн","лайков за 30 дней"],["78 тыс.","подписчиков в Instagram"]]},
- {c:"content",who:"ОНФ в TikTok",task:"Сделать социальный контент, который смотрят, а не пролистывают.",did:"Разработал подачу и форматы социальных роликов для TikTok.",num:[["50 млн+","просмотров"]]},
- {c:"ai",who:"Haier",task:"Рекламный контент для бренда.",did:"Создал цифрового AI-аватара и продал его в рекламу Haier.",num:[["AI-аватар","в рекламе бренда"]]},
- {c:"prod",big:1,who:"Skillbox",task:"Запустить видеопродакшен для онлайн-курсов с нуля.",did:"Как креативный директор с 2014 года собрал команду продакшена и формат видеоуроков, который стал самым популярным в онлайн-образовании.",num:[["с нуля","вся команда продакшена"]]},
- {c:"prod",who:"Эксперты и звёзды",task:"Упаковать экспертов в видео и курсы.",did:"Продюсировал Глеба Архангельского, Рубена Варданяна и других. Построил десятки продакшенов: сериалы, клипы, курсы.",num:[["десятки","продакшенов"]]},
- {c:"prod",who:"Оптимизация продакшена",task:"Снизить расходы компании на производство контента.",did:"Внедрил нейросети в процессы и пересобрал пайплайн.",num:[["1 млн+ ₽","экономии на процессах"]]},
- {c:"edu",who:"Insight People",task:"Прокачать блогеров продюсерского центра Газпром-Медиа.",did:"Обучал блогеров созданию контента и работе с аудиторией.",num:[["топ-блогеры","продюсерского центра"]]},
- {c:"edu",who:"Banana Express",task:"Научить новичков делать коммерческий визуал на нейросетях.",did:"Интенсив: визуал для маркетинга, инфографика, карточки товаров. Обучение и готовый шаблонный AI-пайплайн.",num:[["3 дня","до продающих визуалов с нуля"]]},
- {c:"edu",who:"Мультфильм с нуля",task:"Креативные специалисты без технической базы хотели сделать анимацию.",did:"Две структурированные сессии и подбор инструментов под задачу.",num:[["2 сессии","до готового мультфильма"]]},
- {c:"edu",who:"Корпоративное обучение",task:"Повысить квалификацию руководителей и специалистов.",did:"Программы для Skillbox, Нетологии, Ultimate Education: топ-менеджеры, руководители университетов, дизайнеры, SMM, маркетологи.",num:[["сотни","обученных экспертов"]]},
- {c:"edu",who:"Phygital+",task:"Объяснить сложные AI-инструменты для видео простым языком.",did:"Записал авторские уроки по генерации и редактированию видео нейросетями.",num:[["уроки","по AI-видео"]]},
- {c:"ai",who:"AiValit",task:"Отвечать новичкам и вести их к первому результату без моего участия.",did:"Собрал AI-ассистента в Telegram: онбординг, уроки, подбор формата под запрос.",num:[["24/7","ассистент в Telegram"]]},
- {c:"ai",who:"Mobile.School",task:"Студия мобильного и AI-контента.",did:"Основал и руковожу: контент, обучение и AI-продакшен для экспертов и брендов.",num:[["основатель","и CEO"]]}
+ {id:"beautydolls",c:"content",who:"BeautyDolls",sh:"Сериал с куклами, полностью сделанный нейросетями",num:["40 млн","просмотров за 30 дней"],
+  task:"Проверить, может ли AI-контент без съёмок, актёров и студии собрать большую аудиторию.",
+  did:"Придумал формат и героинь, написал сценарии и раскадровки, собрал картинки и анимацию на нейросетях.",
+  more:"Героини — fashion-куклы в миниатюрной розово-белой студии. Каждый ролик — короткая комедийная история про уход за волосами: «Спасение повреждённых волос», «Осветление корней» и другие. Ролик длится 30–40 секунд, вертикальный формат 9:16: 12–13 кадров и 7–8 анимационных блоков.",
+  res:[["40 млн","просмотров за 30 дней"],["1 млн","лайков за 30 дней"],["78 тыс.","подписчиков в Instagram"]],img:[]},
+ {id:"onf",c:"content",who:"ОНФ в TikTok",sh:"Социальный контент, который смотрят",num:["50 млн+","просмотров"],
+  task:"Сделать социальный контент, который смотрят, а не пролистывают.",did:"Разработал подачу и форматы социальных роликов для TikTok-аккаунта ОНФ.",
+  res:[["50 млн+","просмотров"]],img:[]},
+ {id:"haier",c:"ai",who:"Haier",sh:"Цифровой AI-аватар для рекламы бренда",num:["AI-аватар","в рекламе бренда"],
+  task:"Рекламный контент для бренда бытовой техники.",did:"Создал цифрового AI-аватара и продал его в рекламу Haier.",
+  res:[["AI-аватар","в рекламе Haier"]],img:[]},
+ {id:"skillbox",c:"prod",who:"Skillbox",sh:"Видеопродакшен онлайн-курсов с нуля",num:["с 2014","креативный директор"],
+  task:"Запустить видеопродакшен для онлайн-курсов с нуля.",
+  did:"Как креативный директор собрал с нуля всю команду продакшена и формат видео для онлайн-практик и курсов.",
+  more:"Этот формат стал самым популярным видеоформатом онлайн-курсов. На нём выросло производство десятков программ.",
+  res:[["с нуля","вся команда продакшена"],["с 2014","креативный директор"]],link:["https://skillbox.ru","Сайт Skillbox"],img:[]},
+ {id:"experts",c:"prod",who:"Эксперты и звёзды",sh:"Продюсирование и продакшен для экспертов",num:["десятки","продакшенов"],
+  task:"Упаковать известных экспертов в видео и онлайн-курсы.",
+  did:"Продюсировал Глеба Архангельского, Рубена Варданяна и других экспертов. Построил десятки продакшенов: сериалы, клипы, онлайн-курсы.",
+  res:[["десятки","продакшенов"]],img:[]},
+ {id:"economy",c:"prod",who:"Оптимизация продакшена",sh:"Нейросети вместо лишних расходов",num:["1 млн+ ₽","экономии"],
+  task:"Снизить расходы компании на производство контента.",did:"Внедрил нейросети в процессы и пересобрал производственный пайплайн.",
+  res:[["1 млн+ ₽","экономии на процессах"]],img:[]},
+ {id:"insight",c:"edu",who:"Insight People",sh:"Обучение блогеров Газпром-Медиа",num:["топ","блогеры"],
+  task:"Прокачать блогеров продюсерского центра Insight People (Газпром-Медиа).",did:"Обучал блогеров созданию контента и работе с аудиторией.",
+  res:[["топ-блогеры","продюсерского центра"]],img:[]},
+ {id:"banana",c:"edu",who:"Banana Express",sh:"Интенсив: коммерческий визуал на нейросетях",num:["3 дня","до продающих визуалов"],
+  task:"Научить новичков делать коммерческий визуал на нейросетях.",
+  did:"Собрал интенсив и готовый шаблонный AI-пайплайн: визуал для маркетинга, инфографика, карточки товаров.",
+  more:"День 1 — «Визуальный шторм»: реклама, которая останавливает скролл, фотореализм, коммерческая иллюстрация. День 3 — монетизация: как упаковать и продать SMM-пакеты, нейрофотосессии и контент-планы.",
+  res:[["3 дня","до продающих визуалов с нуля"]],img:[]},
+ {id:"cartoon",c:"edu",who:"Мультфильм с нуля",sh:"Анимация без технической базы",num:["2 сессии","до мультфильма"],
+  task:"Креативные специалисты без технической базы хотели сделать анимацию.",did:"Провёл две структурированные сессии и подобрал инструменты под задачу.",
+  res:[["2 сессии","до готового мультфильма"]],img:[]},
+ {id:"corporate",c:"edu",who:"Корпоративное обучение",sh:"Программы для руководителей и специалистов",num:["сотни","обученных экспертов"],
+  task:"Повысить квалификацию руководителей и специалистов.",
+  did:"Разрабатывал и вёл программы для Skillbox, Нетологии и Ultimate Education: топ-менеджеры, руководители университетов, дизайнеры, SMM-специалисты, маркетологи.",
+  res:[["сотни","обученных экспертов"]],img:[]},
+ {id:"phygital",c:"edu",who:"Phygital+",sh:"Авторские уроки по AI-видео",num:["уроки","по AI-видео"],
+  task:"Объяснить сложные AI-инструменты для видео простым языком.",did:"Записал авторские уроки по генерации и редактированию видео нейросетями.",
+  more:"Среди тем — редактирование видео в Runway Aleph, Kling Omni и Gemini Omni, удаление фона из видео.",
+  res:[["уроки","по генерации и редактированию видео"]],link:["https://phygital.plus","Платформа Phygital+"],img:[]},
+ {id:"aivalit",c:"ai",who:"AiValit",sh:"AI-ассистент в Telegram",num:["24/7","ассистент"],
+  task:"Отвечать новичкам и вести их к первому результату без моего участия.",did:"Собрал AI-ассистента в Telegram: онбординг, уроки, подбор формата под запрос.",
+  res:[["24/7","на связи в Telegram"]],link:["https://t.me/aivalit_assistent","Открыть бота"],img:[]},
+ {id:"mobileschool",c:"ai",who:"Mobile.School",sh:"Студия мобильного и AI-контента",num:["CEO","и основатель"],
+  task:"Студия мобильного и AI-контента.",did:"Основал и руковожу: контент, обучение и AI-продакшен для экспертов и брендов.",
+  res:[["основатель","и CEO"]],img:[]}
 ];
 
 $("#svc").innerHTML=SVC.map(s=>`<article class="s${s.hot?" hot":""}"><h3 class="hd">${s.name}</h3><p class="for">${s.for}</p><ul>${s.list.map(x=>`<li>${x}</li>`).join("")}</ul><p class="get"><b>Что получите:</b> ${s.get}</p><div class="row"><a class="btn pr" href="#kontakty" data-dir="${s.id}">Обсудить</a></div></article>`).join("");
@@ -310,11 +400,42 @@ $("#fd").innerHTML=SVC.map(s=>`<option value="${s.id}">${s.name}</option>`).join
 
 const cnt=k=>k==="all"?CASES.length:CASES.filter(x=>x.c===k).length;
 const label=k=>CATS.find(x=>x[0]===k)[1];
+const cover=(x,first)=>{const im=x.img&&x.img[0];return `<div class="cv k-${x.c}${im?" has-img":""}">${im?`<img src="${esc(im)}" alt="" loading="lazy">`:""}<div class="ct"><span>${label(x.c)}</span><i></i></div><div><div class="bn">${x.num[0]}</div><div class="bs">${x.num[1]}</div></div></div>`};
+let list=CASES.slice(),open=-1;
+const track=$("#track");
 $("#filters").innerHTML=CATS.map((c,i)=>`<button type="button" data-k="${c[0]}" aria-pressed="${i===0}">${c[1]} <i>${cnt(c[0])}</i></button>`).join("");
-$("#cases").innerHTML=CASES.map(x=>`<article class="case${x.big?" big":""}" data-c="${x.c}"><div class="cat">${label(x.c)}</div><div class="who">${x.who}</div><dl><div><dt>Задача</dt><dd>${x.task}</dd></div><div><dt>Что сделал</dt><dd>${x.did}</dd></div></dl><div class="num">${x.num.map(n=>`<div><b>${n[0]}</b> <span>${n[1]}</span></div>`).join("")}</div></article>`).join("");
+const render=()=>{track.innerHTML=list.map((x,i)=>`<button type="button" class="cc" data-i="${i}" aria-label="${x.who}: открыть кейс">${cover(x)}<span class="t">${x.who}</span><span class="sh">${x.sh}</span><span class="more">Подробнее →</span></button>`).join("");track.scrollLeft=0;upd()};
+const step=()=>{const c=track.querySelector(".cc");return c?c.getBoundingClientRect().width+16:300};
+const upd=()=>{const max=track.scrollWidth-track.clientWidth,per=Math.max(1,Math.round(track.clientWidth/step())),first=Math.min(list.length,Math.round(track.scrollLeft/step())+1),last=Math.min(list.length,first+per-1);
+ $("#pos").textContent=list.length?`${first===last?first:first+"–"+last} из ${list.length}`:"";
+ $("#prev").disabled=track.scrollLeft<4;$("#next").disabled=track.scrollLeft>max-4;
+ const w=Math.min(100,track.clientWidth/track.scrollWidth*100);$("#barI").style.width=w+"%";$("#barI").style.marginLeft=(max>0?track.scrollLeft/max*(100-w):0)+"%"};
+const go=d=>track.scrollBy({left:d*step()*Math.max(1,Math.floor(track.clientWidth/step())),behavior:still?"auto":"smooth"});
+$("#prev").addEventListener("click",()=>go(-1));$("#next").addEventListener("click",()=>go(1));
+track.addEventListener("scroll",upd,{passive:true});
+track.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(1)}if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}});
+const roT=new ResizeObserver(upd);roT.observe(track);
 $("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;
  $("#filters").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
- document.querySelectorAll(".case").forEach(c=>{c.hidden=!(k==="all"||c.dataset.c===k);c.classList.toggle("big",k==="all"&&CASES[[...c.parentNode.children].indexOf(c)].big===1)});});
+ list=k==="all"?CASES.slice():CASES.filter(x=>x.c===k);render()});
+const dlg=$("#dlg");
+const show1=i=>{open=i;const x=list[i];
+ const imgs=x.img||[];
+ $("#dGal").innerHTML=imgs.length?`<div class="gt" id="gt">${imgs.map(u=>`<img src="${esc(u)}" alt="${x.who}">`).join("")}</div>${imgs.length>1?`<div class="gb"><button class="rb" type="button" data-g="-1" aria-label="Предыдущее фото">←</button><button class="rb" type="button" data-g="1" aria-label="Следующее фото">→</button></div>`:""}`:`<div class="cv k-${x.c}"><div class="ct"><span>${label(x.c)}</span></div><div><div class="bn">${x.who}</div><div class="bs">${x.sh}</div></div></div>`;
+ $("#dTx").innerHTML=`<div class="cat">${label(x.c)}</div><h3 class="hd ttl" id="dTitle">${x.who}</h3>
+ <div class="res">${x.res.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div>
+ <div><h4>Задача</h4><p>${x.task}</p></div><div><h4>Что сделал</h4><p>${x.did}</p></div>${x.more?`<div><h4>Подробнее</h4><p>${x.more}</p></div>`:""}
+ <div class="row">${x.link?`<a class="btn" href="${esc(x.link[0])}" target="_blank" rel="noopener">${x.link[1]} ↗</a>`:""}<a class="btn pr" href="#kontakty" id="dCta">Хочу похожий результат</a></div>
+ <div class="nav"><button type="button" data-n="-1">← ${list[(i-1+list.length)%list.length].who}</button><button type="button" data-n="1">${list[(i+1)%list.length].who} →</button></div>`;
+ $("#dTx").scrollTop=0;};
+track.addEventListener("click",e=>{const c=e.target.closest(".cc");if(!c)return;show1(+c.dataset.i);if(!dlg.open){try{dlg.showModal()}catch(_){dlg.setAttribute("open","")}}});
+$("#dClose").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg){dlg.close();return}
+ const n=e.target.closest("[data-n]");if(n){show1((open+(+n.dataset.n)+list.length)%list.length);return}
+ const g=e.target.closest("[data-g]");if(g){const gt=$("#gt");gt.scrollBy({left:(+g.dataset.g)*gt.clientWidth,behavior:still?"auto":"smooth"});return}
+ if(e.target.closest("#dCta")){$("#fm").value=`Видел кейс «${list[open].who}», хочу похожий результат. `;dlg.close()}});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight"&&!e.target.closest("input,textarea"))show1((open+1)%list.length);if(e.key==="ArrowLeft"&&!e.target.closest("input,textarea"))show1((open-1+list.length)%list.length)});
+render();
 
 let cur=0;const reqs=$("#reqs");
 reqs.innerHTML=REQ.map((r,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}">${r[0]}</button>`).join("");
@@ -332,7 +453,6 @@ $("#f").addEventListener("submit",async e=>{e.preventDefault();
  ok.innerHTML=(copied?"Сообщение скопировано. ":"Скопируйте сообщение ниже. ")+`Отправьте его мне в <a href="${TG}" target="_blank" rel="noopener" style="color:var(--acc2)">Telegram</a>.<pre style="white-space:pre-wrap;margin:10px 0 0;font:14px/1.5 'Golos Text',sans-serif">${esc(txt)}</pre>`;
  ok.classList.add("on");});
 
-const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const box=$("#pix"),cv=box.querySelector("canvas"),cx=cv.getContext("2d");
 let P=[],W=0,H=0;const t0=performance.now();
 const rnd=(()=>{let s=7;return()=>(s=s*16807%2147483647)/2147483647})();
