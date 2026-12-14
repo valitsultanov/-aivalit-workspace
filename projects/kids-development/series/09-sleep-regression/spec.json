@@ -1,0 +1,128 @@
+{
+ "out": "sleep-regression.mp4",
+ "music": "m9.mp3",
+ "music_vol": 0.5,
+ "segments": [
+  {
+   "src": "c91.mp4",
+   "dur": 4.8,
+   "audio": 0.7
+  },
+  {
+   "src": "c92.mp4",
+   "start": 0,
+   "dur": 5.1,
+   "layout": "box",
+   "y": 240,
+   "flash": true
+  },
+  {
+   "src": "c93.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c94.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c95.mp4",
+   "dur": 4.0,
+   "audio": 0.6
+  },
+  {
+   "src": "i95.png",
+   "dur": 3.0,
+   "zoom": {
+    "to": 1.1,
+    "x": 0.5,
+    "y": 0.45
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.15,
+   "t1": 4.7,
+   "style": "Big",
+   "text": "Slept great…\nthen month *4* hit?"
+  },
+  {
+   "t0": 4.9,
+   "t1": 7.4,
+   "style": "Bot",
+   "text": "The brain switches to\n*adult-like* sleep cycles"
+  },
+  {
+   "t0": 7.5,
+   "t1": 9.8,
+   "style": "Bot",
+   "text": "More light sleep =\nmore *wake-ups* between cycles"
+  },
+  {
+   "t0": 10.0,
+   "t1": 13.9,
+   "style": "Top",
+   "text": "Same short *routine*\nevery night"
+  },
+  {
+   "t0": 14.1,
+   "t1": 17.9,
+   "style": "Top",
+   "text": "Down *drowsy*\nbut awake"
+  },
+  {
+   "t0": 18.1,
+   "t1": 21.9,
+   "style": "Top",
+   "text": "It's progress,\nnot a *step back*"
+  },
+  {
+   "t0": 22.1,
+   "t1": 24.9,
+   "style": "Top",
+   "text": "Usually eases in\na few *weeks*"
+  },
+  {
+   "t0": 22.1,
+   "t1": 24.9,
+   "style": "CTA",
+   "text": "The 0–6 month guide → link in bio"
+  },
+  {
+   "t0": 18.1,
+   "t1": 24.9,
+   "style": "Note",
+   "text": "Always on the back, in an empty crib.\nEvery baby is different."
+  }
+ ],
+ "hud": [
+  {
+   "t0": 4.8,
+   "t1": 9.9,
+   "kicker": "01 · SLEEP CYCLES",
+   "title": "A brain upgrade",
+   "x": 60,
+   "y": 70
+  }
+ ],
+ "callouts": [
+  {
+   "t0": 5.2,
+   "t1": 9.9,
+   "x": 540,
+   "y": 960,
+   "lx": 300,
+   "ly": 1560,
+   "label": "DEEP SLEEP"
+  },
+  {
+   "t0": 6.0,
+   "t1": 9.9,
+   "x": 337,
+   "y": 757,
+   "lx": 800,
+   "ly": 500,
+   "label": "LIGHT SLEEP"
+  }
+ ]
+}

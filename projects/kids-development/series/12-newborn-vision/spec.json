@@ -1,0 +1,128 @@
+{
+ "out": "vision.mp4",
+ "music": "m12.mp3",
+ "music_vol": 0.5,
+ "segments": [
+  {
+   "src": "c121.mp4",
+   "dur": 4.8,
+   "audio": 0.7
+  },
+  {
+   "src": "c122.mp4",
+   "start": 0,
+   "dur": 5.1,
+   "layout": "box",
+   "y": 240,
+   "flash": true
+  },
+  {
+   "src": "c123.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c124.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c125.mp4",
+   "dur": 4.0,
+   "audio": 0.6
+  },
+  {
+   "src": "i125.png",
+   "dur": 3.0,
+   "zoom": {
+    "to": 1.1,
+    "x": 0.5,
+    "y": 0.45
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.15,
+   "t1": 4.7,
+   "style": "Big",
+   "text": "Your baby can't see you\nfrom *across the room*"
+  },
+  {
+   "t0": 4.9,
+   "t1": 7.4,
+   "style": "Bot",
+   "text": "Newborns focus best at\n*8–12 in* (20–30 cm)"
+  },
+  {
+   "t0": 7.5,
+   "t1": 9.8,
+   "style": "Bot",
+   "text": "The retina & brain are\nstill *wiring up*"
+  },
+  {
+   "t0": 10.0,
+   "t1": 13.9,
+   "style": "Top",
+   "text": "This is *you*,\nthrough baby's eyes"
+  },
+  {
+   "t0": 14.1,
+   "t1": 17.9,
+   "style": "Top",
+   "text": "Bold *black & white*\nis easiest to see"
+  },
+  {
+   "t0": 18.1,
+   "t1": 21.9,
+   "style": "Top",
+   "text": "Tracks moving toys\nby ~*2–3 months*"
+  },
+  {
+   "t0": 22.1,
+   "t1": 24.9,
+   "style": "Top",
+   "text": "Full color vision\nby ~*4–5 months*"
+  },
+  {
+   "t0": 22.1,
+   "t1": 24.9,
+   "style": "CTA",
+   "text": "The 0–6 month guide → link in bio"
+  },
+  {
+   "t0": 18.1,
+   "t1": 24.9,
+   "style": "Note",
+   "text": "Eyes not following by 3 mo, or often crossed\nafter 4 mo? Ask your pediatrician."
+  }
+ ],
+ "hud": [
+  {
+   "t0": 4.8,
+   "t1": 9.9,
+   "kicker": "01 · THE RETINA",
+   "title": "Still focusing",
+   "x": 60,
+   "y": 70
+  }
+ ],
+ "callouts": [
+  {
+   "t0": 5.2,
+   "t1": 9.9,
+   "x": 315,
+   "y": 960,
+   "lx": 300,
+   "ly": 1560,
+   "label": "LENS"
+  },
+  {
+   "t0": 6.0,
+   "t1": 9.9,
+   "x": 720,
+   "y": 1005,
+   "lx": 800,
+   "ly": 560,
+   "label": "RETINA"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "out": "projects/kids-development/ugc-format/safe-5mistakes-dyn.mp4",
+ "word": "SAFE",
+ "bed": "/tmp/claude-0/s/625730526899/scratchpad/safe/drone.mp3",
+ "riser": "/tmp/claude-0/s/625730526899/scratchpad/safe/riser.mp3",
+ "boom": "/tmp/claude-0/s/625730526899/scratchpad/safe/boom.mp3",
+ "label": "AI-generated",
+ "segs": [
+  {
+   "kind": "hook",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i0.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v0.wav",
+   "title": "This takes 1 second.",
+   "sub": "5 newborn mistakes that end in the ER",
+   "vids": [
+    "/tmp/claude-0/s/625730526899/scratchpad/safe/c0.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/safe/c1.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/safe/c2.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/safe/c3.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/safe/c4.mp4"
+   ]
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i0.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v1.wav",
+   "label": "MISTAKE #1",
+   "title": "Leaving them on the bed \"just for a second\"",
+   "fix": "\u2713 One hand on baby. Always.",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/safe/c0.mp4"
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i1.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v2.wav",
+   "label": "MISTAKE #2",
+   "title": "Dozing off on the sofa with baby",
+   "fix": "\u2713 Sleepy? Crib first.",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/safe/c1.mp4"
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i2.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v3.wav",
+   "label": "MISTAKE #3",
+   "title": "Lifting without holding the head",
+   "fix": "\u2713 Hand behind head and neck",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/safe/c2.mp4"
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i3.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v4.wav",
+   "label": "MISTAKE #4",
+   "title": "Puffy jacket in the car seat",
+   "fix": "\u2713 Coat off, blanket on top",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/safe/c3.mp4"
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i4.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v5.wav",
+   "label": "MISTAKE #5",
+   "title": "Walking away from the bath",
+   "fix": "\u2713 Never leave. Not for a second.",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/safe/c4.mp4"
+  },
+  {
+   "kind": "end",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i5.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v6.wav",
+   "title": "Nobody gives you a manual for the first 180 days.",
+   "pad": 1.2,
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/safe/c5.mp4"
+  }
+ ]
+}

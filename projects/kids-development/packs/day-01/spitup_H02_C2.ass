@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Top,Inter,78,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,8,70,70,250,1
+Style: Big,Inter,96,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,230,1
+Style: Bot,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,70,1
+Style: CTA,Inter,58,&H00FFFFFF,&H00FFFFFF,&H003080F0,&H00000000,-1,0,0,0,100,100,0,0,3,18,0,2,80,80,200,1
+Style: Note,Inter,34,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,120,1
+Style: Kicker,JetBrains Mono,34,&H003C8CFF,&H003C8CFF,&H00141414,&H80000000,-1,0,0,0,100,100,3,0,1,2,1,7,0,0,0,1
+Style: HTitle,Instrument Serif,84,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,2,2,7,0,0,0,1
+Style: Label,JetBrains Mono,34,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00000000,-1,0,0,0,100,100,2,0,3,10,0,5,0,0,0,1
+Style: Num,JetBrains Mono,140,&H003C8CFF,&H003C8CFF,&H00141414,&H00000000,-1,0,0,0,100,100,0,0,3,14,0,5,0,0,0,1
+Style: Draw,Inter,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.95,Big,,0,0,0,,{\fad(150,100)}Why milk comes back up:\Na tiny {\c&H3C8CFF&}loose door{\c&HFFFFFF&}
+Dialogue: 2,0:00:03.10,0:00:05.60,Bot,,0,0,0,,{\fad(150,100)}Tiny tummy + a valve\Nthat's still {\c&H3C8CFF&}loose{\c&HFFFFFF&}
+Dialogue: 2,0:00:05.70,0:00:08.00,Bot,,0,0,0,,{\fad(150,100)}So milk slips back up.\NPeaks ~{\c&H3C8CFF&}4 mo{\c&HFFFFFF&}, fades by ~1 yr
+Dialogue: 2,0:00:08.20,0:00:12.10,Top,,0,0,0,,{\fad(150,100)}Smaller feeds,\N{\c&H3C8CFF&}burp{\c&HFFFFFF&} halfway through
+Dialogue: 2,0:00:12.30,0:00:16.10,Top,,0,0,0,,{\fad(150,100)}Keep baby {\c&H3C8CFF&}upright{\c&HFFFFFF&}\N20–30 min after
+Dialogue: 2,0:00:16.30,0:00:20.10,Top,,0,0,0,,{\fad(150,100)}Happy & gaining weight?\NA {\c&H3C8CFF&}happy spitter{\c&HFFFFFF&}
+Dialogue: 2,0:00:20.30,0:00:23.10,Top,,0,0,0,,{\fad(150,100)}Usually just\N{\c&H3C8CFF&}laundry{\c&HFFFFFF&}, not a problem
+Dialogue: 2,0:00:20.30,0:00:23.10,CTA,,0,0,0,,{\fad(150,100)}Save this · full guide in bio
+Dialogue: 2,0:00:16.30,0:00:23.10,Note,,0,0,0,,{\fad(150,100)}Forceful vomiting, green or bloody spit-up,\Nor poor weight gain? Call your pediatrician.
+Dialogue: 1,0:00:03.00,0:00:08.10,Kicker,,0,0,0,,{\pos(60,70)\fad(200,150)}01 · STOMACH VALVE
+Dialogue: 1,0:00:03.10,0:00:08.10,HTitle,,0,0,0,,{\pos(60,110)\fad(250,150)}The loose little door
+Dialogue: 1,0:00:03.40,0:00:08.10,Draw,,0,0,0,,{\pos(0,0)\fad(250,150)\c&HFFFFFF&\alpha&H30&\p1}m 563 848 l 821 561 819 559 561 846{\p0}
+Dialogue: 1,0:00:03.40,0:00:08.10,Draw,,0,0,0,,{\pos(562,847)\an7\fad(150,150)\bord3\3c&H141414&\c&H3C8CFF&\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 1,0:00:03.40,0:00:08.10,Draw,,0,0,0,,{\pos(562,847)\an7\fad(150,150)\c&H3C8CFF&\alpha&HA0&\t(0,600,\fscx250\fscy250\alpha&HFF&)\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 3,0:00:03.55,0:00:08.10,Label,,0,0,0,,{\pos(820,560)\fad(200,150)}VALVE
+Dialogue: 1,0:00:04.20,0:00:08.10,Draw,,0,0,0,,{\pos(0,0)\fad(250,150)\c&HFFFFFF&\alpha&H30&\p1}m 516 1206 l 299 1559 301 1561 518 1208{\p0}
+Dialogue: 1,0:00:04.20,0:00:08.10,Draw,,0,0,0,,{\pos(517,1207)\an7\fad(150,150)\bord3\3c&H141414&\c&H3C8CFF&\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 1,0:00:04.20,0:00:08.10,Draw,,0,0,0,,{\pos(517,1207)\an7\fad(150,150)\c&H3C8CFF&\alpha&HA0&\t(0,600,\fscx250\fscy250\alpha&HFF&)\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 3,0:00:04.35,0:00:08.10,Label,,0,0,0,,{\pos(300,1560)\fad(200,150)}STOMACH
+Dialogue: 4,0:00:00.00,0:00:23.10,Draw,,0,0,0,,{\pos(0,0)\an7\c&H3C8CFF&\fscx0\t(0,23100,\fscx100)\p1}m 0 0 l 1080 0 1080 8 0 8{\p0}

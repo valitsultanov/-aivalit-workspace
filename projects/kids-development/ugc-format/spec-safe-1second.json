@@ -1,0 +1,105 @@
+{
+ "out": "projects/kids-development/ugc-format/safe-1second.mp4",
+ "word": "SAFE",
+ "bed": "/tmp/claude-0/s/625730526899/scratchpad/safe/drone.mp3",
+ "riser": "/tmp/claude-0/s/625730526899/scratchpad/safe/riser.mp3",
+ "boom": "/tmp/claude-0/s/625730526899/scratchpad/safe/boom.mp3",
+ "label": "AI-generated",
+ "segs": [
+  {
+   "kind": "hook",
+   "vids": [
+    "/tmp/claude-0/s/625730526899/scratchpad/sec/c1.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/sec/tbl.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/sec/bath.mp4"
+   ],
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/sec/f0.wav",
+   "title": "It only takes 1 second.",
+   "pad": 0.5
+  },
+  {
+   "kind": "mistake",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/sec/f1.wav",
+   "vdelay": 4.4,
+   "label": "THE CHANGING TABLE",
+   "title": "You turn around for one second…",
+   "fix": "✓ One hand on baby. Always.",
+   "fix_len": 2.4,
+   "seq": [
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/tbl.mp4",
+     "len": 3.5
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/black.mp4",
+     "len": 0.9,
+     "grade": false
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/tbl.mp4",
+     "start": 3.5,
+     "gray": true,
+     "tag": "Falls: the #1 cause of injury in babies"
+    }
+   ]
+  },
+  {
+   "kind": "mistake",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/sec/f2.wav",
+   "vdelay": 4.4,
+   "label": "THE BATH",
+   "title": "Your phone buzzes for one second…",
+   "fix": "✓ Never step away from the bath",
+   "fix_len": 2.2,
+   "seq": [
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/bath.mp4",
+     "len": 3.5
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/black.mp4",
+     "len": 0.9,
+     "grade": false
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/bath.mp4",
+     "start": 3.5,
+     "gray": true,
+     "tag": "2 inches of water is enough. Silently."
+    }
+   ]
+  },
+  {
+   "kind": "mistake",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/sec/f3.wav",
+   "vdelay": 4.4,
+   "label": "THE BUTTON BATTERY",
+   "title": "You look away for one second…",
+   "fix": "✓ Swallowed one? ER now.",
+   "fix_len": 2.2,
+   "seq": [
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/c1.mp4",
+     "len": 3.5
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/black.mp4",
+     "len": 0.9,
+     "grade": false
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/x.mp4",
+     "grade": false,
+     "tag": "Burns the throat in 2 hours"
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/end.mp4",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/sec/f4.wav",
+   "title": "You can't watch every second. You can know what to watch for.",
+   "pad": 1.4
+  }
+ ]
+}

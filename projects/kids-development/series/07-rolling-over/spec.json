@@ -1,0 +1,24 @@
+{"out":"rolling.mp4","music":"music.mp3","music_vol":0.5,
+ "segments":[
+  {"src":"v1.mp4","dur":4.8,"audio":0.7},
+  {"src":"v2.mp4","start":0,"dur":5.1,"layout":"box","y":240,"flash":true},
+  {"src":"v3.mp4","dur":4.2},
+  {"src":"v4.mp4","start":1.0,"dur":4.0},
+  {"src":"v5.mp4","dur":4.2,"audio":0.6},
+  {"src":"r5.png","dur":3.4,"zoom":{"to":1.12,"x":0.5,"y":0.45}}
+ ],
+ "captions":[
+  {"t0":0.15,"t1":4.7,"style":"Big","text":"Almost rolling…\nbut *stuck*?"},
+  {"t0":4.9,"t1":7.4,"style":"Bot","text":"Rolling is a *twist*:\nshoulders turn, hips follow"},
+  {"t0":7.5,"t1":9.8,"style":"Bot","text":"Powered by the *obliques*:\nthe side core muscles"},
+  {"t0":10.0,"t1":14.0,"style":"Top","text":"Side-lying play:\na *rolled towel* at the back"},
+  {"t0":14.2,"t1":18.0,"style":"Top","text":"Tummy time + a toy\njust out of reach, *to the side*"},
+  {"t0":18.2,"t1":22.2,"style":"Top","text":"Tummy → back ~*4 mo*\nBack → tummy ~*5–6 mo*"},
+  {"t0":22.4,"t1":25.6,"style":"Top","text":"Every baby rolls\non their *own* timeline"},
+  {"t0":22.4,"t1":25.6,"style":"CTA","text":"The 0–6 month guide → link in bio"},
+  {"t0":18.2,"t1":25.6,"style":"Note","text":"Once rolling starts: stop swaddling.\nNever leave baby alone on a bed or changing table."}
+ ],
+ "hud":[{"t0":4.8,"t1":9.9,"kicker":"01 · CORE MUSCLES","title":"The twist engine","x":60,"y":70}],
+ "callouts":[{"t0":5.2,"t1":9.9,"x":380,"y":980,"lx":300,"ly":1560,"label":"OBLIQUES"},
+             {"t0":6.0,"t1":9.9,"x":540,"y":840,"lx":820,"ly":480,"label":"SPINE"}]
+}

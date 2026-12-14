@@ -1,0 +1,9 @@
+{"out":"ugc-hiccups.mp4",
+ "takes":[
+  {"src":"/tmp/claude-0/s/625730526899/scratchpad/hic/mA.mp4","start":0,"end":28.0,"text":"Your baby gets *hiccups* like ten times a day, and you're wondering if something's wrong. Here's what's *actually* going on. See this *dome* under the lungs? That's the *diaphragm.* In a newborn, the nerves that control it are still *maturing,* so it *twitches...* and the vocal cords *snap* *shut.* That's the *hic.* And most babies don't even notice. It *doesn't* *hurt* them."},
+  {"src":"/tmp/claude-0/s/625730526899/scratchpad/hic/mBt.mp4","start":0,"end":27.3,"text":"So here's what *actually* helps. Hold baby *upright* for a few minutes, like this. *Slow* the feed down, and take little breaks to *burp.* Skip the old tricks: no startling, no pulling the tongue, and *no* *water* under six months. If hiccups come with lots of spit-up, arching, or poor weight gain, talk to your *pediatrician.* Comment *HICCUP,* and I'll send you our zero-to-six-month guide."}
+ ],
+ "cutins":[{"take":0,"at":11.4,"dur":4.8,"src":"/tmp/claude-0/s/625730526899/scratchpad/w2/c102.mp4","start":0.2}],
+ "cta":{"t_from_end":4.2,"text":"Comment HICCUP → free 0–6 month guide"},
+ "label":"AI-generated"
+}

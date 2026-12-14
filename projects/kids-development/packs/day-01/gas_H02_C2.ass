@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Top,Inter,78,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,8,70,70,250,1
+Style: Big,Inter,96,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,230,1
+Style: Bot,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,70,1
+Style: CTA,Inter,58,&H00FFFFFF,&H00FFFFFF,&H003080F0,&H00000000,-1,0,0,0,100,100,0,0,3,18,0,2,80,80,200,1
+Style: Note,Inter,34,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,120,1
+Style: Kicker,JetBrains Mono,34,&H003C8CFF,&H003C8CFF,&H00141414,&H80000000,-1,0,0,0,100,100,3,0,1,2,1,7,0,0,0,1
+Style: HTitle,Instrument Serif,84,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,2,2,7,0,0,0,1
+Style: Label,JetBrains Mono,34,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00000000,-1,0,0,0,100,100,2,0,3,10,0,5,0,0,0,1
+Style: Num,JetBrains Mono,140,&H003C8CFF,&H003C8CFF,&H00141414,&H00000000,-1,0,0,0,100,100,0,0,3,14,0,5,0,0,0,1
+Style: Draw,Inter,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.95,Big,,0,0,0,,{\fad(150,100)}It's not 'just fussy'.\NIt's {\c&H3C8CFF&}trapped air{\c&HFFFFFF&}
+Dialogue: 2,0:00:03.05,0:00:04.80,Top,,0,0,0,,{\fad(150,100)}Let's look inside\Nthat tiny tummy
+Dialogue: 2,0:00:05.00,0:00:08.80,Bot,,0,0,0,,{\fad(150,100)}Swallowed air gets {\c&H3C8CFF&}trapped{\c&HFFFFFF&}\Nin soft, young loops
+Dialogue: 2,0:00:09.00,0:00:12.70,Bot,,0,0,0,,{\fad(150,100)}Gentle movement helps\Nthe bubbles {\c&H3C8CFF&}move along{\c&HFFFFFF&}
+Dialogue: 2,0:00:12.90,0:00:17.30,Top,,0,0,0,,{\fad(150,100)}Bicycle legs:\Nslow, gentle, happy
+Dialogue: 2,0:00:17.50,0:00:21.50,Top,,0,0,0,,{\fad(150,100)}Burp during\Nand after feeds
+Dialogue: 2,0:00:21.70,0:00:25.90,Top,,0,0,0,,{\fad(150,100)}Calmer tummy.\N{\c&H3C8CFF&}Calmer evenings.{\c&HFFFFFF&}
+Dialogue: 2,0:00:23.00,0:00:25.90,CTA,,0,0,0,,{\fad(150,100)}Save this · full guide in bio
+Dialogue: 2,0:00:21.70,0:00:25.90,Note,,0,0,0,,{\fad(150,100)}Crying 3+ hours a day, fever or vomiting? Call your pediatrician.
+Dialogue: 1,0:00:04.90,0:00:08.80,Kicker,,0,0,0,,{\pos(60,70)\fad(200,150)}01 · TRAPPED GAS
+Dialogue: 1,0:00:05.00,0:00:08.80,HTitle,,0,0,0,,{\pos(60,110)\fad(250,150)}Bubbles stuck in the loops
+Dialogue: 1,0:00:08.90,0:00:12.70,Kicker,,0,0,0,,{\pos(60,70)\fad(200,150)}02 · MOVE IT ALONG
+Dialogue: 1,0:00:09.00,0:00:12.70,HTitle,,0,0,0,,{\pos(60,110)\fad(250,150)}Squeeze, slide, out
+Dialogue: 1,0:00:05.50,0:00:08.80,Draw,,0,0,0,,{\pos(0,0)\fad(250,150)\c&HFFFFFF&\alpha&H30&\p1}m 884 1039 l 639 1559 641 1561 886 1041{\p0}
+Dialogue: 1,0:00:05.50,0:00:08.80,Draw,,0,0,0,,{\pos(885,1040)\an7\fad(150,150)\bord3\3c&H141414&\c&H3C8CFF&\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 1,0:00:05.50,0:00:08.80,Draw,,0,0,0,,{\pos(885,1040)\an7\fad(150,150)\c&H3C8CFF&\alpha&HA0&\t(0,600,\fscx250\fscy250\alpha&HFF&)\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 3,0:00:05.65,0:00:08.80,Label,,0,0,0,,{\pos(640,1560)\fad(200,150)}TRAPPED GAS
+Dialogue: 1,0:00:09.60,0:00:12.70,Draw,,0,0,0,,{\pos(0,0)\fad(250,150)\c&HFFFFFF&\alpha&H30&\p1}m 669 1384 l 329 1559 331 1561 671 1386{\p0}
+Dialogue: 1,0:00:09.60,0:00:12.70,Draw,,0,0,0,,{\pos(670,1385)\an7\fad(150,150)\bord3\3c&H141414&\c&H3C8CFF&\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 1,0:00:09.60,0:00:12.70,Draw,,0,0,0,,{\pos(670,1385)\an7\fad(150,150)\c&H3C8CFF&\alpha&HA0&\t(0,600,\fscx250\fscy250\alpha&HFF&)\p1}m 0 -9 b 5.0 -9 9 -5.0 9 0 b 9 5.0 5.0 9 0 9 b -5.0 9 -9 5.0 -9 0 b -9 -5.0 -5.0 -9 0 -9{\p0}
+Dialogue: 3,0:00:09.75,0:00:12.70,Label,,0,0,0,,{\pos(330,1560)\fad(200,150)}MOVING ALONG
+Dialogue: 4,0:00:00.00,0:00:25.70,Draw,,0,0,0,,{\pos(0,0)\an7\c&H3C8CFF&\fscx0\t(0,25700,\fscx100)\p1}m 0 0 l 1080 0 1080 8 0 8{\p0}

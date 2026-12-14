@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Top,Inter,78,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,8,70,70,250,1
+Style: Bot,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,70,1
+Style: CTA,Inter,58,&H00FFFFFF,&H00FFFFFF,&H003080F0,&H00000000,-1,0,0,0,100,100,0,0,3,18,0,2,80,80,200,1
+Style: Note,Inter,34,&H00FFFFFF,&H00FFFFFF,&H00201814,&H96000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:04.40,Top,,0,0,0,,{\fad(150,100)}Your baby {\c&H3C8CFF&}HATES{\c&HFFFFFF&}\Ntummy time?
+Dialogue: 0,0:00:04.60,0:00:07.90,Top,,0,0,0,,{\fad(150,100)}It's not stubbornness.\N{\c&H3C8CFF&}It's physics.
+Dialogue: 0,0:00:08.10,0:00:12.40,Top,,0,0,0,,{\fad(150,100)}Let's look inside\Nthat tiny arm
+Dialogue: 0,0:00:12.60,0:00:16.10,Bot,,0,0,0,,{\fad(150,100)}The {\c&H3C8CFF&}triceps{\c&HFFFFFF&} straightens\Nthe elbow: 90° → 175°
+Dialogue: 0,0:00:16.20,0:00:19.40,Bot,,0,0,0,,{\fad(150,100)}It shortens 14 mm\Nto lift the chest
+Dialogue: 0,0:00:19.60,0:00:23.40,Bot,,0,0,0,,{\fad(150,100)}It pulls {\c&H3C8CFF&}7× the push{\c&HFFFFFF&}.\NNo wonder it's hard!
+Dialogue: 0,0:00:23.60,0:00:26.30,Top,,0,0,0,,{\fad(150,100)}Make it easier:\Na rolled towel under the chest
+Dialogue: 0,0:00:26.40,0:00:29.00,Top,,0,0,0,,{\fad(150,100)}…and a toy in front\Nto look up at
+Dialogue: 0,0:00:29.20,0:00:33.00,Top,,0,0,0,,{\fad(150,100)}A few short sessions a day.\N{\c&H3C8CFF&}Stronger every week.
+Dialogue: 0,0:00:30.20,0:00:33.00,CTA,,0,0,0,,{\fad(200,0)}Full week-by-week plan → link in bio
+Dialogue: 0,0:00:29.20,0:00:33.00,Note,,0,0,0,,Tummy time only while awake and supervised.

@@ -1,0 +1,29 @@
+{"out":"flat-head.mp4","music":"music.mp3","music_vol":0.5,
+ "segments":[
+  {"src":"v1.mp4","dur":4.2},
+  {"src":"f2.png","dur":2.2,"zoom":{"to":1.12,"x":0.5,"y":0.5}},
+  {"src":"v3.mp4","start":0.4,"dur":4.2,"layout":"box","y":240,"flash":true},
+  {"src":"f4.png","dur":4.0,"layout":"box","y":240,"zoom":{"to":1.06,"x":0.5,"y":0.4}},
+  {"src":"f4.png","dur":3.8,"layout":"box","y":240,"zoom":{"to":1.3,"x":0.2,"y":0.45}},
+  {"src":"v5.mp4","dur":4.0,"audio":0.5},
+  {"src":"v6.mp4","dur":4.0},
+  {"src":"v7.mp4","dur":3.8,"audio":0.7}
+ ],
+ "captions":[
+  {"t0":0.15,"t1":4.1,"style":"Big","text":"Noticed a *flat spot*\non your baby's head?"},
+  {"t0":4.3,"t1":6.3,"style":"Top","text":"Back-sleeping is *right*.\nSame spot all day isn't."},
+  {"t0":6.5,"t1":10.5,"style":"Top","text":"Here's what's going on"},
+  {"t0":10.7,"t1":14.5,"style":"Bot","text":"A baby's skull is *soft plates*\nwith flexible seams"},
+  {"t0":14.7,"t1":18.3,"style":"Bot","text":"Pressure on one spot can\n*flatten* it a little"},
+  {"t0":18.5,"t1":22.3,"style":"Top","text":"Talk & play from\nthe *other side*"},
+  {"t0":22.5,"t1":26.3,"style":"Top","text":"Less car seat,\nmore *floor & tummy time*"},
+  {"t0":26.5,"t1":30.2,"style":"Top","text":"Usually improves\nwith these steps"},
+  {"t0":27.4,"t1":30.2,"style":"CTA","text":"The 0–6 month guide → link in bio"},
+  {"t0":26.5,"t1":30.2,"style":"Note","text":"Not improving by 4 months? Ask your pediatrician."}
+ ],
+ "hud":[{"t0":10.6,"t1":14.5,"kicker":"01 · SOFT SKULL","title":"Plates, not one bone","x":60,"y":70},
+        {"t0":14.6,"t1":18.3,"kicker":"02 · FLAT SPOT","title":"Same pressure, same place","x":60,"y":70}],
+ "callouts":[{"t0":11.1,"t1":14.5,"x":620,"y":560,"lx":860,"ly":400,"label":"SOFT SPOT"},
+             {"t0":11.6,"t1":14.5,"x":460,"y":790,"lx":190,"ly":640,"label":"SEAMS"},
+             {"t0":15.2,"t1":18.3,"x":222,"y":877,"lx":330,"ly":1560,"label":"FLAT SPOT"}]
+}

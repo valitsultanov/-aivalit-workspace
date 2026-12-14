@@ -1,0 +1,146 @@
+{
+ "out": "/home/user/-aivalit-workspace/projects/kids-development/packs/day-01/gas_H03_C3.mp4",
+ "music": "/tmp/claude-0/s/625730526899/scratchpad/v3/music.mp3",
+ "music_vol": 0.5,
+ "segments": [
+  {
+   "src": "v7.mp4",
+   "start": 0,
+   "dur": 3.0,
+   "audio": 0.6
+  },
+  {
+   "src": "g1b.png",
+   "dur": 1.8,
+   "zoom": {
+    "to": 1.9,
+    "x": 0.35,
+    "y": 0.75
+   }
+  },
+  {
+   "src": "v4.mp4",
+   "start": 0,
+   "dur": 4.0,
+   "speed": 0.8,
+   "layout": "box",
+   "y": 240,
+   "flash": true
+  },
+  {
+   "src": "v4.mp4",
+   "start": 3.2,
+   "dur": 3.9,
+   "layout": "box",
+   "y": 240
+  },
+  {
+   "src": "v5.mp4",
+   "dur": 4.6
+  },
+  {
+   "src": "v6.mp4",
+   "dur": 4.2
+  },
+  {
+   "src": "v7.mp4",
+   "dur": 4.2,
+   "audio": 0.7
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 2.95,
+   "style": "Big",
+   "text": "Screaming baby → *this*.\nHere's how"
+  },
+  {
+   "t0": 3.05,
+   "t1": 4.8,
+   "style": "Top",
+   "text": "Let's look inside\nthat tiny tummy"
+  },
+  {
+   "t0": 5.0,
+   "t1": 8.799999999999999,
+   "style": "Bot",
+   "text": "Swallowed air gets *trapped*\nin soft, young loops"
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.7,
+   "style": "Bot",
+   "text": "Gentle movement helps\nthe bubbles *move along*"
+  },
+  {
+   "t0": 12.9,
+   "t1": 17.299999999999997,
+   "style": "Top",
+   "text": "Bicycle legs:\nslow, gentle, happy"
+  },
+  {
+   "t0": 17.5,
+   "t1": 21.5,
+   "style": "Top",
+   "text": "Burp during\nand after feeds"
+  },
+  {
+   "t0": 21.700000000000003,
+   "t1": 25.9,
+   "style": "Top",
+   "text": "Calmer tummy.\n*Calmer evenings.*"
+  },
+  {
+   "t0": 23.0,
+   "t1": 25.9,
+   "style": "CTA",
+   "text": "Follow for more · guide in bio"
+  },
+  {
+   "t0": 21.700000000000003,
+   "t1": 25.9,
+   "style": "Note",
+   "text": "Crying 3+ hours a day, fever or vomiting? Call your pediatrician."
+  }
+ ],
+ "hud": [
+  {
+   "t0": 4.8999999999999995,
+   "t1": 8.799999999999999,
+   "kicker": "01 · TRAPPED GAS",
+   "title": "Bubbles stuck in the loops",
+   "x": 60,
+   "y": 70
+  },
+  {
+   "t0": 8.9,
+   "t1": 12.7,
+   "kicker": "02 · MOVE IT ALONG",
+   "title": "Squeeze, slide, out",
+   "x": 60,
+   "y": 70
+  }
+ ],
+ "callouts": [
+  {
+   "t0": 5.5,
+   "t1": 8.799999999999999,
+   "x": 885,
+   "y": 1040,
+   "lx": 640,
+   "ly": 1560,
+   "label": "TRAPPED GAS"
+  },
+  {
+   "t0": 9.6,
+   "t1": 12.7,
+   "x": 670,
+   "y": 1385,
+   "lx": 330,
+   "ly": 1560,
+   "label": "MOVING ALONG"
+  }
+ ],
+ "src_dir": "/tmp/claude-0/s/625730526899/scratchpad/v3"
+}

@@ -1,0 +1,128 @@
+{
+ "out": "hiccups.mp4",
+ "music": "m10.mp3",
+ "music_vol": 0.5,
+ "segments": [
+  {
+   "src": "c101.mp4",
+   "dur": 4.8,
+   "audio": 0.7
+  },
+  {
+   "src": "c102.mp4",
+   "start": 0,
+   "dur": 5.1,
+   "layout": "box",
+   "y": 240,
+   "flash": true
+  },
+  {
+   "src": "c103.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c104.mp4",
+   "dur": 4.0
+  },
+  {
+   "src": "c105.mp4",
+   "dur": 4.0,
+   "audio": 0.6
+  },
+  {
+   "src": "i105.png",
+   "dur": 3.0,
+   "zoom": {
+    "to": 1.1,
+    "x": 0.5,
+    "y": 0.45
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.15,
+   "t1": 4.7,
+   "style": "Big",
+   "text": "Hiccups\n*again*?!"
+  },
+  {
+   "t0": 4.9,
+   "t1": 7.4,
+   "style": "Bot",
+   "text": "The *diaphragm*\ngives a tiny spasm"
+  },
+  {
+   "t0": 7.5,
+   "t1": 9.8,
+   "style": "Bot",
+   "text": "Vocal cords snap shut: *hic!*\nUsually harmless"
+  },
+  {
+   "t0": 10.0,
+   "t1": 13.9,
+   "style": "Top",
+   "text": "Pause the feed\nand *burp*"
+  },
+  {
+   "t0": 14.1,
+   "t1": 17.9,
+   "style": "Top",
+   "text": "Hold *upright*, stay calm.\nThey pass on their own"
+  },
+  {
+   "t0": 18.1,
+   "t1": 21.9,
+   "style": "Top",
+   "text": "Babies even hiccup\n*in the womb*"
+  },
+  {
+   "t0": 22.1,
+   "t1": 24.9,
+   "style": "Top",
+   "text": "Bothers *you* more\nthan your baby"
+  },
+  {
+   "t0": 22.1,
+   "t1": 24.9,
+   "style": "CTA",
+   "text": "The 0–6 month guide → link in bio"
+  },
+  {
+   "t0": 18.1,
+   "t1": 24.9,
+   "style": "Note",
+   "text": "No water under 6 months. Hiccups with distress\nor feeding trouble? Ask your pediatrician."
+  }
+ ],
+ "hud": [
+  {
+   "t0": 4.8,
+   "t1": 9.9,
+   "kicker": "01 · DIAPHRAGM",
+   "title": "The hiccup muscle",
+   "x": 60,
+   "y": 70
+  }
+ ],
+ "callouts": [
+  {
+   "t0": 5.2,
+   "t1": 9.9,
+   "x": 540,
+   "y": 1275,
+   "lx": 300,
+   "ly": 1560,
+   "label": "DIAPHRAGM"
+  },
+  {
+   "t0": 6.0,
+   "t1": 9.9,
+   "x": 360,
+   "y": 960,
+   "lx": 780,
+   "ly": 520,
+   "label": "LUNGS"
+  }
+ ]
+}

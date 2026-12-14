@@ -1,0 +1,68 @@
+{
+ "out": "/tmp/claude-0/s/625730526899/scratchpad/safe/safe-5mistakes.mp4",
+ "word": "SAFE",
+ "bed": "/tmp/claude-0/s/625730526899/scratchpad/safe/drone.mp3",
+ "riser": "/tmp/claude-0/s/625730526899/scratchpad/safe/riser.mp3",
+ "boom": "/tmp/claude-0/s/625730526899/scratchpad/safe/boom.mp3",
+ "label": "AI-generated",
+ "segs": [
+  {
+   "kind": "hook",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i0.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v0.wav",
+   "title": "This takes 1 second.",
+   "sub": "5 newborn mistakes that end in the ER",
+   "ring": [
+    540,
+    1365
+   ]
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i0.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v1.wav",
+   "label": "MISTAKE #1",
+   "title": "Leaving them on the bed \"just for a second\"",
+   "fix": "✓ One hand on baby. Always."
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i1.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v2.wav",
+   "label": "MISTAKE #2",
+   "title": "Dozing off on the sofa with baby",
+   "fix": "✓ Sleepy? Crib first."
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i2.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v3.wav",
+   "label": "MISTAKE #3",
+   "title": "Lifting without holding the head",
+   "fix": "✓ Hand behind head and neck"
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i3.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v4.wav",
+   "label": "MISTAKE #4",
+   "title": "Puffy jacket in the car seat",
+   "fix": "✓ Coat off, blanket on top"
+  },
+  {
+   "kind": "mistake",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i4.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v5.wav",
+   "label": "MISTAKE #5",
+   "title": "Walking away from the bath",
+   "fix": "✓ Never leave. Not for a second."
+  },
+  {
+   "kind": "end",
+   "img": "/tmp/claude-0/s/625730526899/scratchpad/safe/i5.png",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/safe/v6.wav",
+   "title": "Nobody gives you a manual for the first 180 days.",
+   "pad": 1.2
+  }
+ ]
+}
