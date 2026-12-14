@@ -21,3 +21,6 @@ archive/tmp/
 # Local state
 .pi/
 models/*.bin
+
+# Build artifacts
+site.zip
