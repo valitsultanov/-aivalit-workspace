@@ -32,7 +32,13 @@
     },
     {
      "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/black.mp4",
-     "grade": false,
+     "len": 0.9,
+     "grade": false
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/tbl.mp4",
+     "start": 3.5,
+     "gray": true,
      "tag": "Falls: the #1 cause of injury in babies"
     }
    ]
@@ -52,7 +58,13 @@
     },
     {
      "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/black.mp4",
-     "grade": false,
+     "len": 0.9,
+     "grade": false
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/sec/bath.mp4",
+     "start": 3.5,
+     "gray": true,
      "tag": "2 inches of water is enough. Silently."
     }
    ]
