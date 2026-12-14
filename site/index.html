@@ -131,11 +131,18 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
 .steps6 p{font-size:16px;color:var(--dsoft);margin:0}
 @media(max-width:860px){.steps6{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.steps6{grid-template-columns:minmax(0,1fr)}}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.about{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,4vw,64px);align-items:start}
 .bio{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .bio li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .bio b{font:800 26px/1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc2);white-space:nowrap}
-@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+.me{margin:0;position:sticky;top:96px}
+.me .ph{position:relative}
+.me img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 28%;border-radius:24px;background:#fff}
+.me .ph::after{content:"";position:absolute;right:-10px;bottom:-10px;width:clamp(18px,2vw,26px);aspect-ratio:1;background:var(--acc)}
+.me figcaption{margin-top:18px;font-size:14px;color:var(--soft);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.me figcaption b{font:800 22px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;color:var(--ink)}
+.about .bio{margin-top:28px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}.me{position:static;max-width:440px}}
 @media(max-width:420px){.bio li{grid-template-columns:minmax(0,1fr);gap:4px}}
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .s{background:var(--card);border-radius:24px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:12px}
@@ -406,18 +413,22 @@ html.intro-on{overflow:hidden}
 </div></section>
 
 <section class="band" id="obo-mne"><div class="in about">
+  <figure class="me">
+    <div class="ph"><picture><source srcset="img/valit.webp" type="image/webp"><img src="img/valit.jpg" width="1000" height="1000" alt="Валит Султанов" loading="lazy" decoding="async"></picture></div>
+    <figcaption><b>Валит Султанов</b><span>Креативный продюсер и AI-предприниматель</span></figcaption>
+  </figure>
   <div>
     <h2 class="hd">Коротко обо мне</h2>
     <p class="lead">Я соединяю три вещи: креатив, технологии и бизнес. Придумываю, как должно выглядеть решение, собираю его на нейросетях и проверяю, приносит ли оно деньги.</p>
     <p class="soft">Больше всего люблю запускать с нуля: из идеи быстро сделать первый пиксель — версию, которую можно потрогать, — а потом довести её до результата.</p>
     <p class="formula">Видеть возможное. Создавать несуществующее. <em>Превращать созданное в капитал.</em></p>
-  </div>
   <ul class="bio">
     <li><b>Skillbox</b><span>Креативный директор. С 2014 года собрал с нуля команду продакшена и самый популярный видеоформат онлайн-курсов.</span></li>
     <li><b>Продакшен</b><span>Построил десятки продакшенов: сериалы, клипы, онлайн-курсы. Продюсировал Глеба Архангельского, Рубена Варданяна и других экспертов.</span></li>
     <li><b>Блогеры</b><span>Обучал блогеров продюсерского центра Insight People (Газпром-Медиа).</span></li>
     <li><b>AI</b><span>Основатель Mobile.School — студии мобильного и AI-контента. Делаю AI-продакшен для брендов и медиа.</span></li>
   </ul>
+  </div>
 </div></section>
 
 <section class="band" id="uslugi" style="padding-top:0"><div class="in">
