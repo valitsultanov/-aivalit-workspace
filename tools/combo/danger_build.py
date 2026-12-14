@@ -39,7 +39,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 parts = []
 for i, sg in enumerate(S["segs"]):
-    v = sg["voice"]; d = dur(v) + sg.get("pad", 0.3)
+    v = sg["voice"]; d = sg.get("vdelay", 0) + dur(v) + sg.get("pad", 0.3)
     n = int(round(d * FPS))
     kind = sg["kind"]
     # motion: slow push-in; hook gets a faster push + shake; mistakes get red tint + vignette
@@ -128,6 +128,7 @@ for i, sg in enumerate(S["segs"]):
         vf_full = f"[0:v]{vf}"
     # audio: voice (delayed a bit on mistakes so the boom lands first) + boom on mistakes + riser on hook
     vdelay = 250 if (kind == "mistake" and not vids) else 0
+    vdelay = int(sg.get("vdelay", vdelay / 1000) * 1000)
     if vids: inputs = sum((["-i", x] for x in vids), [])
     else: inputs = ["-loop","1","-framerate",str(FPS),"-t",f"{d:.3f}","-i",sg["img"]]
     nv = len(vids) or 1
