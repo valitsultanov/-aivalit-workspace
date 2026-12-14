@@ -15,6 +15,7 @@ Site: https://first180days.higgsfield.app
 | Crying, how to calm | CALM | `?src=ig_calm` |
 | Development by month | MONTHS | `?src=ig_months` |
 | When to call the doctor | DOCTOR | `?src=ig_doctor` |
+| **New:** newborn safety, dangerous mistakes | SAFE | `?src=ig_safe` |
 
 TikTok tags start with `tt_` instead of `ig_` (e.g. `?src=tt_sleep`). New topic: invent a new short word + tag in the same pattern and report them.
 

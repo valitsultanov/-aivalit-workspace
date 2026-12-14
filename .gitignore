@@ -22,3 +22,4 @@ archive/tmp/
 .pi/
 models/*.bin
 projects/kids-development/ugc-format/_ugc_tmp/
+projects/kids-development/ugc-format/_danger_tmp/
