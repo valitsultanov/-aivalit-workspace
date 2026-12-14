@@ -94,6 +94,43 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
 .ex li{margin-bottom:6px}
 @media(max-width:860px){.mapg,.ex{grid-template-columns:minmax(0,1fr)}.doc{transform:none}}
 @media(max-width:520px){.find{grid-template-columns:minmax(0,1fr)}}
+.ap-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.kick{display:inline-block;font:600 14px/1 "Golos Text",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);margin-bottom:14px}
+.thesis{font:800 clamp(44px,6.4vw,96px)/.92 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin:0;text-wrap:balance}
+.thesis em{font-style:normal;color:var(--acc2)}
+.gapbox{background:var(--card);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,48px);margin-bottom:16px}
+.gapbox h3{font:800 clamp(30px,3.2vw,44px)/.95 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin:0 0 12px}
+.gapbox h3 small{display:block;font:500 14px/1.3 "Golos Text",sans-serif;text-transform:none;color:var(--soft);margin-top:6px;letter-spacing:0}
+.gaps{list-style:none;margin:0;padding:0;counter-reset:g}
+.gaps li{counter-increment:g;display:grid;grid-template-columns:1.8em minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.gaps li:last-child{border-bottom:0}
+.gaps li::before{content:counter(g);font:800 20px/1.1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc2)}
+.gaps i{font-style:normal;color:var(--soft);font-size:13px;white-space:nowrap}
+.tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tools li{border:1.5px solid var(--line);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.tools b{font:800 28px/.95 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.tools span{font-size:16px}
+.tools em{font-style:normal;font-size:14px;color:var(--soft);margin-top:auto;padding-top:8px}
+.prin{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.prin span{border-radius:999px;background:var(--card);padding:8px 14px;font-size:15px}
+.formula{font:600 clamp(20px,2vw,26px)/1.25 "Golos Text",sans-serif;margin:20px 0 0;max-width:30ch}
+.formula em{font-style:normal;color:var(--acc2)}
+@media(max-width:960px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.ap-top,.gapbox{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.tools{grid-template-columns:minmax(0,1fr)}}
+.s .sl{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
+.s.hot .sl{color:#1a0d07}
+.s .deep{font-size:15px;color:var(--soft);margin:0}
+.find li small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:2px}
+.steps6{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;counter-reset:s}
+.steps6 li{counter-increment:s;border-top:4px solid var(--dline);padding-top:16px}
+.steps6 li:first-child{border-color:var(--acc)}
+.steps6 li::before{content:counter(s);display:block;font:800 52px/1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc);margin-bottom:8px}
+.steps6 h3{font:800 32px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin-bottom:6px}
+.steps6 .st{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.steps6 p{font-size:16px;color:var(--dsoft);margin:0}
+@media(max-width:860px){.steps6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps6{grid-template-columns:minmax(0,1fr)}}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .bio{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .bio li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
@@ -220,7 +257,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
 <nav aria-label="Основная навигация"><div class="in">
   <a class="logo" href="#top">Валит <b>Султанов</b></a>
   <div class="links">
-    <a href="#karta">Карта денег</a><a href="#uslugi">Услуги</a><a href="#keisy">Кейсы</a><a href="#kak">Как работаем</a><a href="#kontakty">Контакты</a>
+    <a href="#podhod">Подход</a><a href="#karta">Карта денег</a><a href="#uslugi">Услуги</a><a href="#keisy">Кейсы</a><a href="#kak">Как работаем</a><a href="#kontakty">Контакты</a>
   </div>
   <a class="btn pr" href="#kontakty">Написать мне</a>
 </div></nav>
@@ -230,8 +267,9 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
   <div class="hgrid">
     <div class="txt">
       <div>
-        <p class="tag">Помогаю бизнесу и экспертам <em>зарабатывать с помощью нейросетей</em></p>
-        <p class="lead">Делаю контент, который набирает миллионы просмотров. Создаю AI-сервисы и ботов под задачи бизнеса. Учу команды работать с нейросетями так, чтобы это экономило деньги.</p>
+        <span class="kick">Материализация потенциала</span>
+        <p class="tag">Нахожу в бизнесе деньги, <em>которые уже стали возможны,</em> и превращаю их в продукты, контент и системы</p>
+        <p class="lead">Технологии меняют границы возможного быстрее, чем бизнес успевает это заметить. Я ищу, что из вашей экспертности, аудитории и старых идей уже можно превратить в доход, — и собираю это руками: контент на миллионы просмотров, AI-сервисы, новые направления.</p>
         <p class="soft">Бывший креативный директор Skillbox. Основатель Mobile.School. Больше 10 лет в продакшене и обучении, последние годы — в AI.</p>
       </div>
       <div class="row">
@@ -254,30 +292,72 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
   <b>Haier</b><b>Okko</b><b>Skillbox</b><b>Нетология</b><b>Insight People</b><b>ОНФ</b><b>Bang Bang Education</b><b>Phygital+</b><b>Ultimate Education</b>
 </div></section>
 
+<section class="band" id="podhod"><div class="in">
+  <div class="ap-top">
+    <div>
+      <span class="kick">Мой подход</span>
+      <p class="thesis">Вчерашнее невозможное <em>имеет срок годности</em></p>
+    </div>
+    <div>
+      <p class="lead">То, что пару лет назад требовало команды, бюджета и года разработки, сегодня иногда делается за недели. Но бизнес продолжает считать по старым ценам — и не берёт то, что уже лежит рядом.</p>
+      <p class="soft" style="margin:0">Между тем, что уже возможно, и тем, что вы реально освоили, есть разрыв. В нём и лежат деньги. Ниже — инструменты, которыми я с ним работаю.</p>
+    </div>
+  </div>
+
+  <div class="gapbox">
+    <div>
+      <h3>Разрыв возможностей<small>Possibility Gap — моя диагностическая модель</small></h3>
+      <p>Почему бизнес не забирает доступные деньги? Причин всего семь. Я нахожу, какие из них про вас, — и от этого зависит, что делать: учить, проектировать, собирать продукт или менять структуру.</p>
+    </div>
+    <ol class="gaps">
+      <li><div>Не знаете, что так уже можно <i>· Cognitive</i></div></li>
+      <li><div>Знаете про технологию, но не видите, как применить у себя <i>· Imagination</i></div></li>
+      <li><div>Считаете по старой экономике: «это дорого и долго» <i>· Economic</i></div></li>
+      <li><div>В команде нет нужных навыков <i>· Competence</i></div></li>
+      <li><div>Понимаете, что нужно, но некому сделать <i>· Execution</i></div></li>
+      <li><div>Структура бизнеса мешает новому <i>· Organizational</i></div></li>
+      <li><div>Результаты есть, но не превращаются в следующие <i>· Generative</i></div></li>
+    </ol>
+  </div>
+
+  <ul class="tools">
+    <li><b>Археология невозможного</b><span>Поднимаем идеи, от которых вы когда-то отказались: «слишком дорого», «нет технологий». Проверяем, какие из них сегодня уже реальны.</span><em>Результат: реестр устаревших невозможностей</em></li>
+    <li><b>Меню возможностей</b><span>Не один «правильный ответ», а 2–3 отобранных сценария. Вы выбираете тот, что совпадает с вашими ресурсами и амбициями.</span><em>Результат: сценарии с плюсами, минусами и моей рекомендацией</em></li>
+    <li><b>Первый пиксель</b><span>Минимальный осязаемый кусок будущего продукта: ролик, прототип, работающая функция. Идею можно потрогать до больших вложений.</span><em>Результат: видно, стоит ли идти дальше</em></li>
+    <li><b>Рыночное зеркало</b><span>Проверяем идею не мнениями, а поведением людей: смотрят ли, пользуются ли, готовы ли платить.</span><em>Результат: решение на цифрах, а не на вере</em></li>
+    <li><b>Генеративный капитал</b><span>Собираю так, чтобы результат рождал следующий: контент даёт аудиторию, аудитория — спрос, спрос — продукт.</span><em>Результат: актив, а не разовая работа</em></li>
+    <li><b>Дивиденды возможностей</b><span>У каждого продукта есть прямой результат — и то, что он открывает дальше: новые сегменты, данные, продукты.</span><em>Результат: видно полную ценность проекта</em></li>
+  </ul>
+
+  <div class="prin" aria-label="Принципы работы">
+    <span>Глубина внутри — простота снаружи</span><span>Сначала контекст, потом технология</span><span>Ранняя материализация</span><span>Компрессия пути</span><span>Капитал пройденных ошибок</span><span>Проверка рынком</span><span>Чтобы работало без меня</span>
+  </div>
+</div></section>
+
 <section class="band map" id="karta"><div class="in">
   <div class="mapg">
     <div>
-      <span class="badge">С чего начать работу со мной</span>
+      <span class="badge">С чего начать работу со мной · диагностика разрыва возможностей</span>
       <h2 class="hd">Дорожная карта: где деньги в вашем проекте</h2>
-      <p class="lead">Консультация-разбор, после которой вы видите свой проект как на карте: где деньги уже есть, где они утекают и где лежат, но вы их пока не забираете.</p>
+      <p class="lead">Короткий формат моего метода. Смотрю на ваш проект через свои инструменты — и вы видите его как на карте: где деньги уже есть, где утекают и какие возможности лежат рядом, но вы их пока не забираете.</p>
       <ul class="find">
-        <li><b>Где основные деньги</b>Какой продукт и канал на самом деле кормят проект</li>
-        <li><b>Где утекают</b>Что просело и почему: трафик, продукт или продажи</li>
-        <li><b>Что не измеряется</b>Источники продаж, которые никто не видит в отчётах</li>
-        <li><b>Где лежат неиспользованные</b>Аудитория, база и связки, которые не приносят денег</li>
+        <li><small>Освоенное</small><b>Где основные деньги</b>Какой продукт и канал на самом деле кормят проект и что из этого утекает</li>
+        <li><small>Разрыв возможностей</small><b>Что уже можно, но не делается</b>Какие из семи разрывов мешают именно вам</li>
+        <li><small>Археология невозможного</small><b>Отложенные идеи</b>Что вы считали невозможным и что сегодня уже реально</li>
+        <li><small>Генеративный капитал</small><b>Спящие активы</b>Аудитория, экспертность, база и связи, которые пока не приносят денег</li>
       </ul>
       <div class="row"><a class="btn pr" href="#kontakty" data-dir="map">Хочу карту для своего проекта</a></div>
     </div>
     <div class="doc" aria-label="Из чего состоит карта">
       <div class="dh"><b>Что вы получите</b><span>документ + сессия</span></div>
       <ol>
-        <li><div><b>Аудит проекта</b><span>Сайт, соцсети, воронка, продукты — по открытым данным</span></div></li>
-        <li><div><b>Разбор ваших цифр</b><span>Выручка, каналы, конверсии: где растёт, где падает</span></div></li>
-        <li><div><b>Диагноз</b><span>Что работает, что не работает и почему</span></div></li>
-        <li><div><b>Варианты стратегии</b><span>2–3 пути с плюсами, минусами и моей рекомендацией</span></div></li>
-        <li><div><b>Решения собственника</b><span>Список вопросов, которые можете закрыть только вы</span></div></li>
-        <li><div><b>План на 90 дней</b><span>По месяцам, с ответственными и тремя главными метриками</span></div></li>
-        <li><div><b>Стратегическая сессия</b><span>Встреча на 2–2,5 часа, где всё это превращается в решения</span></div></li>
+        <li><div><b>Резонанс</b><span>Ваш запрос, амбиции и то, ради чего вы всё это делаете</span></div></li>
+        <li><div><b>Проявление потенциала</b><span>Аудит проекта и разбор ваших цифр: выручка, каналы, конверсии</span></div></li>
+        <li><div><b>Диагноз по семи разрывам</b><span>Что работает, что нет и какой разрыв за этим стоит</span></div></li>
+        <li><div><b>Реестр устаревших невозможностей</b><span>Отложенные идеи, которые пора проверить заново</span></div></li>
+        <li><div><b>Меню возможностей</b><span>2–3 сценария с плюсами, минусами и моей рекомендацией</span></div></li>
+        <li><div><b>Первый пиксель и план на 90 дней</b><span>С чего начать на этой неделе, решения собственника и три главные метрики</span></div></li>
+        <li><div><b>Стратегическая сессия</b><span>Встреча на 2–2,5 часа, где карта превращается в решения</span></div></li>
       </ol>
     </div>
   </div>
@@ -286,8 +366,8 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
     <ul>
       <li>Продукт для дома, офлайн-студии и онлайн-школа одного владельца. Части не были связаны, и каждая искала клиентов с нуля.</li>
       <li>Нашли, что почти все деньги приносит один продукт, а падение продаж связано с трафиком, а не с продуктом.</li>
-      <li>Главный источник доверия — автор с аудиторией в сотни тысяч — не измерялся вообще: продажи от него терялись в «органике».</li>
-      <li>Итог: семь решений для собственника, стратегия объединения и план на 90 дней. От первого аудита до стратегической сессии прошло 8 дней.</li>
+      <li>Главный медийный капитал — автор с аудиторией в сотни тысяч — не измерялся вообще: продажи от него терялись в «органике».</li>
+      <li>Разрыв был не в продукте, а в связке: три проекта не превращали клиентов друг друга в общих. Итог — меню из трёх сценариев, семь решений для собственника и план на 90 дней. От первого аудита до сессии прошло 8 дней.</li>
     </ul>
   </div>
 </div></section>
@@ -296,7 +376,8 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
   <div>
     <h2 class="hd">Коротко обо мне</h2>
     <p class="lead">Я соединяю три вещи: креатив, технологии и бизнес. Придумываю, как должно выглядеть решение, собираю его на нейросетях и проверяю, приносит ли оно деньги.</p>
-    <p class="soft">Больше всего люблю запускать с нуля: из идеи быстро сделать первую рабочую версию, которую можно потрогать, а потом довести её до результата.</p>
+    <p class="soft">Больше всего люблю запускать с нуля: из идеи быстро сделать первый пиксель — версию, которую можно потрогать, — а потом довести её до результата.</p>
+    <p class="formula">Видеть возможное. Создавать несуществующее. <em>Превращать созданное в капитал.</em></p>
   </div>
   <ul class="bio">
     <li><b>Skillbox</b><span>Креативный директор. С 2014 года собрал с нуля команду продакшена и самый популярный видеоформат онлайн-курсов.</span></li>
@@ -346,11 +427,14 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
 
 <section class="band dk" id="kak"><div class="in">
   <h2 class="hd">Как работаем</h2>
-  <ol class="steps4">
-    <li><h3>Созвон</h3><p>Рассказываете о бизнесе и задаче. Сразу говорю, могу ли помочь и как.</p></li>
-    <li><h3>Разбор</h3><p>Изучаю продукт, аудиторию и то, что уже пробовали. Предлагаю 2–3 варианта, что можно сделать.</p></li>
-    <li><h3>Первый результат</h3><p>Быстро делаю первую рабочую версию: видео, прототип сервиса или пилотное обучение. Смотрим на реакцию.</p></li>
-    <li><h3>Запуск</h3><p>Дорабатываем, запускаем и передаю всё так, чтобы дальше работало без меня.</p></li>
+  <p class="lead" style="margin-bottom:32px;color:var(--dsoft)">Мой метод материализации потенциала: девять этапов, собранные в шесть шагов. Одна и та же логика — для ролика, сервиса и целого направления.</p>
+  <ol class="steps6">
+    <li><h3>Обнаружить</h3><span class="st">Резонанс · Проявление потенциала</span><p>Разговор о вашем запросе и амбициях. Погружаюсь в ресурсы, аудиторию, цифры и отложенные идеи — ищу скрытые связки.</p></li>
+    <li><h3>Спроектировать</h3><span class="st">Меню возможностей · Архитектура решения</span><p>Показываю 2–3 сценария. Выбранный превращаю в понятный план: что делаем, на чём, с какими ресурсами.</p></li>
+    <li><h3>Материализовать</h3><span class="st">Первый пиксель</span><p>Быстро делаю первый осязаемый кусок: ролик, прототип сервиса или пилотное обучение. Идею можно потрогать.</p></li>
+    <li><h3>Проверить</h3><span class="st">Рыночное зеркало</span><p>Смотрим на поведение реальных людей: внимание, использование, повторный спрос, готовность платить.</p></li>
+    <li><h3>Освоить</h3><span class="st">Углубление · Автономизация</span><p>Дорабатываем по обратной связи и передаю инструменты и процессы так, чтобы всё работало без меня.</p></li>
+    <li><h3>Развить</h3><span class="st">Новый горизонт</span><p>Смотрим, какие возможности открыл результат, — и запускаем следующий цикл.</p></li>
   </ol>
   <p class="big-line">То, что вчера стоило миллионы и команду, <em>сегодня делается за недели.</em></p>
 </div></section>
@@ -377,7 +461,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
 
 <footer class="band dk" style="padding-block:28px"><div class="in">
   <span>© Валит Султанов</span>
-  <span>Контент, AI-сервисы и обучение команд нейросетям</span>
+  <span>Материализация потенциала · контент, AI-продукты, стратегия</span>
 </div></footer>
 
 <script>
@@ -389,18 +473,22 @@ const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const nm=id=>id==="map"?"Дорожная карта: где деньги":SVC.find(s=>s.id===id).name;
 const SVC=[
- {id:"content",name:"Контент, который набирает охваты",for:"Для бизнеса и экспертов, которым нужны просмотры, подписчики и клиенты без постоянной оплаты рекламы.",
-  list:["Разбираю ваш продукт и аудиторию","Нахожу форматы видео и постов, которые цепляют именно ваших людей","Делаю первые ролики — в том числе с помощью нейросетей","Смотрим, что заходит, и собираем систему регулярного выпуска"],
-  get:"Понятный набор форматов, первые готовые материалы и план, как выпускать контент дальше."},
- {id:"ai",name:"AI-сервис или бот под вашу задачу",for:"Для тех, кто хочет превратить свои знания или процесс в продукт, который работает сам.",
-  list:["Выясняем, какую задачу клиента может решать сервис","Продумываю, как им будут пользоваться","Собираю первую рабочую версию","Проверяем на реальных людях и дорабатываем"],
-  get:"Работающий AI-сервис, бот или ассистент, который экономит время или приносит деньги."},
- {id:"team",name:"Внедрение нейросетей в команду",for:"Для компаний, которые хотят делать контент и рутину быстрее и дешевле, но не знают, с чего начать.",
-  list:["Смотрю, где нейросети дадут реальную экономию","Настраиваю инструменты и готовые шаблоны под ваши задачи","Обучаю команду на ваших же задачах — интенсивы и практикумы","Остаюсь на связи, пока процесс не заработает"],
-  get:"Команда, которая сама делает с AI то, на что раньше уходили недели и подрядчики."},
- {id:"partner",name:"Партнёрство в большом проекте",for:"Для предпринимателей с ресурсами и смелой идеей, для которой ещё нет готового решения.",
-  list:["Подключаюсь как креативный и технологический партнёр","Вместе ищем, как сделать идею реальной","Роли, формат и условия обсуждаем индивидуально"],
-  get:"Новый продукт или направление, которое вы не смогли бы собрать в одиночку.",hot:1}
+ {id:"content",lab:"ДНК контента",name:"Контент, который набирает охваты",for:"Для бизнеса и экспертов, которым нужен свой поток внимания и клиентов, а не вечная оплата рекламы.",
+  list:["Исследую продукт и аудиторию","Нахожу ДНК: сочетание смыслов, эмоций и форм, которое цепляет именно ваших людей","Делаю первые форматы — в том числе с нейросетями","Тестируем и собираем систему, которая выпускает контент дальше"],
+  get:"Ваша контентная архитектура, проверенные форматы, первые материалы и система производства.",
+  deep:"Контент становится медийным капиталом: на внимании потом запускаются продукты и новые направления."},
+ {id:"ai",lab:"AI & SaaS",name:"Цифровой продукт на вашей экспертизе",for:"Для тех, чья экспертиза живёт в людях и методиках, — и может работать внутри технологии.",
+  list:["Ищу, какая часть экспертизы может стать сервисом","Проектирую сценарий: как человек получит результат сам","Собираю первый работающий прототип","Проверяем рыночным зеркалом и развиваем продукт"],
+  get:"AI-сервис, бот или SaaS-продукт, который выдаёт результат без вашего участия.",
+  deep:"Технологический актив: масштабирует экспертность и открывает новые рынки и источники дохода."},
+ {id:"team",lab:"Нейросети в команду",name:"Внедрение нейросетей в работу",for:"Для компаний, которые хотят делать контент и рутину быстрее и дешевле, но не знают, с чего начать.",
+  list:["Нахожу, где AI даст реальную экономию, а где нет","Настраиваю инструменты и шаблоны под ваши задачи","Обучаю команду на её же задачах — интенсивы и практикумы","Довожу до момента, когда всё работает без меня"],
+  get:"Команда, которая сама делает с AI то, на что раньше уходили недели и подрядчики.",
+  deep:"Закрываем разрыв компетенций — и бизнес получает способность осваивать новое дальше сам."},
+ {id:"partner",lab:"KIT — большая игра",name:"Партнёрство в большом проекте",for:"Для людей с ресурсами и амбициями, чей замысел выходит за рамки стандартных услуг.",
+  list:["Подключаюсь как соавтор, креативный архитектор или технологический партнёр","Вместе исследуем неизвестное и собираем решение, которого ещё нет","Роли, формат и экономику обсуждаем индивидуально"],
+  get:"Новый продукт или направление, которое не собрать в одиночку.",
+  deep:"Какую часть своего потенциала вы ещё не материализовали?",hot:1}
 ];
 const REQ=[
  ["Не понимаю, где ещё деньги в моём проекте","Увидеть, где деньги есть, где утекают и где лежат неиспользованные","map","Дорожная карта: аудит, разбор цифр и план на 90 дней"],
@@ -468,8 +556,8 @@ const CASES=[
   res:[["основатель","и CEO"]],img:[]}
 ];
 
-$("#svc").innerHTML=SVC.map(s=>`<article class="s${s.hot?" hot":""}"><h3 class="hd">${s.name}</h3><p class="for">${s.for}</p><ul>${s.list.map(x=>`<li>${x}</li>`).join("")}</ul><p class="get"><b>Что получите:</b> ${s.get}</p><div class="row"><a class="btn pr" href="#kontakty" data-dir="${s.id}">Обсудить</a></div></article>`).join("");
-$("#fd").innerHTML=`<option value="map">Дорожная карта: где деньги в проекте</option>`+SVC.map(s=>`<option value="${s.id}">${s.name}</option>`).join("")+`<option value="x">Пока не знаю — нужна консультация</option>`;
+$("#svc").innerHTML=SVC.map(s=>`<article class="s${s.hot?" hot":""}"><span class="sl">${s.lab}</span><h3 class="hd">${s.name}</h3><p class="for">${s.for}</p><ul>${s.list.map(x=>`<li>${x}</li>`).join("")}</ul><p class="get"><b>Что получите:</b> ${s.get}</p><p class="deep">${s.deep}</p><div class="row"><a class="btn pr" href="#kontakty" data-dir="${s.id}">Обсудить</a></div></article>`).join("");
+$("#fd").innerHTML=`<option value="map">Дорожная карта: где деньги в проекте</option>`+SVC.map(s=>`<option value="${s.id}">${s.lab}: ${s.name}</option>`).join("")+`<option value="x">Пока не знаю — нужна консультация</option>`;
 
 const cnt=k=>k==="all"?CASES.length:CASES.filter(x=>x.c===k).length;
 const label=k=>CATS.find(x=>x[0]===k)[1];
