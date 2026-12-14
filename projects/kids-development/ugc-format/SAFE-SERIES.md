@@ -7,6 +7,7 @@ the fix. Anatomy holograms explain the mechanism on a schematic body, not on a h
 |---|---|---|
 | safe-5mistakes.mp4 | 5 mistakes (bed edge, sofa dozing, head support, puffy jacket, bath) — stills | 42.7 s |
 | safe-5mistakes-dyn.mp4 | same, image-to-video clips, montage hook, freeze+flash | 42.7 s |
+| safe-1second.mp4 | "It only takes 1 second": changing table, bath, button battery — calm scene, cut to black + thud, fact, fix | 37.6 s |
 | safe-3hurt.mp4 | 3 ways to hurt a newborn without knowing: swaddle/hips, slumped car seat/airway, shaking/brain | 49.2 s |
 
 ## safe-3hurt: claims and sources
@@ -19,3 +20,11 @@ the fix. Anatomy holograms explain the mechanism on a schematic body, not on a h
 
 Build: `python3 tools/combo/danger_build.py spec-safe-3hurt.json` (seq segments = scene clip -> anatomy clip).
 Clips: grok_video_v15_lite 5 s, frames seedream_v5_pro; voice seed_audio Faye, rate 35, atempo 1.12.
+
+## safe-1second: claims and sources
+Format: harm is never shown; a calm scene cuts to black with a low hit and silence, the viewer fills in the rest.
+- Falls are the leading cause of nonfatal injury in children (CDC, Child Injury / Protect the Ones You Love).
+- A child can drown in as little as 1-2 inches of water, quickly and silently (AAP / HealthyChildren.org, CDC).
+- A swallowed button battery can cause severe burns in as little as 2 hours; go to the ER immediately
+  (National Capital Poison Center button battery guidance; AAP).
+Note: the changing-table frame was refused by Grok and Hailuo video filters, so that shot is a zoompan on the still.
