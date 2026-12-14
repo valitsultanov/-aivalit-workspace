@@ -67,6 +67,33 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
 .logos{display:flex;flex-wrap:wrap;gap:8px 30px;align-items:baseline}
 .logos b{font:800 clamp(24px,2.8vw,38px)/1.15 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
 .logos small{font-size:15px;color:var(--soft);width:100%}
+.map{background:var(--acc);color:#1a0d07;--soft:#4a2414;--line:#f39a72}
+.mapg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:start}
+.map .badge{display:inline-block;background:#1a0d07;color:#FF5A1F;font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.map h2.hd{font-size:clamp(44px,6.4vw,92px)}
+.map .lead{font-size:clamp(19px,1.7vw,22px)}
+.find{list-style:none;margin:20px 0 24px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.find li{background:rgba(26,13,7,.08);border-radius:14px;padding:14px 16px;font-size:16px}
+.find b{display:block;font-size:17px;margin-bottom:2px}
+.map .btn.pr{background:#1a0d07;border-color:#1a0d07;color:#fff}
+.map .btn.pr:hover{background:#000}
+.map .btn:not(.pr):hover{background:#1a0d07;color:#FF5A1F}
+.doc{background:#F0EEE9;color:#1B1A19;border-radius:18px;padding:22px 22px 8px;box-shadow:0 1px 0 rgba(0,0,0,.06),0 24px 48px -24px rgba(60,20,0,.45);transform:rotate(1.2deg)}
+.doc .dh{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:2px solid #1B1A19;padding-bottom:10px;margin-bottom:6px}
+.doc .dh b{font:800 26px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.doc .dh span{font-size:13px;color:#6b665f;white-space:nowrap}
+.doc ol{list-style:none;margin:0;padding:0;counter-reset:d}
+.doc li{counter-increment:d;display:grid;grid-template-columns:2em minmax(0,1fr);gap:8px;padding:11px 0;border-bottom:1px solid #d8d4cc;font-size:15px}
+.doc li:last-child{border-bottom:0}
+.doc li::before{content:counter(d);font:800 22px/1 "Fira Sans Extra Condensed",sans-serif;color:#d84310}
+.doc li b{display:block;font-size:16px}
+.doc li span{color:#6b665f}
+.ex{margin-top:clamp(32px,4vw,48px);padding-top:20px;border-top:1.5px solid rgba(26,13,7,.25);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:24px}
+.ex h3{font:800 28px/1.05 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin:0}
+.ex ul{margin:0;padding-left:1.1em;font-size:16px}
+.ex li{margin-bottom:6px}
+@media(max-width:860px){.mapg,.ex{grid-template-columns:minmax(0,1fr)}.doc{transform:none}}
+@media(max-width:520px){.find{grid-template-columns:minmax(0,1fr)}}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .bio{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .bio li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
@@ -128,6 +155,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
 .k-ai{background:#181716;color:#F0EEE9}.k-ai .bn{color:#FF5A1F}
 .k-edu{background:#E3DED4;color:#1B1A19}.k-edu .bn{color:#d84310}
 .k-prod{background:#2E2A27;color:#F0EEE9}
+.k-money{background:#F0EEE9;color:#1B1A19;box-shadow:inset 0 0 0 1.5px #d8d4cc}.k-money .bn{color:#d84310}
 .cv.has-img{color:#fff}.cv.has-img .bn{color:#fff}
 .cc .t{font:800 28px/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
 .cc .sh{font-size:16px;color:var(--soft);margin:0}
@@ -192,7 +220,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
 <nav aria-label="Основная навигация"><div class="in">
   <a class="logo" href="#top">Валит <b>Султанов</b></a>
   <div class="links">
-    <a href="#uslugi">Услуги</a><a href="#keisy">Кейсы</a><a href="#kak">Как работаем</a><a href="#kontakty">Контакты</a>
+    <a href="#karta">Карта денег</a><a href="#uslugi">Услуги</a><a href="#keisy">Кейсы</a><a href="#kak">Как работаем</a><a href="#kontakty">Контакты</a>
   </div>
   <a class="btn pr" href="#kontakty">Написать мне</a>
 </div></nav>
@@ -208,7 +236,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
       </div>
       <div class="row">
         <a class="btn pr" href="#kontakty">Обсудить задачу</a>
-        <a class="btn" href="#keisy">Смотреть кейсы</a>
+        <a class="btn" href="#karta">Где деньги в моём проекте?</a>
       </div>
     </div>
     <div class="fig" id="pix" role="img" aria-label="Рассыпанные пиксели собираются в цельную форму с одним оранжевым пикселем"><canvas></canvas></div>
@@ -226,7 +254,45 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;fo
   <b>Haier</b><b>Okko</b><b>Skillbox</b><b>Нетология</b><b>Insight People</b><b>ОНФ</b><b>Bang Bang Education</b><b>Phygital+</b><b>Ultimate Education</b>
 </div></section>
 
-<section class="band" style="padding-top:0" id="obo-mne"><div class="in about">
+<section class="band map" id="karta"><div class="in">
+  <div class="mapg">
+    <div>
+      <span class="badge">С чего начать работу со мной</span>
+      <h2 class="hd">Дорожная карта: где деньги в вашем проекте</h2>
+      <p class="lead">Консультация-разбор, после которой вы видите свой проект как на карте: где деньги уже есть, где они утекают и где лежат, но вы их пока не забираете.</p>
+      <ul class="find">
+        <li><b>Где основные деньги</b>Какой продукт и канал на самом деле кормят проект</li>
+        <li><b>Где утекают</b>Что просело и почему: трафик, продукт или продажи</li>
+        <li><b>Что не измеряется</b>Источники продаж, которые никто не видит в отчётах</li>
+        <li><b>Где лежат неиспользованные</b>Аудитория, база и связки, которые не приносят денег</li>
+      </ul>
+      <div class="row"><a class="btn pr" href="#kontakty" data-dir="map">Хочу карту для своего проекта</a></div>
+    </div>
+    <div class="doc" aria-label="Из чего состоит карта">
+      <div class="dh"><b>Что вы получите</b><span>документ + сессия</span></div>
+      <ol>
+        <li><div><b>Аудит проекта</b><span>Сайт, соцсети, воронка, продукты — по открытым данным</span></div></li>
+        <li><div><b>Разбор ваших цифр</b><span>Выручка, каналы, конверсии: где растёт, где падает</span></div></li>
+        <li><div><b>Диагноз</b><span>Что работает, что не работает и почему</span></div></li>
+        <li><div><b>Варианты стратегии</b><span>2–3 пути с плюсами, минусами и моей рекомендацией</span></div></li>
+        <li><div><b>Решения собственника</b><span>Список вопросов, которые можете закрыть только вы</span></div></li>
+        <li><div><b>План на 90 дней</b><span>По месяцам, с ответственными и тремя главными метриками</span></div></li>
+        <li><div><b>Стратегическая сессия</b><span>Встреча на 2–2,5 часа, где всё это превращается в решения</span></div></li>
+      </ol>
+    </div>
+  </div>
+  <div class="ex">
+    <h3>Пример: экосистема из трёх проектов</h3>
+    <ul>
+      <li>Продукт для дома, офлайн-студии и онлайн-школа одного владельца. Части не были связаны, и каждая искала клиентов с нуля.</li>
+      <li>Нашли, что почти все деньги приносит один продукт, а падение продаж связано с трафиком, а не с продуктом.</li>
+      <li>Главный источник доверия — автор с аудиторией в сотни тысяч — не измерялся вообще: продажи от него терялись в «органике».</li>
+      <li>Итог: семь решений для собственника, стратегия объединения и план на 90 дней. От первого аудита до стратегической сессии прошло 8 дней.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="obo-mne"><div class="in about">
   <div>
     <h2 class="hd">Коротко обо мне</h2>
     <p class="lead">Я соединяю три вещи: креатив, технологии и бизнес. Придумываю, как должно выглядеть решение, собираю его на нейросетях и проверяю, приносит ли оно деньги.</p>
@@ -321,6 +387,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const TG="https://t.me/aivalitgolovanebolit";
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const nm=id=>id==="map"?"Дорожная карта: где деньги":SVC.find(s=>s.id===id).name;
 const SVC=[
  {id:"content",name:"Контент, который набирает охваты",for:"Для бизнеса и экспертов, которым нужны просмотры, подписчики и клиенты без постоянной оплаты рекламы.",
   list:["Разбираю ваш продукт и аудиторию","Нахожу форматы видео и постов, которые цепляют именно ваших людей","Делаю первые ролики — в том числе с помощью нейросетей","Смотрим, что заходит, и собираем систему регулярного выпуска"],
@@ -336,6 +403,7 @@ const SVC=[
   get:"Новый продукт или направление, которое вы не смогли бы собрать в одиночку.",hot:1}
 ];
 const REQ=[
+ ["Не понимаю, где ещё деньги в моём проекте","Увидеть, где деньги есть, где утекают и где лежат неиспользованные","map","Дорожная карта: аудит, разбор цифр и план на 90 дней"],
  ["Хочу больше охватов и клиентов из соцсетей","Свой поток внимания, не зависящий от рекламы","content","Разбор продукта и аудитории: какие форматы сработают у вас"],
  ["Хочу использовать нейросети в бизнесе","Понять, где AI сэкономит деньги именно вам","team","Короткая диагностика: где эффект будет, а куда не стоит тратить время"],
  ["Команда тратит много времени на контент","Ускорить продакшен без потери качества","team","Пилотное обучение команды на ваших реальных задачах"],
@@ -343,8 +411,13 @@ const REQ=[
  ["Нужен бот или AI-ассистент","Снять с людей повторяющиеся задачи","ai","Описываем процесс и собираем первую версию ассистента"],
  ["Есть большая идея и ресурсы","Найти партнёра, который соберёт её с вами","partner","Разговор об идее: что нужно, чтобы её реализовать"]
 ];
-const CATS=[["all","Все"],["content","Контент и охваты"],["ai","AI и продукты"],["edu","Обучение команд"],["prod","Продакшен"]];
+const CATS=[["all","Все"],["money","Стратегия и деньги"],["content","Контент и охваты"],["ai","AI и продукты"],["edu","Обучение команд"],["prod","Продакшен"]];
 const CASES=[
+ {id:"map-eco",c:"money",who:"Карта денег экосистемы",sh:"Три проекта одного владельца: где деньги и как их связать",num:["90 дней","план с тремя метриками"],
+  task:"Владелец трёх проектов — продукт для дома, офлайн-студии и онлайн-школа — хотел понять, почему продажи просели и как объединить проекты.",
+  did:"Провёл аудит трёх проектов по открытым данным, разобрал цифры клиента за 8 месяцев, предложил три стратегии объединения и провёл стратегическую сессию.",
+  more:"Выяснилось, что почти все деньги даёт один продукт, а падение продаж связано с трафиком, а не с продуктом. Главный источник доверия — автор с аудиторией в сотни тысяч — не отслеживался, и продажи от него терялись в «органике». На сессии собственник получил семь решений, стратегию «общий клиент, разные вывески» и план на 90 дней.",
+  res:[["8 дней","от аудита до сессии"],["7","решений собственника"],["90 дней","план с метриками"]],img:[]},
  {id:"beautydolls",c:"content",who:"BeautyDolls",sh:"Сериал с куклами, полностью сделанный нейросетями",num:["40 млн","просмотров за 30 дней"],
   task:"Проверить, может ли AI-контент без съёмок, актёров и студии собрать большую аудиторию.",
   did:"Придумал формат и героинь, написал сценарии и раскадровки, собрал картинки и анимацию на нейросетях.",
@@ -396,7 +469,7 @@ const CASES=[
 ];
 
 $("#svc").innerHTML=SVC.map(s=>`<article class="s${s.hot?" hot":""}"><h3 class="hd">${s.name}</h3><p class="for">${s.for}</p><ul>${s.list.map(x=>`<li>${x}</li>`).join("")}</ul><p class="get"><b>Что получите:</b> ${s.get}</p><div class="row"><a class="btn pr" href="#kontakty" data-dir="${s.id}">Обсудить</a></div></article>`).join("");
-$("#fd").innerHTML=SVC.map(s=>`<option value="${s.id}">${s.name}</option>`).join("")+`<option value="x">Пока не знаю — нужна консультация</option>`;
+$("#fd").innerHTML=`<option value="map">Дорожная карта: где деньги в проекте</option>`+SVC.map(s=>`<option value="${s.id}">${s.name}</option>`).join("")+`<option value="x">Пока не знаю — нужна консультация</option>`;
 
 const cnt=k=>k==="all"?CASES.length:CASES.filter(x=>x.c===k).length;
 const label=k=>CATS.find(x=>x[0]===k)[1];
@@ -440,7 +513,7 @@ render();
 let cur=0;const reqs=$("#reqs");
 reqs.innerHTML=REQ.map((r,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}">${r[0]}</button>`).join("");
 const show=i=>{cur=i;const r=REQ[i];reqs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
- $("#aNeed").textContent=r[1];$("#aDir").textContent=SVC.find(s=>s.id===r[2]).name;$("#aStep").textContent=r[3];};
+ $("#aNeed").textContent=r[1];$("#aDir").textContent=nm(r[2]);$("#aStep").textContent=r[3];};
 reqs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});show(0);
 document.addEventListener("click",e=>{const a=e.target.closest("[data-dir]");if(a)$("#fd").value=a.dataset.dir});
 $("#aBtn").addEventListener("click",()=>{$("#fd").value=REQ[cur][2];if(!$("#fm").value)$("#fm").value=REQ[cur][0]+". "});
