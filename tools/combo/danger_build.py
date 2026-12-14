@@ -90,6 +90,7 @@ for i, sg in enumerate(S["segs"]):
             ln = (dur(q["vid"]) - st - 0.05) if last else q["len"]
             if last: ln = min(ln, d - t)
             g = grade.lstrip(",") if q.get("grade", True) and grade else "null"
+            if q.get("gray"): g = "hue=s=0,eq=brightness=-0.10:contrast=1.1,vignette=PI/3"
             chain += (f"[{k}:v]trim=start={st:.3f}:duration={ln:.3f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=increase,"
                       f"crop={W}:{H},fps={FPS},setsar=1,{g}" + (f",tpad=stop_mode=clone:stop_duration={d:.3f}" if last else "") + f"[m{k}];")
             if k: cuts.append(t)
