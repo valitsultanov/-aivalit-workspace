@@ -1,0 +1,88 @@
+{
+ "out": "projects/kids-development/ugc-format/safe-3hurt.mp4",
+ "word": "SAFE",
+ "bed": "/tmp/claude-0/s/625730526899/scratchpad/safe/drone.mp3",
+ "riser": "/tmp/claude-0/s/625730526899/scratchpad/safe/riser.mp3",
+ "boom": "/tmp/claude-0/s/625730526899/scratchpad/safe/boom.mp3",
+ "label": "AI-generated",
+ "segs": [
+  {
+   "kind": "hook",
+   "vids": [
+    "/tmp/claude-0/s/625730526899/scratchpad/hurt/c0.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/hurt/x0.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/hurt/c1.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/hurt/x1.mp4",
+    "/tmp/claude-0/s/625730526899/scratchpad/hurt/x2.mp4"
+   ],
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/hurt/f0.wav",
+   "title": "3 ways parents hurt their newborn",
+   "sub": "without knowing it",
+   "pad": 0.2
+  },
+  {
+   "kind": "mistake",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/hurt/f1.wav",
+   "label": "MISTAKE #1",
+   "title": "Tight swaddle, legs straight",
+   "fix": "✓ Loose at the hips, legs bent like a frog",
+   "fix_len": 3.0,
+   "seq": [
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/c0.mp4",
+     "len": 4.2
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/x0.mp4",
+     "grade": false,
+     "tag": "HIP SOCKET"
+    }
+   ]
+  },
+  {
+   "kind": "mistake",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/hurt/f2.wav",
+   "label": "MISTAKE #2",
+   "title": "Sleeping slumped in a car seat at home",
+   "fix": "✓ Sleep flat on the back, in the crib",
+   "fix_len": 2.8,
+   "seq": [
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/c1.mp4",
+     "len": 4.6
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/x1.mp4",
+     "grade": false,
+     "tag": "AIRWAY"
+    }
+   ]
+  },
+  {
+   "kind": "mistake",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/hurt/f3.wav",
+   "label": "MISTAKE #3",
+   "title": "Shaking. Even for a few seconds.",
+   "fix": "✓ Never shake. Put baby down, step away.",
+   "fix_len": 2.6,
+   "seq": [
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/c2.mp4",
+     "len": 2.3
+    },
+    {
+     "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/x2.mp4",
+     "grade": false,
+     "tag": "BRAIN"
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "vid": "/tmp/claude-0/s/625730526899/scratchpad/hurt/c2b.mp4",
+   "voice": "/tmp/claude-0/s/625730526899/scratchpad/hurt/f4.wav",
+   "title": "Crying too much? Crib. Step out. Breathe. Call someone.",
+   "pad": 1.2
+  }
+ ]
+}

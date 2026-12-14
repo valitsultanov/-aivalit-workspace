@@ -27,6 +27,7 @@ Style: Label,Inter,54,&H00FFFFFF,&H00FFFFFF,&H002020E0,&H002020E0,-1,0,0,0,100,1
 Style: Title,Inter,92,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,8,70,70,360,1
 Style: Hook,Inter,120,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,8,3,8,60,60,300,1
 Style: Fix,Inter,70,&H00FFFFFF,&H00FFFFFF,&H0050B030,&H0050B030,-1,0,0,0,100,100,0,0,3,20,0,2,70,70,300,1
+Style: Tag,Inter,62,&H00FFFFFF,&H00FFFFFF,&H002020E0,&H002020E0,-1,0,0,0,100,100,0,0,3,18,0,2,70,70,520,1
 Style: Small,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
 Style: Big,Inter,170,&H001E8CFF,&H001E8CFF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,5,40,40,0,1
 Style: Ring,Inter,20,&HFF000000,&HFF000000,&H002020FF,&H00000000,0,0,0,0,100,100,0,0,1,14,0,7,0,0,0,1
@@ -78,9 +79,30 @@ for i, sg in enumerate(S["segs"]):
     ass = os.path.join(TMP, f"s{i}.ass"); open(ass, "w").write(HEAD + "\n".join(ev) + "\n")
     out = os.path.join(TMP, f"s{i}.mp4")
     flash = ",fade=t=in:st=0:d=0.12:color=white" if kind == "mistake" else ""
-    vids = sg.get("vids") or ([sg["vid"]] if sg.get("vid") else [])
+    seq = sg.get("seq")
+    vids = [q["vid"] for q in seq] if seq else (sg.get("vids") or ([sg["vid"]] if sg.get("vid") else []))
     tf = None
-    if vids:
+    if seq:
+        # scene -> anatomy: clips in order, white flash + boom on each cut, last clip freezes to fill
+        cuts, t, chain = [], 0.0, ""
+        for k, q in enumerate(seq):
+            st = q.get("start", 0.0); last = k == len(seq) - 1
+            ln = (dur(q["vid"]) - st - 0.05) if last else q["len"]
+            if last: ln = min(ln, d - t)
+            g = grade.lstrip(",") if q.get("grade", True) and grade else "null"
+            chain += (f"[{k}:v]trim=start={st:.3f}:duration={ln:.3f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=increase,"
+                      f"crop={W}:{H},fps={FPS},setsar=1,{g}" + (f",tpad=stop_mode=clone:stop_duration={d:.3f}" if last else "") + f"[m{k}];")
+            if k: cuts.append(t)
+            if q.get("tag"):
+                ev.insert(0, f"Dialogue: 1,{ts(t+0.1)},{ts(min(d, t+ln) if not last else d)},Tag,,0,0,0,,{{\\fad(100,0)}}{esc(q['tag'])}")
+            t += ln
+        src = chain + "".join(f"[m{k}]" for k in range(len(seq))) + f"concat=n={len(seq)}:v=1:a=0,trim=0:{d:.3f}[raw];[raw]"
+        fl = "+".join(f"between(t,{c:.3f},{c+0.1:.3f})" for c in cuts) or "0"
+        vf = f"drawbox=x=0:y=0:w={W}:h={H}:color=white@0.85:t=fill:enable='{fl}',ass={ass}:fontsdir={FONTS},format=yuv420p"
+        vf_full = src + vf
+        tf = cuts[0] if cuts else None
+        open(ass, "w").write(HEAD + "\n".join(ev) + "\n")
+    elif vids:
         # real motion: play the clip(s), then freeze on the tense frame with a flash + boom
         flash = ""
         if len(vids) > 1:  # montage: fast cuts, last part of each clip
