@@ -1,12 +1,16 @@
 # AiValit Workspace
 
-Operational workspace for AiValit assistant.
+Рабочее пространство ассистента AiValit.
 
-## Structure
-- `content/` — knowledge base, scripts, FAQ, onboarding materials
-- `scripts/` — automation scripts
-- `models/` — model/config artifacts
-- `memory/` — daily memory notes
-- `archive/tmp/` — temporary media and transcriptions
-- `.openclaw/` — runtime state/logs
+## Структура
+- `content/00_Master_Index.md` — главный индекс базы знаний
+- `content/bot/` — бот: контекст, сценарий «СТАРТ НОВИЧОК», 3 урока, интенты, переход к офферу
+- `content/products/` — каталог продуктов, кейсы, Beginner Track
+- `content/faq/` — FAQ и PDF-библиотека
+- `content/telegram/` — закрепы, шаблоны ответов, анонсы
+- `content/analytics/` — анализ канала, входящие запросы клиентов
+- `scripts/` — автозагрузка из Telegram на Яндекс.Диск
+- `memory/` — дневник ассистента
+- `.openclaw/` — служебное состояние
 
+Правила работы с репозиторием — в `CONTRIBUTING.md`.
