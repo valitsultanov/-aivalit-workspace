@@ -550,6 +550,77 @@ footer .fl a:hover{color:var(--acc)}
 @media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
 #dGal .cv{background:#181716 url(img/hero-end.jpg) 70% center/cover;color:#F0EEE9;box-shadow:none}#dGal .cv::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,23,22,.2),rgba(24,23,22,.85))}#dGal .cv .bn{color:var(--acc)}
 @media(max-width:600px){.stats b{font-size:clamp(34px,10.5vw,44px);white-space:nowrap}.stats button{padding:18px 16px 16px}.stats span{font-size:15px}.venn .c b{font-size:12px}.fmt{grid-template-columns:minmax(0,1fr)}.kick{line-height:1.5}.dims ol{grid-template-columns:minmax(0,1fr)}.dims li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:12px;padding:18px}.dims li::before{grid-row:1/3;margin:0}.dims b{hyphens:manual;overflow-wrap:normal}.ptabs button{font-size:13px}.opts button{padding:8px 12px;font-size:13px}}
+/* ===== правки v2 ===== */
+.lead.w2{max-width:46ch}
+.tmap{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:clamp(22px,3vw,36px) 0 clamp(22px,3vw,32px);position:relative;padding-top:26px}
+.tmap .tl{position:absolute;top:0;left:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.tmap .tm{flex:1 1 150px;background:var(--card);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.tmap .tm b{font:800 clamp(22px,2.2vw,30px)/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.tmap .tm small{font-size:13px;color:var(--soft);line-height:1.35}
+.tmap .tm.hot{background:var(--acc);color:#fff}.tmap .tm.hot small{color:rgba(255,255,255,.85)}
+.tmap i{font:800 26px/1 "Fira Sans Extra Condensed",sans-serif;font-style:normal;color:var(--acc);align-self:center}
+.marq{overflow:hidden;padding:clamp(26px,3vw,38px) 0;margin:clamp(18px,2vw,26px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq .mt{display:flex;gap:clamp(34px,4vw,60px);width:max-content;will-change:transform}
+.marq b{font:800 clamp(26px,3vw,44px)/1.1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;white-space:nowrap}
+.marq b:nth-child(3n+2){color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.marq{-webkit-mask-image:none;mask-image:none}.marq .mt{flex-wrap:wrap;justify-content:center;width:auto;gap:8px 30px}.marq .mt b[aria-hidden]{display:none}}
+.venn{--p:1;--q:1}
+.venn .c1{transform:translateY(calc((1 - var(--p)) * -34%))}
+.venn .c2{transform:translate(calc((1 - var(--p)) * -30%),calc((1 - var(--p)) * 24%))}
+.venn .c3{transform:translate(calc((1 - var(--p)) * 30%),calc((1 - var(--p)) * 24%))}
+.venn .core{transform:translate(-50%,-50%) scale(calc(.2 + .8 * var(--q)));opacity:var(--q)}
+.forms.wide{margin-top:clamp(20px,2.4vw,32px);padding:clamp(18px,2.4vw,34px) clamp(20px,3vw,40px)}
+.forms .fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,3vw,44px)}
+.forms.wide .fg div{padding:20px 0}
+.forms.wide small{font-size:14px}
+.forms.wide b{font-size:clamp(18px,1.6vw,22px);line-height:1.3;display:block}
+.forms.wide .fin{font-size:clamp(19px,1.8vw,24px)}
+.shelf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center;margin-top:clamp(28px,3vw,40px);padding:clamp(20px,2.4vw,30px);border-radius:22px;background:#181716;color:#F0EEE9;text-decoration:none;transition:transform .2s}
+.shelf:hover{transform:translateY(-3px)}
+.shelf span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.shelf b{grid-column:1;font:800 clamp(22px,2.4vw,32px)/1.05 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.shelf i{grid-column:2;grid-row:1/3;font-style:normal;font-size:32px;color:var(--acc)}
+.cat{list-style:none;margin:clamp(24px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:c}
+.cat li{counter-increment:c;background:#23211f;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.cat li::before{content:counter(c,decimal-leading-zero);font:800 34px/1 "Fira Sans Extra Condensed",sans-serif;color:var(--acc)}
+.cat b{font-size:19px;line-height:1.25}
+.cat span{font-size:15px;color:var(--dsoft)}
+.hand{margin:22px 0 0;display:grid;gap:10px}
+.hand div{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center;gap:14px;font-size:13px;color:var(--dsoft)}
+.hand i{height:10px;border-radius:99px}
+.hand .me2{background:linear-gradient(90deg,#FF5A1F 0%,#FF5A1F 35%,rgba(255,90,31,.12) 100%)}
+.hand .you{background:linear-gradient(90deg,rgba(240,238,233,.08) 0%,rgba(240,238,233,.25) 40%,#F0EEE9 100%)}
+.dk2{background:#0f0e0d;color:var(--dink);--ink:var(--dink);--soft:var(--dsoft);--line:var(--dline);--card:#1d1b19}
+.dk2 .q{color:var(--acc)}
+.dk2 .lt{background:#1d1b19}
+.labg{align-items:stretch}
+.prods{display:grid;gap:12px}
+.prods .lt{min-height:0}
+.note{margin:clamp(22px,3vw,32px) 0 0;padding:18px 22px;border-left:3px solid var(--acc);font-size:clamp(16px,1.4vw,19px);max-width:62ch;color:#e6e1d9;background:rgba(255,90,31,.06);border-radius:0 14px 14px 0}
+.archbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding:clamp(22px,3vw,38px);margin-top:8px}
+.archbox .ah{display:block;font:800 clamp(26px,2.6vw,36px)/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase;margin-bottom:8px}
+.archbox .soft{color:var(--dsoft);margin:0 0 14px}
+.archbox .archOut{font-size:16px;color:#e6e1d9;border-left:1px solid #34312e;padding-left:clamp(18px,2.4vw,32px)}
+.capg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin:clamp(10px,2vw,24px) 0}
+.cycle.big{max-width:600px}
+.talk{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#181716;color:#F0EEE9;display:flex;align-items:flex-end}
+.talk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(.2)}
+.talk::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,23,22,.55),rgba(24,23,22,.1) 30%,rgba(24,23,22,.15) 55%,rgba(24,23,22,.92))}
+.talk div{position:relative;z-index:1;padding:24px;display:flex;flex-direction:column;gap:6px}
+.talk .play{width:56px;height:56px;border-radius:50%;background:var(--acc);display:grid;place-items:center;margin-bottom:8px}
+.talk .play::after{content:"";border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.talk b{font:800 clamp(24px,2.4vw,32px)/1 "Fira Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.talk small{font-size:14px;color:#cfc9c0}
+.terr.wide{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.terr.wide div{padding:22px;min-height:190px;display:flex;flex-direction:column;gap:6px}
+.terr.wide i{font:800 30px/1 "Fira Sans Extra Condensed",sans-serif;font-style:normal;color:var(--acc);margin-bottom:14px}
+.terr.wide b{font-size:20px}
+.terr.wide span{font-size:15px}
+.kitend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:22px}
+.kitend .soft{margin:0}
+@media(max-width:960px){.forms .fg{grid-template-columns:repeat(2,minmax(0,1fr))}.cat{grid-template-columns:repeat(2,minmax(0,1fr))}.terr.wide{grid-template-columns:repeat(2,minmax(0,1fr))}.capg{grid-template-columns:minmax(0,1fr)}.talk{max-width:420px;width:100%;margin:0 auto;aspect-ratio:1}.archbox{grid-template-columns:minmax(0,1fr)}.archbox .archOut{border-left:0;padding-left:0;border-top:1px solid #34312e;padding-top:18px}}
+@media(max-width:600px){.forms .fg{grid-template-columns:minmax(0,1fr)}.forms.wide .fg div{padding:14px 0}.cat{grid-template-columns:minmax(0,1fr)}.terr.wide{grid-template-columns:minmax(0,1fr)}.terr.wide div{min-height:0}.terr.wide i{margin-bottom:6px;padding-bottom:0}.tmap{flex-direction:column}.tmap i{align-self:center;line-height:.6}.tmap .tm{flex:none}.hand div{grid-template-columns:100px minmax(0,1fr)}.shelf i{font-size:26px}}
+.forms .fg{padding:0!important;border-bottom:0!important}
 </style>
 <script>(function(d){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("ent");setTimeout(function(){d.classList.add("go")},3500)})(document.documentElement)</script>
 </head>
@@ -558,7 +629,7 @@ footer .fl a:hover{color:var(--acc)}
 <nav aria-label="Основная навигация"><div class="in">
   <a class="logo" href="#top">Valit <b>Sultanov.</b></a>
   <div class="links">
-    <a href="#keisy">Кейсы</a><a href="#sozdat">Что создаём</a><a href="#metod">Метод</a><a href="#lab">Лаборатория</a><a href="#kit">KIT</a>
+    <a href="#keisy">Кейсы</a><a href="#sozdat">Что создаём</a><a href="#rol">Роль</a><a href="#metod">Метод</a><a href="#lab">Лаборатория</a><a href="#kit">KIT</a>
   </div>
   <a class="btn pr" href="#kontakty">Начать разговор</a>
 </div></nav>
@@ -594,9 +665,16 @@ footer .fl a:hover{color:var(--acc)}
 <section class="band" id="masshtab"><div class="in">
   <span class="kick">01 / Selected achievements</span>
   <h2 class="hd">Идеи имеют вес, когда обретают&nbsp;<em class="ac">форму.</em></h2>
-  <div class="two">
-    <p class="lead">От создания визуальных образов до построения производственных систем, образовательных бизнесов, медийных активов и цифровых продуктов.</p>
-    <p class="lead soft">Моя профессиональная территория — создание нового на пересечении разных индустрий, компетенций и технологий.</p>
+  <p class="lead">От визуальных образов до производственных систем, образовательных бизнесов, медийных активов и цифровых продуктов.</p>
+  <div class="tmap" role="img" aria-label="Моя территория: новое на пересечении индустрий, компетенций и технологий">
+    <span class="tl">Моя территория</span>
+    <div class="tm"><b>Индустрии</b><small>кино, образование, медиа, бизнес</small></div>
+    <i aria-hidden="true">×</i>
+    <div class="tm"><b>Компетенции</b><small>искусство, инженерия, предпринимательство</small></div>
+    <i aria-hidden="true">×</i>
+    <div class="tm"><b>Технологии</b><small>AI, продакшен, цифровые продукты</small></div>
+    <i aria-hidden="true">=</i>
+    <div class="tm hot"><b>Новое</b><small>то, чего ещё не существовало</small></div>
   </div>
   <div class="stats">
     <button type="button" data-case="beautydolls"><b>40 млн</b><span>Просмотров за 30 дней</span><small>BeautyDolls ↗︎</small></button>
@@ -604,7 +682,9 @@ footer .fl a:hover{color:var(--acc)}
     <button type="button" data-case="onf"><b>50 млн+</b><span>Просмотров социального контента</span><small>Проекты ОНФ ↗︎</small></button>
     <button type="button" data-case="skillbox"><b>2014</b><span>Создание продакшена Skillbox с нуля</span><small>Начало работы над системой ↗︎</small></button>
   </div>
-  <div class="logos" aria-label="Проекты и партнёры"><b>Skillbox</b><b>Haier</b><b>Okko</b><b>Mobile.School</b><b>Bang Bang Education</b><b>Phygital+</b></div>
+  <div class="marq" aria-label="Проекты и партнёры: Skillbox, Haier, Okko, Mobile.School, Bang Bang Education, Phygital+, Mercedes-Benz Fashion Week, Viber, Bacardi, Nikon, Lamoda, Нетология, Ultimate Education, Insight People">
+    <div class="mt" id="marq"><b>Skillbox</b><b>Haier</b><b>Mercedes-Benz Fashion Week</b><b>Okko</b><b>Viber</b><b>Mobile.School</b><b>Bacardi</b><b>Bang Bang Education</b><b>Nikon</b><b>Phygital+</b><b>Lamoda</b><b>Нетология</b><b>Ultimate Education</b><b>Insight People</b></div>
+  </div>
   <div class="reel" aria-label="Шоурил">
     <img src="img/hero-end.jpg" alt="" loading="lazy" decoding="async">
     <div><span class="play" aria-hidden="true"></span><b>Selected works</b><small>Шоурил реальных проектов — скоро здесь</small></div>
@@ -616,7 +696,7 @@ footer .fl a:hover{color:var(--acc)}
   <span class="kick">02 / The creator</span>
   <h2 class="hd">Три природы. <em class="ac">Одно мышление.</em></h2>
   <div class="tri">
-    <div class="venn" role="img" aria-label="Художник, инженер и предприниматель пересекаются в одном мышлении">
+    <div class="venn" id="venn" role="img" aria-label="Художник, инженер и предприниматель пересекаются в одном мышлении">
       <span class="c c1"><b>Художник</b></span><span class="c c2"><b>Инженер</b></span><span class="c c3"><b>Предприниматель</b></span><span class="core">Валит</span>
     </div>
     <div>
@@ -647,22 +727,18 @@ footer .fl a:hover{color:var(--acc)}
 <section class="band glow" id="masshtab-vash"><div class="in">
   <span class="kick">03 / Your next scale</span>
   <h2 class="hd big">Масштаб уже созданного не равен <em class="ac">масштабу возможного.</em></h2>
-  <p class="q">Что уже есть в вашем бизнесе, но ещё не стало самостоятельным бизнесом?</p>
-  <div class="two">
-    <div>
-      <p class="lead">За годы предпринимательской деятельности вы накопили значительно больше, чем отражено в финансовых показателях вашей компании.</p>
-      <p class="soft">Знания об индустрии. Уникальную экспертность. Технологии работы. Репутацию. Аудиторию. Данные. Команду. Понимание потребностей рынка.</p>
-      <p class="soft">Часть этих ресурсов может приобрести совершенно новую форму.</p>
-    </div>
-    <div class="forms dkcard">
+  <p class="q">Что уже есть в вашем бизнесе, но ещё не стало самодостаточным продуктом?</p>
+  <p class="lead w2">За годы предпринимательской деятельности вы накопили значительно больше, чем отражено в финансовых показателях вашей компании.</p>
+  <div class="forms dkcard wide">
+    <div class="fg">
       <div><small>20 лет отраслевого опыта</small><b>Цифровой продукт для вашей индустрии.</b></div>
       <div><small>Уникальная методология</small><b>SaaS-сервис для профессионального рынка.</b></div>
       <div><small>Экспертность команды</small><b>AI-инструменты, которые могут использовать другие компании.</b></div>
       <div><small>Сильный продукт</small><b>Собственная медийная система и органический трафик.</b></div>
       <div><small>Накопленные данные</small><b>Новые сервисы и продуктовые решения.</b></div>
       <div><small>Нереализованные замыслы</small><b>Новые направления бизнеса.</b></div>
-      <p class="fin">Возможно, часть вашего следующего бизнеса уже существует. Пока — в другой форме.</p>
     </div>
+    <p class="fin">Возможно, часть вашего следующего бизнеса уже существует. Пока — в другой форме.</p>
   </div>
 </div></section>
 
@@ -671,13 +747,6 @@ footer .fl a:hover{color:var(--acc)}
   <span class="kick">04 / Ways to create</span>
   <h2 class="hd">Что мы можем <em class="ac">создать вместе?</em></h2>
   <div class="ways" id="ways"></div>
-  <h3 class="sub3">Форматы взаимодействия</h3>
-  <div class="fmt">
-    <div><b>Стратегический консалтинг</b><span>Необходимо понять, что имеет смысл создавать</span></div>
-    <div><b>Прототипирование</b><span>Есть идея, которую необходимо материализовать и проверить</span></div>
-    <div><b>Создание продукта</b><span>Необходимо разработать и запустить решение</span></div>
-    <div><b>Предпринимательское партнёрство</b><span>Есть потенциал для совместного создания нового бизнеса</span></div>
-  </div>
 </div></section>
 
 <!-- 06 -->
@@ -688,6 +757,7 @@ footer .fl a:hover{color:var(--acc)}
   <div class="bento" id="bento"></div>
   <h3 class="sub3">Ещё проекты</h3>
   <div class="mini" id="mini"></div>
+  <a class="shelf" href="#lab"><span>Витрина продуктов</span><b>SaaS и AI-инструменты, которые можно попробовать прямо сейчас</b><i aria-hidden="true">→</i></a>
 </div></section>
 
 <dialog id="dlg" aria-labelledby="dTitle"><div class="dl">
@@ -695,72 +765,80 @@ footer .fl a:hover{color:var(--acc)}
   <div class="tx" id="dTx"></div>
 </div><button class="rb x" type="button" id="dClose" aria-label="Закрыть">✕</button></dialog>
 
-<!-- 07 -->
-<section class="band dk" id="lab"><div class="in">
-  <span class="kick">06 / The lab</span>
-  <h2 class="hd">Не верьте на слово. <em class="ac">Попробуйте.</em></h2>
-  <div class="two">
-    <p class="lead">Некоторые вещи невозможно в полной мере объяснить словами. Их необходимо увидеть в действии.</p>
-    <p class="soft">Здесь — работающие демонстрации и честно обозначенные экспериментальные прототипы. Без декоративных интерфейсов.</p>
+<!-- 06b role -->
+<section class="band dk" id="rol"><div class="in">
+  <span class="kick">06 / My role</span>
+  <h2 class="hd">Я захожу в проект <em class="ac">как катализатор.</em></h2>
+  <p class="lead w2">Не подрядчик на годы и не ещё один сотрудник. Моя задача — запустить реакцию: найти точку роста, собрать систему и передать её вам работающей.</p>
+  <ol class="cat">
+    <li><b>Нахожу первый пиксель</b><span>Точку, с которой проект оживает и становится осязаемым.</span></li>
+    <li><b>Настраиваю процессы</b><span>Производство, AI-инструменты, экономику и ритм работы.</span></li>
+    <li><b>Собираю команду</b><span>Подбираю и обучаю людей, которые поведут проект дальше.</span></li>
+    <li><b>Отпускаю в свободное плавание</b><span>Проект остаётся за фаундером и работает без меня.</span></li>
+  </ol>
+  <div class="hand" aria-hidden="true">
+    <div><span>Моё участие</span><i class="me2"></i></div>
+    <div><span>Ваша команда</span><i class="you"></i></div>
   </div>
+  <p class="formula">Проект остаётся вашим. <em>Я нужен, чтобы он начал жить без меня.</em></p>
+</div></section>
+
+<!-- 07 -->
+<section class="band dk2" id="lab"><div class="in">
+  <span class="kick">07 / The lab</span>
+  <h2 class="hd">Не верьте на слово. <em class="ac">Попробуйте.</em></h2>
+  <p class="lead w2">Витрина моих продуктов: SaaS-сервисы и AI-инструменты, которые уже работают. Откройте и попробуйте сами.</p>
   <div class="labg">
-    <article class="lt arch">
-      <div class="lh"><span>01 · Прототип</span><b>Археология невозможного</b></div>
-      <p class="soft">Почему вы когда-то отложили идею? Выберите причину — и посмотрите, что изменилось.</p>
-      <div class="opts" id="archOpts" role="group" aria-label="Причина, по которой идея была отложена"></div>
-      <div class="archOut" id="archOut" aria-live="polite"></div>
-    </article>
     <article class="lt">
-      <div class="lh"><span>02 · Генеративное искусство</span><b>Поле возможностей</b></div>
-      <p class="soft">Живой генеративный объект. Ведите курсором или пальцем — линии меняют форму.</p>
+      <div class="lh"><span>Живой пример · Генеративное искусство</span><b>Поле возможностей</b></div>
+      <p class="soft">Ведите курсором или пальцем — линии меняют форму.</p>
       <canvas id="gen" aria-label="Интерактивный генеративный рисунок" role="img"></canvas>
     </article>
-    <article class="lt soon"><div class="lh"><span>03 · AI-инструменты</span><b>Попробовать функцию</b></div><p class="soft">Готовлю к публикации. Появится здесь, когда будет работать по-настоящему.</p></article>
-    <article class="lt soon"><div class="lh"><span>04 · SaaS-продукты</span><b>Получить результат</b></div><p class="soft">Витрина действующих сервисов: сценарии, спрос и модель монетизации. Скоро.</p></article>
+    <div class="prods">
+      <article class="lt soon"><div class="lh"><span>SaaS-продукт</span><b>Скоро в витрине</b></div><p class="soft">Здесь появится работающий сервис со ссылкой — откройте и получите результат.</p></article>
+      <article class="lt soon"><div class="lh"><span>AI-инструмент</span><b>Скоро в витрине</b></div><p class="soft">Попробуйте функцию прямо на сайте: загрузите фото или задайте запрос.</p></article>
+      <article class="lt soon"><div class="lh"><span>SaaS-продукт</span><b>Скоро в витрине</b></div><p class="soft">Ещё один действующий продукт — со сценарием и результатом за минуту.</p></article>
+    </div>
   </div>
+  <p class="note">Ещё несколько лет назад такой продукт требовал месяцев работы и большой команды. Сегодня идею можно потрогать за дни — вы только что в этом убедились.</p>
 </div></section>
 
 <!-- 08 -->
 <section class="band glow" id="arheologia"><div class="in">
-  <span class="kick">07 / The archaeology of the impossible</span>
+  <span class="kick">08 / The archaeology of the impossible</span>
   <h2 class="hd big">Вчерашнее невозможное <em class="ac">имеет срок годности.</em></h2>
-  <p class="q">Вспомните идею, от которой вы отказались несколько лет назад. Что, если причины, по которым вы её отложили, больше не актуальны?</p>
-  <div class="two">
+  <p class="q">Вспомните идею, от которой вы отказались несколько лет назад. Что, если причины больше не актуальны?</p>
+  <div class="archbox dkcard">
     <div>
-      <p class="lead">У каждого опытного предпринимателя существует собственный архив нереализованных замыслов.</p>
-      <p class="soft">Проекты, для которых не хватало технологий. Продукты, экономика которых не сходилась. Идеи, требовавшие слишком больших команд, инвестиций и времени.</p>
-      <p class="soft">Когда-то отказаться от них было рациональным решением. Но с тех пор изменилась сама экономика создания.</p>
+      <b class="ah">Почему вы её отложили?</b>
+      <p class="soft">Выберите причину — и посмотрите, что изменилось с тех пор.</p>
+      <div class="opts" id="archOpts" role="group" aria-label="Причина, по которой идея была отложена"></div>
     </div>
-    <div class="tn glass">
-      <div><small>Тогда</small><span>Масштабирование экспертности требовало увеличения команды.</span><small class="now">Сегодня</small><b>Часть экспертности можно воплотить в цифровом продукте.</b></div>
-      <div><small>Тогда</small><span>Разработка нишевого сервиса могла быть экономически неоправданной.</span><small class="now">Сегодня</small><b>Новые инструменты позволяют дешевле исследовать отдельные продуктовые гипотезы.</b></div>
-      <div><small>Тогда</small><span>Масштабное медийное производство требовало значительной инфраструктуры.</span><small class="now">Сегодня</small><b>Генеративные технологии открывают новые модели создания контента.</b></div>
-    </div>
+    <div class="archOut" id="archOut" aria-live="polite"></div>
   </div>
-  <p class="soft">Некоторые решения о невозможности продолжают жить значительно дольше обстоятельств, которыми были вызваны.</p>
   <p class="formula">Что из того, что вы считали невозможным несколько лет назад, <em>уже можно создать сегодня?</em></p>
   <div class="row"><a class="btn pr" href="#kontakty" data-start="idea2">Вернуться к нереализованной идее</a></div>
 </div></section>
 
 <!-- 09 -->
 <section class="band dk" id="metod"><div class="in">
-  <span class="kick">08 / The method</span>
+  <span class="kick">09 / The method</span>
   <h2 class="hd">У несуществующего тоже есть <em class="ac">архитектура.</em></h2>
   <p class="lead" style="color:var(--acc)">Инженерия возможного — мой подход к созданию нового.</p>
   <div class="two">
     <ol class="steps">
       <li><b>Проявление потенциала</b><span>Исследуем ваш бизнес, ресурсы, амбиции и реальные потребности рынка.</span></li>
       <li><b>Меню возможностей</b><span>Обнаруживаем перспективные сочетания и выбираем направление.</span></li>
-      <li><b>Первый пиксель</b><span>Придаём замыслу первую осязаемую форму.</span></li>
+      <li><b>Первый пиксель</b><span>За первые 72 часа вы видите первую осязаемую форму замысла.</span></li>
       <li><b>Материализация</b><span>Развиваем решение до работающего продукта или системы.</span></li>
-      <li><b>Рыночное зеркало</b><span>Проверяем реакцию рынка и экономическую гипотезу.</span></li>
+      <li><b>Подтверждение рынком</b><span>Проверяем идею деньгами: готовы ли люди за неё платить.</span></li>
       <li><b>Новый горизонт</b><span>Определяем возможности развития созданного.</span></li>
     </ol>
     <div>
       <p class="lead">Когда создаёшь то, чего раньше не существовало, невозможно заранее знать все ответы.</p>
-      <p class="soft">Поэтому я строю процесс так, чтобы ответы появлялись в ходе создания. Мы не обязаны сразу инвестировать в реализацию всего замысла. Сначала можно создать его первый фрагмент, проверить предположения и увидеть то, чего невозможно было обнаружить на уровне обсуждения.</p>
+      <p class="soft">Поэтому сначала создаём первый фрагмент замысла и проверяем предположения — ещё до больших вложений.</p>
       <div class="pixel" id="pixel">
-        <span class="kick">The first pixel</span>
+        <span class="kick">The first pixel · 72 часа</span>
         <svg viewBox="0 0 320 220" aria-hidden="true">
           <rect class="p-frame" x="20" y="10" width="280" height="200" rx="16"/>
           <rect class="p-bar" x="44" y="34" width="232" height="16" rx="6"/>
@@ -773,24 +851,18 @@ footer .fl a:hover{color:var(--acc)}
         <div class="ptabs" role="tablist" aria-label="Стадии создания"></div>
         <p class="pcap" id="pcap" aria-live="polite"></p>
       </div>
-      <p class="soft" style="margin-top:16px">Прежде чем инвестировать в создание целого мира, можно материализовать его первый фрагмент. Так мы превращаем неопределённость в знание, знание — в решение, решение — в действующий продукт.</p>
+      <p class="soft" style="margin-top:16px">Вы видите форму раньше, чем вкладываетесь в целое. Поэтому со мной безопасно: решение принимается, когда уже есть что потрогать.</p>
     </div>
   </div>
 </div></section>
 
 <!-- 10 -->
 <section class="band" id="kapital"><div class="in">
-  <span class="kick">09 / Generative capital</span>
-  <h2 class="hd">Создавать то, что позволяет <em class="ac">создавать дальше.</em></h2>
-  <p class="q dark">Высшая ценность созданного — в том, что благодаря ему становится возможным создать дальше.</p>
-  <div class="two">
-    <div>
-      <p class="lead">У каждого продукта есть прямая ценность. Он может приносить доход, решать задачи пользователей, экономить ресурсы или привлекать внимание.</p>
-      <p class="soft">Но меня особенно интересуют активы, которые становятся основанием для создания следующих активов.</p>
-      <p class="soft">Медийная система формирует аудиторию. Аудитория помогает обнаружить спрос. Спрос становится основанием для создания цифровых продуктов. Продукты дают новые данные, знания и возможности.</p>
-      <p class="formula">Так один проект может изменить перспективы целого бизнеса. <em>Я называю это генеративным капиталом.</em></p>
-    </div>
-    <div class="cycle" role="img" aria-label="Цикл: контент, аудитория, спрос, продукты, данные — и снова контент">
+  <span class="kick">10 / Generative capital</span>
+  <h2 class="hd">Каждый актив&nbsp;— <em class="ac">начало следующего.</em></h2>
+  <p class="q dark">Представьте продукт, который после запуска сам приносит вам новую аудиторию, спрос, данные и капитал.</p>
+  <div class="capg">
+    <div class="cycle big" role="img" aria-label="Цикл: контент, аудитория, спрос, продукты, данные — и снова контент">
       <svg viewBox="0 0 400 400" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF5A1F"/></marker></defs>
         <circle cx="200" cy="200" r="150" class="orb"/>
         <path class="arc" d="M243.9 56.6 A150 150 0 0 1 322.9 114.0" marker-end="url(#ah)"/><path class="arc" d="M350.0 197.4 A150 150 0 0 1 319.8 290.3" marker-end="url(#ah)"/><path class="arc" d="M248.8 341.8 A150 150 0 0 1 151.2 341.8" marker-end="url(#ah)"/><path class="arc" d="M80.2 290.3 A150 150 0 0 1 50.0 197.4" marker-end="url(#ah)"/><path class="arc" d="M77.1 114.0 A150 150 0 0 1 156.1 56.6" marker-end="url(#ah)"/>
@@ -798,52 +870,36 @@ footer .fl a:hover{color:var(--acc)}
       <span class="ctr">Генеративный<br>капитал</span>
       <span class="nd" style="left:50.0%;top:12.5%">Контент</span><span class="nd" style="left:85.7%;top:38.4%">Аудитория</span><span class="nd" style="left:72.0%;top:80.3%">Спрос</span><span class="nd" style="left:28.0%;top:80.3%">Продукты</span><span class="nd" style="left:14.3%;top:38.4%">Данные</span>
     </div>
+    <div class="talk" aria-label="Видео: Валит объясняет генеративный капитал">
+      <img src="img/valit.jpg" alt="" decoding="async">
+      <div><span class="play" aria-hidden="true"></span><b>Генеративный капитал за минуту</b><small>Видео скоро здесь</small></div>
+    </div>
   </div>
-  <div class="dims">
-    <h3 class="sub3">Четыре измерения создания</h3>
-    <ol>
-      <li><b>Воображение</b><span>Увидеть возможное.</span></li>
-      <li><b>Материализация</b><span>Придать возможному действующую форму.</span></li>
-      <li><b>Монетизация</b><span>Превратить созданное в источник дохода.</span></li>
-      <li><b>Капитализация</b><span>Сформировать актив долгосрочной ценности.</span></li>
-    </ol>
-    <p class="rhythm"><b>↻ Ритм прогресса</b> Каждый результат меняет масштаб следующего замысла.</p>
-  </div>
+  <p class="formula">Один проект меняет перспективы всего бизнеса. <em>Я называю это генеративным капиталом.</em></p>
 </div></section>
 
 <!-- 11 -->
 <section class="band dk" id="kit"><div class="in">
-  <span class="kick">10 / The big game</span>
+  <span class="kick">11 / The big game</span>
   <div class="kitw" aria-hidden="true"><svg viewBox="0 0 600 220" id="kitsvg"></svg><b>KIT</b></div>
   <h2 class="hd">Для людей, которым интересно <em class="ac">создавать большое.</em></h2>
-  <p class="q" style="margin-bottom:6px">Вы уже знаете, на что способны.</p>
-  <p class="lead">Что ещё может стать возможным?</p>
-  <div class="two">
-    <div class="kittx">
-      <p>Есть люди, для которых предпринимательство давно стало способом взаимодействия с миром. Они уже умеют создавать бизнесы, собирать команды, управлять капиталом и воплощать масштабные замыслы.</p>
-      <p>Но интерес к созданию нового не исчезает вместе с достижением очередной цели. Иногда, наоборот, становится сильнее.</p>
-      <p>Что ещё можно изобрести? Какие территории освоить? Какие идеи приобрели новую экономику реализации? Какой проект мог бы стать следующим значительным событием собственной предпринимательской истории?</p>
-      <p>Мне особенно интересно работать с людьми, которые задают себе такие вопросы. Исследовать территории, на которых ещё нет готовых маршрутов. Соединять компетенции. Создавать продукты и активы, которые могут изменить привычную логику целой индустрии. Заниматься проектами, масштаб которых в начале пути можно только предчувствовать.</p>
-      <p><b>Для меня это большая игра.</b></p>
-    </div>
-    <div>
-      <p class="formula" style="margin-top:0"><em>KIT</em> — пространство индивидуального созидательного партнёрства.</p>
-      <h3 class="sub3">Территории совместного создания</h3>
-      <div class="terr">
-        <div><b>Новые бизнесы</b><span>Обнаружение и освоение предпринимательских возможностей.</span></div>
-        <div><b>Технологические продукты</b><span>Создание цифровых решений для отраслевых рынков.</span></div>
-        <div><b>Медийные активы</b><span>Создание систем внимания и собственных аудиторий.</span></div>
-        <div><b>Новые бизнес-модели</b><span>Исследование способов монетизации накопленного потенциала.</span></div>
-      </div>
-      <p class="soft">Формат, роли, ресурсы и экономика партнёрства определяются индивидуально, исходя из характера проекта.</p>
-      <a class="btn pr wide" href="#kontakty" data-start="partner">Обсудить большой замысел ↗︎</a>
-    </div>
+  <p class="q" style="margin-bottom:6px">Вы уже знаете, на что способны. Что ещё может стать возможным?</p>
+  <p class="lead w2">KIT — индивидуальное партнёрство с предпринимателями, которые уже построили бизнес и хотят создать следующее большое. <b style="color:#fff">Для меня это большая игра.</b></p>
+  <h3 class="sub3">Территории совместного создания</h3>
+  <div class="terr wide">
+    <div><i>01</i><b>Новые бизнесы</b><span>Находим и осваиваем новые предпринимательские возможности.</span></div>
+    <div><i>02</i><b>Технологические продукты</b><span>Цифровые решения для отраслевых рынков.</span></div>
+    <div><i>03</i><b>Медийные активы</b><span>Системы внимания и собственные аудитории.</span></div>
+    <div><i>04</i><b>Новые бизнес-модели</b><span>Монетизация накопленного потенциала.</span></div>
+  </div>
+  <div class="kitend">
+    <p class="soft">Формат, роли и экономика партнёрства — индивидуально, под характер проекта.</p>
+    <a class="btn pr" href="#kontakty" data-start="partner">Обсудить большой замысел ↗︎</a>
   </div>
 </div></section>
-
 <!-- 12 -->
 <section class="band" id="kontakty"><div class="in">
-  <span class="kick">11 / The next possible</span>
+  <span class="kick">12 / The next possible</span>
   <h2 class="hd">Какую часть своего потенциала <em class="ac">вы ещё не материализовали?</em></h2>
   <div class="cgrid">
     <div>
@@ -875,7 +931,7 @@ footer .fl a:hover{color:var(--acc)}
 
 <footer class="band dk"><div class="in">
   <div><b class="flogo">Valit <span>Sultanov.</span></b><small>Creativity. Engineering. Entrepreneurship.</small></div>
-  <div class="fl"><a href="https://t.me/valit" target="_blank" rel="noopener">Telegram</a><a href="mailto:valitsultanovyes@gmail.com">Email</a></div>
+  <div class="fl"><a href="https://t.me/valit" target="_blank" rel="noopener">Telegram</a><a href="mailto:valitsultanovyes@gmail.com">Email</a><a href="biznes.html">Для компаний</a></div>
 </div></footer>
 
 <script>
@@ -890,7 +946,7 @@ const WAYS=[
  {id:"content",lb:"01 / Media",t:"ДНК контента",st:"Собственная система органического трафика.",ds:"Обнаруживаем уникальный код внимания вашего бизнеса. Создаём контентные форматы, способные привлекать аудиторию и масштабироваться.",rs:"Контентная концепция, протестированные форматы и модель дальнейшего производства.",
   how:["Исследую продукт и аудиторию","Нахожу ДНК: сочетание смыслов, эмоций и форм, которое цепляет именно ваших людей","Делаю первые форматы — в том числе с нейросетями","Тестируем и собираем систему, которая выпускает контент дальше"],proof:"BeautyDolls: 40 млн просмотров за 30 дней без съёмок и студии."},
  {id:"ai",lb:"02 / Digital products",t:"AI & SaaS",st:"Ваша экспертность в форме цифрового продукта.",ds:"Создаём AI-сервисы и SaaS-продукты на основе ваших знаний, отраслевого опыта и реальных потребностей рынка.",rs:"Продуктовая концепция, прототип или работающий цифровой сервис с гипотезой монетизации.",
-  how:["Ищу, какая часть экспертизы может стать сервисом","Проектирую сценарий: как человек получит результат сам","Собираю первый работающий прототип","Проверяем рыночным зеркалом и развиваем продукт"],proof:"Mobile.School: мобильный университет с AI-аватарами, $100 000 инвестиций."},
+  how:["Ищу, какая часть экспертизы может стать сервисом","Проектирую сценарий: как человек получит результат сам","Собираю первый работающий прототип","Проверяем на реальном спросе и развиваем продукт"],proof:"Mobile.School: мобильный университет с AI-аватарами, $100 000 инвестиций."},
  {id:"strategy",lb:"03 / Strategy",t:"Инженерия возможного",st:"Стратегический консалтинг для создания нового.",ds:"Исследуем потенциал вашего бизнеса, обнаруживаем перспективные сочетания ресурсов и технологий, проектируем новые направления.",rs:"Карта возможностей, продуктовые гипотезы и дорожная карта реализации.",
   how:["Резонанс: ваш запрос, амбиции и то, ради чего вы всё это делаете","Проявление потенциала: аудит проекта и разбор ваших цифр","Археология невозможного: отложенные идеи, которые пора проверить заново","Меню возможностей: 2–3 сценария с моей рекомендацией","Первый пиксель и план на 90 дней, стратегическая сессия 2–2,5 часа"],proof:"Экосистема из трёх проектов: от первого аудита до сессии — 8 дней, семь решений собственника и план на 90 дней."},
  {id:"team",lb:"04 / Transformation",t:"AI-интеграция",st:"Новая экономика существующего бизнеса.",ds:"Находим процессы, в которых технологии способны изменить стоимость, скорость и возможности создания. Помогаем команде освоить новые способы работы.",rs:"Прикладные инструменты, новые рабочие процессы и компетенции команды.",
@@ -984,7 +1040,7 @@ const show1=i=>{open=i;const x=byId(ORDER[i]);const imgs=x.img||[];
   :`<div class="cv k-${x.c}"><div class="ct"><span>${LABEL[x.c]||""}</span></div><div><div class="bn">${x.num[0]}</div><div class="bs">${x.num[1]}</div></div></div>`;
  const A=x.anat;
  const body=A?[["Исходная реальность",A.real],["Обнаруженная возможность",A.opp],["Ключевой инсайт",A.ins],["Материализация",A.mat]].map(r=>`<div class="an"><h4>${r[0]}</h4><p>${r[1]}</p></div>`).join("")
-  +`<div class="an"><h4>Рыночное зеркало</h4></div><div class="res">${x.res.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div><div class="an"><h4>Новый горизонт</h4><p>${A.hor}</p></div>`
+  +`<div class="an"><h4>Подтверждение рынком</h4></div><div class="res">${x.res.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div><div class="an"><h4>Новый горизонт</h4><p>${A.hor}</p></div>`
   :`<div class="res">${x.res.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div><div class="an"><h4>Исходная реальность</h4><p>${x.task}</p></div><div class="an"><h4>Материализация</h4><p>${x.did}</p></div>${x.more?`<div class="an"><h4>Подробнее</h4><p>${x.more}</p></div>`:""}`;
  const p=byId(ORDER[(i-1+ORDER.length)%ORDER.length]),n=byId(ORDER[(i+1)%ORDER.length]);
  $("#dTx").innerHTML=`<div class="cat">${A?"Anatomy of creation":LABEL[x.c]||""}</div><h3 class="hd ttl" id="dTitle">${x.who}</h3>${body}
@@ -999,14 +1055,14 @@ dlg.addEventListener("click",e=>{if(e.target===dlg){dlg.close();return}
  if(e.target.closest("#dCta")){$("#fd").value="task";$("#fm").value=`Видел кейс «${byId(ORDER[open]).who}», хочу создать похожее. `;dlg.close()}});
 dlg.addEventListener("keydown",e=>{if(e.target.closest("input,textarea"))return;if(e.key==="ArrowRight")show1((open+1)%ORDER.length);if(e.key==="ArrowLeft")show1((open-1+ORDER.length)%ORDER.length)});
 
-/* ---------- 07: lab — archaeology of the impossible ---------- */
+/* ---------- lab — archaeology of the impossible ---------- */
 const ARCH=[
  ["Не хватало технологий","Нужной технологии не было — или она стоила как отдельная компания.","Генеративные модели, готовые API и no-code собирают многое за недели.","Стоит проверить заново: такие идеи часто сегодня собираются в прототип за несколько недель."],
  ["Не сходилась экономика","Разработка и производство съедали маржу ещё до первых продаж.","AI снижает стоимость контента и разработки, гипотезу можно проверить до больших вложений.","Пересчитайте юнит-экономику по сегодняшним ценам — цифры могли сойтись."],
  ["Нужна была большая команда","Каждый процесс требовал отдельных людей и найма.","Часть ролей закрывают AI-инструменты: маленькая команда делает то, что раньше делал отдел.","Посмотрите, какие роли сегодня может закрыть одна сильная связка человека и AI."],
  ["Слишком долго делать","До первой версии — месяцы, до рынка — год.","Первый пиксель появляется за дни и недели, рынку можно показать раньше, чем вкладываться.","Начните с первого пикселя: минимального осязаемого фрагмента идеи."],
  ["Не было аудитории","Привлечение клиентов стоило дороже, чем приносил продукт.","Медийная система с AI-продакшеном собирает аудиторию до продукта: BeautyDolls — 40 млн просмотров за 30 дней.","Сначала соберите внимание — оно покажет, что именно продавать."],
- ["Рынок был не готов","Идея обгоняла время, и рынок её не понимал.","Привычки и ожидания людей сильно изменились за последние годы.","Проверьте рыночным зеркалом, не пришло ли время вашей идеи."]
+ ["Рынок был не готов","Идея обгоняла время, и рынок её не понимал.","Привычки и ожидания людей сильно изменились за последние годы.","Проверьте на реальном спросе, не пришло ли время вашей идеи."]
 ];
 $("#archOpts").innerHTML=ARCH.map((a,i)=>`<button type="button" data-a="${i}" aria-pressed="false">${a[0]}</button>`).join("");
 const archShow=i=>{const a=ARCH[i];$("#archOpts").querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
@@ -1014,7 +1070,7 @@ const archShow=i=>{const a=ARCH[i];$("#archOpts").querySelectorAll("button").for
 $("#archOpts").addEventListener("click",e=>{const b=e.target.closest("button");if(b)archShow(+b.dataset.a)});archShow(0);
 document.addEventListener("click",e=>{const a=e.target.closest("[data-arch]");if(!a)return;$("#fd").value="idea";$("#fm").value=`Хочу вернуться к идее, которую отложил, потому что «${ARCH[+a.dataset.arch][0].toLowerCase()}». Идея: `});
 
-/* ---------- 07: lab — generative field ---------- */
+/* ---------- lab — generative field ---------- */
 {
 const cv=$("#gen"),cx=cv.getContext("2d");let W=0,H=0,dpr=1,t=0,mx=.6,my=.4,tmx=.6,tmy=.4,run=false,raf=0;
 const size=()=>{dpr=Math.min(2,devicePixelRatio||1);const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);draw()};
@@ -1030,6 +1086,25 @@ const draw0=()=>{mx=tmx;my=tmy;draw()};
 cv.addEventListener("pointermove",mv);cv.addEventListener("pointerdown",mv);
 new ResizeObserver(size).observe(cv);
 if(!still)new IntersectionObserver(es=>{for(const e of es){run=e.isIntersecting;if(run&&!raf)raf=requestAnimationFrame(loop)}}).observe(cv);
+}
+
+/* ---------- v2: brands marquee + venn convergence ---------- */
+{
+const mt=$("#marq");
+if(mt&&!still){
+ const base=mt.innerHTML;mt.insertAdjacentHTML("beforeend",base.replace(/<b>/g,'<b aria-hidden="true">'));
+ let x=0,boost=0,vis=false,raf=0,ly=scrollY;
+ const step=()=>{const half=mt.scrollWidth/2;x-=.45+boost;boost*=.93;if(-x>=half)x+=half;mt.style.transform=`translate3d(${x}px,0,0)`;raf=vis?requestAnimationFrame(step):0};
+ addEventListener("scroll",()=>{const d=Math.abs(scrollY-ly);ly=scrollY;boost=Math.min(boost+d*.12,22)},{passive:true});
+ new IntersectionObserver(es=>{for(const e of es){vis=e.isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(step)}}).observe(mt.parentElement);
+}
+const vn=$("#venn");
+if(vn&&!still){
+ let tk=false;const upd=()=>{tk=false;const r=vn.getBoundingClientRect(),h=innerHeight;
+  const p=Math.max(0,Math.min(1,(h*.95-r.top)/(h*.55)));const q=Math.max(0,Math.min(1,(p-.72)/.28));
+  vn.style.setProperty("--p",p.toFixed(3));vn.style.setProperty("--q",q.toFixed(3))};
+ addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();
+}
 }
 
 /* ---------- 09: first pixel ---------- */
