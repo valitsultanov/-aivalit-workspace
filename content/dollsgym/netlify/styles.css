@@ -94,3 +94,4 @@
 .dg-whycard .dg-tried{font:700 19px "Outfit",sans-serif;color:var(--pinkd);margin-bottom:10px}
 .dg-fix{margin:24px 0 0;font:700 21px/1.35 "Outfit",sans-serif;max-width:40em}
 @media (max-width:860px){.dg-why{grid-template-columns:1fr}}
+@media (max-width:600px){.dg-sticky{bottom:calc(64px + env(safe-area-inset-bottom))}.dg-foot{padding-bottom:170px}}
