@@ -21,3 +21,9 @@ archive/tmp/
 # Local state
 .pi/
 models/*.bin
+
+# Build artifacts
+site.zip
+instagram-highlights.zip
+instagram-highlights-preview.jpg
+instagram-white-*
